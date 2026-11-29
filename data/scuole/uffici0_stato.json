@@ -6,10 +6,10 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://lecco.istruzionelombardia.gov.it/": {
+"https://cremona.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Lecco",
+"provincia": "Cremona",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -20,10 +20,10 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://cremona.istruzionelombardia.gov.it/": {
+"https://lecco.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Cremona",
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -31,13 +31,6 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
-"https://pa.usr.sicilia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Palermo",
 "avvisi": 0,
 "errore": null
 },
@@ -49,6 +42,13 @@
 ],
 "provincia": "Reggio Emilia",
 "avvisi": 20,
+"errore": null
+},
+"https://pa.usr.sicilia.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Palermo",
+"avvisi": 0,
 "errore": null
 },
 "https://varese.istruzionelombardia.gov.it/": {
@@ -82,6 +82,13 @@
 "avvisi": 0,
 "errore": null
 },
+"http://www.istruzionevicenza.it/wordpress/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
 "http://www.uspss.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -89,10 +96,22 @@
 "avvisi": 0,
 "errore": null
 },
-"http://www.istruzionevicenza.it/wordpress/": {
+"https://t.me/s/usr_sicilia": {
+"grezzi": 53,
+"scartati": [
+"https://usr.sicilia.it/?p=37003",
+"https://usr.sicilia.it/?p=37004",
+"https://usr.sicilia.it/?p=37017",
+"https://usr.sicilia.it/?p=37026"
+],
+"provincia": null,
+"avvisi": 16,
+"errore": null
+},
+"https://www.istruzionepiacenza.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Vicenza",
+"provincia": "Piacenza",
 "avvisi": 0,
 "errore": null
 },
@@ -105,24 +124,10 @@
 "avvisi": 10,
 "errore": null
 },
-"https://www.istruzionepiacenza.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Piacenza",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
 "avvisi": 0,
 "errore": null
 },
@@ -140,16 +145,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://t.me/s/usr_sicilia": {
-"grezzi": 53,
-"scartati": [
-"https://usr.sicilia.it/?p=37003",
-"https://usr.sicilia.it/?p=37004",
-"https://usr.sicilia.it/?p=37017",
-"https://usr.sicilia.it/?p=37026"
-],
-"provincia": null,
-"avvisi": 16,
+"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
+"avvisi": 0,
 "errore": null
 },
 "https://www.orizzontescuola.it/tag/interpelli/": {
@@ -171,15 +171,8 @@
 "avvisi": 11,
 "errore": null
 },
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
 "https://fe.istruzioneer.gov.it/": {
-"grezzi": 45,
+"grezzi": 40,
 "scartati": [
 "https://fe.istruzioneer.gov.it/tag/a041/",
 "https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
@@ -187,7 +180,33 @@
 "https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
 ],
 "provincia": "Ferrara",
-"avvisi": 11,
+"avvisi": 10,
+"errore": null
+},
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uspbenevento.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Benevento",
+"avvisi": 0,
+"errore": "HTTP 403"
+},
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
+"grezzi": 89,
+"scartati": [
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/tag/aaaa/",
+"https://www.atpromaistruzione.it/atp/tag/adee/",
+"https://www.atpromaistruzione.it/atp/tag/eeee/"
+],
+"provincia": "Roma",
+"avvisi": 17,
 "errore": null
 },
 "https://www.istruzione.calabria.it/cosenza/category/interdoc/": {
@@ -199,25 +218,6 @@
 "https://www.istruzione.calabria.it/cosenza/ic-francavilla-interpello-posto-di-sostegno-scuola-primaria-24-ore-"
 ],
 "provincia": "Cosenza",
-"avvisi": 0,
-"errore": null
-},
-"https://www.uspbenevento.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Benevento",
-"avvisi": 0,
-"errore": "HTTP 403"
-},
-"https://pc.istruzioneer.gov.it/interpelli/": {
-"grezzi": 17,
-"scartati": [
-"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
-"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
-"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
-"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
-],
-"provincia": "Piacenza",
 "avvisi": 0,
 "errore": null
 },
@@ -235,23 +235,44 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
-"grezzi": 89,
+"https://pc.istruzioneer.gov.it/interpelli/": {
+"grezzi": 17,
 "scartati": [
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/tag/aaaa/",
-"https://www.atpromaistruzione.it/atp/tag/adee/",
-"https://www.atpromaistruzione.it/atp/tag/eeee/"
+"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
+"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
+"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
+"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
 ],
-"provincia": "Roma",
-"avvisi": 17,
+"provincia": "Piacenza",
+"avvisi": 0,
 "errore": null
 },
-"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
+"https://www.istruzionebrindisi.it/": {
+"grezzi": 53,
+"scartati": [
+"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
+"https://www.istruzionebrindisi.it/decimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia",
+"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p",
+"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p"
+],
+"provincia": "Brindisi",
+"avvisi": 22,
+"errore": null
+},
+"https://www.mim.gov.it/web/bergamo/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Caserta",
+"provincia": "Bergamo",
 "avvisi": 0,
+"errore": null
+},
+"https://www.uspsi.it/": {
+"grezzi": 51,
+"scartati": [
+"https://www.uspsi.it/2026/11/"
+],
+"provincia": "Siena",
+"avvisi": 50,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/": {
@@ -266,32 +287,11 @@
 "avvisi": 20,
 "errore": null
 },
-"https://www.uspsi.it/": {
-"grezzi": 51,
-"scartati": [
-"https://www.uspsi.it/2026/11/"
-],
-"provincia": "Siena",
-"avvisi": 50,
-"errore": null
-},
-"https://www.mim.gov.it/web/bergamo/": {
+"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Bergamo",
+"provincia": "Caserta",
 "avvisi": 0,
-"errore": null
-},
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
-"grezzi": 74,
-"scartati": [
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/news/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin"
-],
-"provincia": "Palermo",
-"avvisi": 39,
 "errore": null
 },
 "https://www.uspascolipiceno.it/": {
@@ -306,16 +306,16 @@
 "avvisi": 1,
 "errore": null
 },
-"https://www.istruzionebrindisi.it/": {
-"grezzi": 53,
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
+"grezzi": 74,
 "scartati": [
-"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
-"https://www.istruzionebrindisi.it/decimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia",
-"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p",
-"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p"
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/news/",
+"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin"
 ],
-"provincia": "Brindisi",
-"avvisi": 22,
+"provincia": "Palermo",
+"avvisi": 39,
 "errore": null
 },
 "https://www.istruzionegenova.gov.it/pagine/interpelli---docenti": {
