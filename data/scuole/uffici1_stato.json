@@ -1,11 +1,4 @@
 {
-"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -13,17 +6,17 @@
 "avvisi": 0,
 "errore": null
 },
+"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Frosinone",
+"avvisi": 0,
+"errore": "ConnectionError"
+},
 "https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cremona",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lecco",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -41,11 +34,28 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecco",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://atcampobasso.it/argomento/servizi/servizi-al-personale-scolastico/interpelli-nazionali/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Campobasso",
 "avvisi": 0,
+"errore": null
+},
+"https://re.istruzioneer.gov.it/": {
+"grezzi": 15,
+"scartati": [
+"https://re.istruzioneer.gov.it/category/docenti/",
+"https://re.istruzioneer.gov.it/category/docenti/interpello/"
+],
+"provincia": "Reggio Emilia",
+"avvisi": 13,
 "errore": null
 },
 "https://varese.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti-2/": {
@@ -54,16 +64,6 @@
 "provincia": "Varese",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://re.istruzioneer.gov.it/": {
-"grezzi": 22,
-"scartati": [
-"https://re.istruzioneer.gov.it/category/docenti/",
-"https://re.istruzioneer.gov.it/category/docenti/interpello/"
-],
-"provincia": "Reggio Emilia",
-"avvisi": 20,
-"errore": null
 },
 "http://www.provveditoratostudiviterbo.it/": {
 "grezzi": 32,
@@ -96,13 +96,16 @@
 "avvisi": 2,
 "errore": null
 },
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 11,
+"https://uspistruzione.fr.it/wp2/": {
+"grezzi": 16,
 "scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
+"https://www.uspistruzione.fr.it/wp2/category/albo",
+"https://www.uspistruzione.fr.it/wp2/category/comunicazioni",
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie",
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale"
 ],
-"provincia": "Rovigo",
-"avvisi": 10,
+"provincia": "Frosinone",
+"avvisi": 11,
 "errore": null
 },
 "https://padova.istruzioneveneto.gov.it/": {
@@ -154,16 +157,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://uspistruzione.fr.it/wp2/": {
-"grezzi": 16,
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
+"grezzi": 27,
 "scartati": [
-"https://www.uspistruzione.fr.it/wp2/category/albo",
-"https://www.uspistruzione.fr.it/wp2/category/comunicazioni",
-"https://www.uspistruzione.fr.it/wp2/category/graduatorie",
-"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale"
+"https://twitter.com/home?status=Interpello per supplenze su classe di concorso A040 – Denominazione cdc “Scien",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-nazionali/",
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
+"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
 ],
-"provincia": "Frosinone",
-"avvisi": 11,
+"provincia": "Caltanissetta",
+"avvisi": 15,
 "errore": null
 },
 "https://www.provincia.bz.it/": {
@@ -171,6 +174,15 @@
 "scartati": [],
 "provincia": "Bolzano",
 "avvisi": 0,
+"errore": null
+},
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 11,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
+],
+"provincia": "Rovigo",
+"avvisi": 10,
 "errore": null
 },
 "https://fe.istruzioneer.gov.it/": {
@@ -185,14 +197,12 @@
 "avvisi": 11,
 "errore": null
 },
-"https://www.ufficioscolasticoprovinciale.prato.it/": {
-"grezzi": 10,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.prato.it/Mese/novita/"
-],
-"provincia": "Prato",
-"avvisi": 9,
-"errore": null
+"https://www.uspbenevento.it/uat/category/interpelli-e-varie/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Benevento",
+"avvisi": 0,
+"errore": "HTTP 403"
 },
 "https://www.atpromaistruzione.it/atp/tag/interpelli/": {
 "grezzi": 95,
@@ -206,30 +216,13 @@
 "avvisi": 6,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
-"grezzi": 27,
+"https://www.ufficioscolasticoprovinciale.prato.it/": {
+"grezzi": 10,
 "scartati": [
-"https://twitter.com/home?status=Interpello per supplenze su classe di concorso A040 – Denominazione cdc “Scien",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-nazionali/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
+"https://www.ufficioscolasticoprovinciale.prato.it/Mese/novita/"
 ],
-"provincia": "Caltanissetta",
-"avvisi": 15,
-"errore": null
-},
-"https://www.uspbenevento.it/uat/category/interpelli-e-varie/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Benevento",
-"avvisi": 0,
-"errore": "HTTP 403"
-},
-"https://www.istruzioneimperia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Imperia",
-"avvisi": 0,
+"provincia": "Prato",
+"avvisi": 9,
 "errore": null
 },
 "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/": {
@@ -241,6 +234,65 @@
 "https://www.istruzione.calabria.it/crotone/interpello-a042/"
 ],
 "provincia": "Crotone",
+"avvisi": 1,
+"errore": null
+},
+"https://www.istruzioneimperia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Imperia",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionebrindisi.it/": {
+"grezzi": 53,
+"scartati": [
+"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
+"https://www.istruzionebrindisi.it/decimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia",
+"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p",
+"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p"
+],
+"provincia": "Brindisi",
+"avvisi": 22,
+"errore": null
+},
+"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uspsi.it/": {
+"grezzi": 51,
+"scartati": [
+"https://www.uspsi.it/2026/11/"
+],
+"provincia": "Siena",
+"avvisi": 50,
+"errore": null
+},
+"https://www.istruzione-ancona.it/": {
+"grezzi": 67,
+"scartati": [
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
+"https://www.istruzione-ancona.it/interpello-preventivo-i-c-p-soprani-di-castelfidardo-scuola-dellinfanzia-post",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
+],
+"provincia": "Ancona",
+"avvisi": 15,
+"errore": null
+},
+"https://www.uspascolipiceno.it/": {
+"grezzi": 8,
+"scartati": [
+"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola",
+"https://www.uspascolipiceno.it/wordpress/interpello-supplenza-breve-cl-concorso-a042-istituto-tecnico-tecnolog",
+"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
+"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola"
+],
+"provincia": "Fermo",
 "avvisi": 1,
 "errore": null
 },
@@ -256,16 +308,15 @@
 "avvisi": 40,
 "errore": null
 },
-"https://www.uspascolipiceno.it/": {
-"grezzi": 8,
+"https://www.ustfoggia.it/": {
+"grezzi": 33,
 "scartati": [
-"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola",
-"https://www.uspascolipiceno.it/wordpress/interpello-supplenza-breve-cl-concorso-a042-istituto-tecnico-tecnolog",
-"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
-"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola"
+"https://www.ustfoggia.it/category/albo-pretorio/",
+"https://www.ustfoggia.it/category/news/",
+"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
 ],
-"provincia": "Fermo",
-"avvisi": 1,
+"provincia": "Foggia",
+"avvisi": 30,
 "errore": null
 },
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
@@ -280,38 +331,6 @@
 "avvisi": 39,
 "errore": null
 },
-"https://www.uspsi.it/": {
-"grezzi": 51,
-"scartati": [
-"https://www.uspsi.it/2026/11/"
-],
-"provincia": "Siena",
-"avvisi": 50,
-"errore": null
-},
-"https://www.ustfoggia.it/": {
-"grezzi": 33,
-"scartati": [
-"https://www.ustfoggia.it/category/albo-pretorio/",
-"https://www.ustfoggia.it/category/news/",
-"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
-],
-"provincia": "Foggia",
-"avvisi": 30,
-"errore": null
-},
-"https://www.istruzione-ancona.it/": {
-"grezzi": 67,
-"scartati": [
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
-"https://www.istruzione-ancona.it/interpello-preventivo-i-c-p-soprani-di-castelfidardo-scuola-dellinfanzia-post",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
-],
-"provincia": "Ancona",
-"avvisi": 15,
-"errore": null
-},
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
 "grezzi": 11,
 "scartati": [
@@ -322,25 +341,6 @@
 ],
 "provincia": "Livorno",
 "avvisi": 0,
-"errore": null
-},
-"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionebrindisi.it/": {
-"grezzi": 53,
-"scartati": [
-"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
-"https://www.istruzionebrindisi.it/decimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia",
-"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p",
-"https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-p"
-],
-"provincia": "Brindisi",
-"avvisi": 22,
 "errore": null
 }
 }
