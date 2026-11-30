@@ -3,7 +3,7 @@
 Ritmo adattivo per IP (scrape.RitmoIP: parte da 4 s, raddoppia se il gestore risponde 509/429, rilassa dopo 25 successi),
 precedenza agli istituti B015/B017, rotazione con cursore. Scrive data/scuole/lente_{report,stato,trovati}.json."""
 from __future__ import annotations
-import json, os, sys, time
+import json, os, sys, threading, time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -62,11 +62,37 @@ def main() -> int:
         vecchio = json.loads(rep_p.read_text("utf-8")).get("scuole", {})
     except (OSError, ValueError):
         vecchio = {}
-    trovati, fatte_resto = [], 0
+    trovati, fr = [], [0]
     S.log(f"siti lenti: {len(codici)} scuole ({len(prio)} B015/B017 in precedenza)")
+
+    def salva():
+        copia = dict(vecchio)
+        ok = sum(1 for v in copia.values() if v.get("ok"))
+        rep_p.write_text(json.dumps({"aggiornato": datetime.now().isoformat(timespec="seconds"), "area": "Server condivisi",
+                                     "scuole": copia}, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+        st_p.write_text(json.dumps({"cursore": (cur + fr[0]) % max(1, len(resto)), "intervalli": {k: round(v, 1) for k, v in S.RitmoIP._int.items()}}) + "\n", "utf-8")
+        try:
+            vecchi = json.loads(tr_p.read_text("utf-8"))
+        except (OSError, ValueError):
+            vecchi = []
+        limite = (date.today() - timedelta(days=4)).isoformat()
+        per = {(i["link"], tuple(i["classi"])): i for i in vecchi if (i.get("_visto") or "") >= limite}
+        ora = datetime.now().isoformat(timespec="seconds")
+        for it in list(trovati):
+            it["_visto"] = ora
+            per[(it["link"], tuple(it["classi"]))] = it
+        tr_p.write_text(json.dumps(list(per.values()), ensure_ascii=False, indent=0) + "\n", "utf-8")
+        return ok
 
     def uno(c):
         return c, sicilia.scansiona_scuola(S, f, c, elenco[c], since)
+    def emergenza():  # server lento: salva quanto letto e chiude prima del timeout di GitHub
+        S.log('siti lenti: tempo quasi finito, salvo i risultati parziali e chiudo')
+        salva()
+        os._exit(0)
+    wd = threading.Timer(budget + 420, emergenza)
+    wd.daemon = True
+    wd.start()
     with ThreadPoolExecutor(8) as ex:
         for i in range(0, len(ordine), 24):
             if time.time() - t0 > budget:
@@ -76,22 +102,9 @@ def main() -> int:
                 vecchio[c] = {**rep, "nome": elenco[c]["nome"]}
                 trovati += it
                 if c not in set(prio):
-                    fatte_resto += 1
-    ok = sum(1 for v in vecchio.values() if v.get("ok"))
-    rep_p.write_text(json.dumps({"aggiornato": datetime.now().isoformat(timespec="seconds"), "area": "Server condivisi",
-                                 "scuole": vecchio}, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
-    st_p.write_text(json.dumps({"cursore": (cur + fatte_resto) % max(1, len(resto)), "intervalli": {k: round(v, 1) for k, v in S.RitmoIP._int.items()}}) + "\n", "utf-8")
-    try:
-        vecchi = json.loads(tr_p.read_text("utf-8"))
-    except (OSError, ValueError):
-        vecchi = []
-    limite = (date.today() - timedelta(days=4)).isoformat()
-    per = {(i["link"], tuple(i["classi"])): i for i in vecchi if (i.get("_visto") or "") >= limite}
-    ora = datetime.now().isoformat(timespec="seconds")
-    for it in trovati:
-        it["_visto"] = ora
-        per[(it["link"], tuple(it["classi"]))] = it
-    tr_p.write_text(json.dumps(list(per.values()), ensure_ascii=False, indent=0) + "\n", "utf-8")
+                    fr[0] += 1
+    wd.cancel()
+    ok = salva()
     S.log(f"siti lenti: letti ok {ok}/{len(vecchio)} · avvisi trovati {len(trovati)} · intervalli {S.RitmoIP._int} · {int(time.time()-t0)}s")
     return 0
 

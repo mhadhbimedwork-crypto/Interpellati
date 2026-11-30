@@ -4,8 +4,9 @@ con 1-2 richieste invece di 60 (feed WordPress/RSS) e quali supportano le richie
 se nulla e' cambiato il server risponde 304 senza inviare la pagina). Bot dichiarato, robots.txt rispettato, ritmo adattivo per IP.
 Scrive data/cms_report.json (solo dati tecnici pubblici dei siti)."""
 from __future__ import annotations
-import json, os, sys, time
-from concurrent.futures import ThreadPoolExecutor
+import json
+import threading, os, sys, time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse
@@ -43,15 +44,35 @@ def main() -> int:
     f = S.Fetcher()
     t0 = time.time()
     res = dict(prec)
+    blocco = threading.Lock()
+
+    def salva():
+        with blocco:
+            OUT.write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+
+    def emergenza():  # un server lento non deve far perdere il lavoro: salva e chiude prima del timeout di GitHub
+        S.log("cms: tempo quasi finito, salvo i risultati parziali e chiudo")
+        salva()
+        os._exit(0)
+
+    wd = threading.Timer(BUDGET + 240, emergenza)
+    wd.daemon = True
+    wd.start()
+
     def lavora(c):
         if time.time() - t0 > BUDGET:
             return None
         return sonda(f, c, mem[c]["sito"])
     with ThreadPoolExecutor(24) as ex:
-        for x in ex.map(lavora, coda):
+        futs = [ex.submit(lavora, c) for c in coda]
+        for n, fu in enumerate(as_completed(futs), 1):
+            x = fu.result()
             if x:
                 res[x[0]] = x[1]
-    OUT.write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+            if n % 500 == 0:
+                salva()
+    wd.cancel()
+    salva()
     ok = [v for v in res.values() if v.get("rss")]
     S.log(f"cms: {len(res)} siti sondati · feed RSS {len(ok)} · WordPress {sum(1 for v in res.values() if v.get('wp'))} · ETag {sum(1 for v in res.values() if v.get('etag'))} · Last-Modified {sum(1 for v in res.values() if v.get('lm'))}")
     return 0
