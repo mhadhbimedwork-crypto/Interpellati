@@ -6,17 +6,17 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://cremona.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://bergamo.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bergamo",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://cremona.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cremona",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -28,13 +28,13 @@
 "errore": "SSLError"
 },
 "https://re.istruzioneer.gov.it/": {
-"grezzi": 21,
+"grezzi": 20,
 "scartati": [
 "https://re.istruzioneer.gov.it/category/docenti/",
 "https://re.istruzioneer.gov.it/category/docenti/interpello/"
 ],
 "provincia": "Reggio Emilia",
-"avvisi": 19,
+"avvisi": 18,
 "errore": null
 },
 "https://pa.usr.sicilia.it/": {
@@ -43,13 +43,6 @@
 "provincia": "Palermo",
 "avvisi": 0,
 "errore": null
-},
-"https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Salerno",
-"avvisi": 0,
-"errore": "SSLError"
 },
 "https://cl-en.usr.sicilia.it/": {
 "grezzi": 11,
@@ -60,13 +53,6 @@
 "provincia": "Enna",
 "avvisi": 9,
 "errore": null
-},
-"https://varese.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Varese",
-"avvisi": 0,
-"errore": "SSLError"
 },
 "https://atpisernia.it/": {
 "grezzi": 23,
@@ -79,6 +65,20 @@
 "provincia": "Isernia",
 "avvisi": 0,
 "errore": null
+},
+"https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Salerno",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://varese.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Varese",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://www.atpromaistruzione.it/": {
 "grezzi": 0,
@@ -106,50 +106,10 @@
 "avvisi": 13,
 "errore": null
 },
-"http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm": {
-"grezzi": 45,
-"scartati": [
-"https://www.icvignanello.edu.it/interpelli/",
-"https://www.icpiazzamarconi.edu.it/richiesta-candidature-per-interpello-scuola-primaria-posto-di-sostegno/",
-"https://madinterpello.portaleargo.it/",
-"https://www.ic25aprile.edu.it/www/interpello-per-supplenza-fino-al-30-06-2027-classe-di-concorso-eeee-scuola-p"
-],
-"provincia": "Viterbo",
-"avvisi": 1,
-"errore": null
-},
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Crotone",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Novara",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/vercelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vercelli",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
 "avvisi": 0,
 "errore": null
 },
@@ -165,6 +125,13 @@
 "avvisi": 10,
 "errore": null
 },
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
 "https://rovigo.istruzioneveneto.gov.it/": {
 "grezzi": 15,
 "scartati": [
@@ -176,6 +143,58 @@
 "avvisi": 12,
 "errore": null
 },
+"http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm": {
+"grezzi": 45,
+"scartati": [
+"https://www.portaleargo.it/albopretorio/online/",
+"https://www.icvignanello.edu.it/interpelli/",
+"https://www.icpiazzamarconi.edu.it/richiesta-candidature-per-interpello-scuola-primaria-posto-di-sostegno/",
+"https://madinterpello.portaleargo.it/"
+],
+"provincia": "Viterbo",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Novara",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/vercelli/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vercelli",
+"avvisi": 0,
+"errore": null
+},
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 56,
+"scartati": [
+"https://fe.istruzioneer.gov.it/tag/a041/",
+"https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
+],
+"provincia": "Ferrara",
+"avvisi": 24,
+"errore": null
+},
+"https://www.orizzontescuola.it/tag/interpelli/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": null,
+"avvisi": 0,
+"errore": "HTTP 403"
+},
 "https://t.me/s/usr_sicilia": {
 "grezzi": 56,
 "scartati": [
@@ -186,25 +205,6 @@
 ],
 "provincia": null,
 "avvisi": 16,
-"errore": null
-},
-"https://www.orizzontescuola.it/tag/interpelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": null,
-"avvisi": 0,
-"errore": "HTTP 403"
-},
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 65,
-"scartati": [
-"https://fe.istruzioneer.gov.it/tag/a041/",
-"https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
-],
-"provincia": "Ferrara",
-"avvisi": 31,
 "errore": null
 },
 "https://www.istruzioneatprc.it/category/recl/int/": {
@@ -233,23 +233,28 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://pc.istruzioneer.gov.it/interpelli/": {
-"grezzi": 20,
+"https://www.mim.gov.it/web/oristano/": {
+"grezzi": 6,
 "scartati": [
-"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
-"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
-"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
-"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
+"https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Foristano%2F-%2Favviso-interpello",
+"https://twitter.com/share?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Foristano%2F-%2Favviso-interpello-istituto-i",
+"https://telegram.me/share/url?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Foristano%2F-%2Favviso-interpello-istitu",
+"https://www.mim.gov.it/web/oristano/"
 ],
-"provincia": "Piacenza",
+"provincia": "Oristano",
 "avvisi": 1,
 "errore": null
 },
-"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Caserta",
-"avvisi": 1,
+"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/": {
+"grezzi": 891,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-nannini-per-la-formazione-di-ele",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-i-p-s-barone-de-franceschi-a-pacinotti-cl-conc-",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-caponnetto-iozzelli-posto-comune-scuola-pri",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-libero-andreotti-supplenza-breve-classe-di-"
+],
+"provincia": "Pistoia",
+"avvisi": 20,
 "errore": null
 },
 "https://www.ustcremona.it/": {
@@ -257,6 +262,13 @@
 "scartati": [],
 "provincia": "Cremona",
 "avvisi": 0,
+"errore": null
+},
+"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Caserta",
+"avvisi": 1,
 "errore": null
 },
 "https://www.ustli.it/": {
@@ -273,15 +285,15 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.uspascolipiceno.it/": {
-"grezzi": 8,
+"https://pc.istruzioneer.gov.it/interpelli/": {
+"grezzi": 20,
 "scartati": [
-"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola",
-"https://www.uspascolipiceno.it/wordpress/interpello-supplenza-breve-cl-concorso-a042-istituto-tecnico-tecnolog",
-"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
-"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola"
+"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
+"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
+"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
+"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
 ],
-"provincia": "Ascoli Piceno",
+"provincia": "Piacenza",
 "avvisi": 1,
 "errore": null
 },
@@ -294,52 +306,16 @@
 "avvisi": 44,
 "errore": null
 },
-"https://www.mim.gov.it/web/oristano/": {
-"grezzi": 9,
+"https://www.uspascolipiceno.it/": {
+"grezzi": 8,
 "scartati": [
-"https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Foristano%2F-%2Favviso-interpello",
-"https://twitter.com/share?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Foristano%2F-%2Favviso-interpello-istituto-i",
-"https://telegram.me/share/url?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Foristano%2F-%2Favviso-interpello-istitu",
-"https://www.mim.gov.it/web/oristano/"
+"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola",
+"https://www.uspascolipiceno.it/wordpress/interpello-supplenza-breve-cl-concorso-a042-istituto-tecnico-tecnolog",
+"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
+"https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola"
 ],
-"provincia": "Oristano",
-"avvisi": 2,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/": {
-"grezzi": 893,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-nannini-per-la-formazione-di-ele",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-i-p-s-barone-de-franceschi-a-pacinotti-cl-conc-",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-caponnetto-iozzelli-posto-comune-scuola-pri",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-libero-andreotti-supplenza-breve-classe-di-"
-],
-"provincia": "Pistoia",
-"avvisi": 22,
-"errore": null
-},
-"https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
-"grezzi": 22,
-"scartati": [
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
-],
-"provincia": "La Spezia",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
-"grezzi": 76,
-"scartati": [
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/news/",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat"
-],
-"provincia": "Palermo",
-"avvisi": 40,
+"provincia": "Ascoli Piceno",
+"avvisi": 1,
 "errore": null
 },
 "https://www.mim.gov.it/web/cremona/": {
@@ -354,11 +330,35 @@
 "avvisi": 8,
 "errore": null
 },
+"https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
+"grezzi": 22,
+"scartati": [
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
+],
+"provincia": "La Spezia",
+"avvisi": 0,
+"errore": null
+},
 "https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bergamo",
 "avvisi": 0,
+"errore": null
+},
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
+"grezzi": 69,
+"scartati": [
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/news/",
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat"
+],
+"provincia": "Palermo",
+"avvisi": 35,
 "errore": null
 }
 }
