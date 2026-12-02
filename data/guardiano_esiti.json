@@ -1,34 +1,42 @@
 [
- {
-  "quando": "2026-12-01T00:33:21+01:00",
-  "stato": "ok",
-  "problema": "",
-  "azione": "Tutto ok, nessuna azione",
-  "pr": null,
-  "serve_all_utente": ""
- },
- {
-  "quando": "2026-12-01T08:33:30+01:00",
-  "stato": "ok",
-  "problema": "",
-  "azione": "Tutto ok, nessuna azione",
-  "pr": null,
-  "serve_all_utente": ""
- },
- {
-  "quando": "2026-12-01T16:33:33+01:00",
-  "stato": "ok",
-  "problema": "",
-  "azione": "Tutto ok, nessuna azione",
-  "pr": null,
-  "serve_all_utente": ""
- },
- {
-  "quando": "2026-12-02T00:33:41+01:00",
-  "stato": "allarme",
-  "problema": "Controllo completezza: 15 avvisi mancanti su 222 di riferimento (soglia 10), non grave; nessun guasto di workflow, nessuna issue Sentinella aperta",
-  "azione": "Nessuna modifica al codice: è un divario di dati/copertura, non un errore dello script; da osservare nelle prossime scansioni",
-  "pr": null,
-  "serve_all_utente": "Nulla di urgente; se persiste, valutare le scuole con avvisi mancanti in data/controllo.json"
- }
+  {
+    "quando": "2026-12-01T00:33:21+01:00",
+    "stato": "ok",
+    "problema": "",
+    "azione": "Tutto ok, nessuna azione",
+    "pr": null,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-01T08:33:30+01:00",
+    "stato": "ok",
+    "problema": "",
+    "azione": "Tutto ok, nessuna azione",
+    "pr": null,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-01T16:33:33+01:00",
+    "stato": "ok",
+    "problema": "",
+    "azione": "Tutto ok, nessuna azione",
+    "pr": null,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-02T00:33:41+01:00",
+    "stato": "allarme",
+    "problema": "Controllo completezza: 15 avvisi mancanti su 222 di riferimento (soglia 10), non grave; nessun guasto di workflow, nessuna issue Sentinella aperta",
+    "azione": "Nessuna modifica al codice: è un divario di dati/copertura, non un errore dello script; da osservare nelle prossime scansioni",
+    "pr": null,
+    "serve_all_utente": "Nulla di urgente; se persiste, valutare le scuole con avvisi mancanti in data/controllo.json"
+  },
+  {
+    "quando": "2026-12-02T08:33:51+01:00",
+    "stato": "allarme",
+    "problema": "Controllo completezza invariato: 15 avvisi mancanti su 222 di riferimento (soglia 10); nessun guasto di workflow, nessuna issue Sentinella",
+    "azione": "Nessuna modifica: divario di copertura dati, non errore dello script; persiste dall'ultimo giro",
+    "pr": null,
+    "serve_all_utente": "Se persiste ancora, esaminare gli avvisi mancanti in data/controllo.json"
+  }
 ]
