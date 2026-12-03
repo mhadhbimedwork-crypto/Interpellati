@@ -1,4 +1,29 @@
 {
+ "AGIC82400C": {
+  "dns_pubblico": "no",
+  "dns_runner": false,
+  "err": "ConnectionError",
+  "motivo": "dominio inesistente (sito dismesso o cambiato)",
+  "sito": "https://www.icquasimodoagrigento.it/",
+  "tentativi": [
+   [
+    "https://www.icquasimodoagrigento.edu.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://www.icquasimodoagrigento.edu.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "https://icquasimodoagrigento.edu.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://icquasimodoagrigento.edu.it/",
+    "pagina non scolastica"
+   ]
+  ]
+ },
  "AGIC82800Q": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -312,6 +337,20 @@
    [
     "http://icdonmilanicl.edu.it/",
     "HTTP 403"
+   ]
+  ]
+ },
+ "CLIC83200Q": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "recuperato",
+  "nuovo": "https://istitutocomprensivoromagnoligela.edu.it/",
+  "sito": "https://istitutocomprensivoromagnoligela.edu.it/",
+  "tentativi": [
+   [
+    "https://www.istitutocomprensivoromagnoligela.edu.it/",
+    "OK"
    ]
   ]
  },
@@ -1063,18 +1102,6 @@
   "tentativi": [
    [
     "https://www.icvittorinisolarino.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.icvittorinisolarino.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://icvittorinisolarino.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://icvittorinisolarino.edu.it/",
     "OK"
    ]
   ]
@@ -1105,8 +1132,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.marionuccio.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.marionuccio.edu.it/",
   "tentativi": [
    [
@@ -1115,7 +1141,15 @@
    ],
    [
     "http://www.marionuccio.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "https://marionuccio.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://marionuccio.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -1215,20 +1249,6 @@
    [
     "http://liceoruggierimarsala.edu.it/",
     "HTTP 509"
-   ]
-  ]
- },
- "TPTD03000E": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://itetgaribaldi.edu.it/",
-  "sito": "https://itetgaribaldi.edu.it/",
-  "tentativi": [
-   [
-    "https://www.itetgaribaldi.edu.it/",
-    "OK"
    ]
   ]
  }
