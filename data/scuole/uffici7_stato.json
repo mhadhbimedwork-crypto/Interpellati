@@ -6,12 +6,12 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://atavellino.it/": {
+"https://monza.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Avellino",
+"provincia": "Monza e Brianza",
 "avvisi": 0,
-"errore": null
+"errore": "SSLError"
 },
 "https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
@@ -34,13 +34,6 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://monza.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://rn.istruzioneer.gov.it/category/personale-docente/interpelli_docenti/": {
 "grezzi": 0,
 "scartati": [],
@@ -55,15 +48,15 @@
 "avvisi": 0,
 "errore": null
 },
-"https://ra.istruzioneer.gov.it/": {
-"grezzi": 0,
+"https://pc.istruzioneer.gov.it/": {
+"grezzi": 2,
 "scartati": [],
-"provincia": "Ravenna",
-"avvisi": 0,
+"provincia": "Piacenza",
+"avvisi": 2,
 "errore": null
 },
 "https://sr.usr.sicilia.it/": {
-"grezzi": 15,
+"grezzi": 5,
 "scartati": [
 "https://twitter.com/home?status=Interpello per incarico a T.D. per la Scuola Secondaria di II grado – classe d",
 "https://sr.usr.sicilia.it/category/news/",
@@ -71,7 +64,14 @@
 "https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/"
 ],
 "provincia": "Siracusa",
-"avvisi": 4,
+"avvisi": 1,
+"errore": null
+},
+"https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Nuoro",
+"avvisi": 0,
 "errore": null
 },
 "https://belluno.istruzioneveneto.gov.it/": {
@@ -81,10 +81,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
+"https://atavellino.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Nuoro",
+"provincia": "Avellino",
 "avvisi": 0,
 "errore": null
 },
@@ -95,11 +95,16 @@
 "avvisi": 7,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Piacenza",
-"avvisi": 1,
+"https://ra.istruzioneer.gov.it/": {
+"grezzi": 18,
+"scartati": [
+"https://web.spaggiari.eu/sdg2/AlboOnline/RAIP0011",
+"https://www.portaleargo.it/albopretorio/online/",
+"https://www.icrandi.edu.it/albo_pretorio_dettaglio.asp?id=1244",
+"https://www.icfaenzasanrocco.edu.it/albo-online"
+],
+"provincia": "Ravenna",
+"avvisi": 14,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/": {
@@ -137,10 +142,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://verona.istruzioneveneto.gov.it/": {
+"https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Verona",
+"provincia": "Crotone",
 "avvisi": 0,
 "errore": null
 },
@@ -151,26 +156,10 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://fc.istruzioneer.gov.it/": {
-"grezzi": 17,
-"scartati": [
-"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2026-27/"
-],
-"provincia": "Forlì-Cesena",
-"avvisi": 16,
-"errore": null
-},
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"https://verona.istruzioneveneto.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Udine",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Crotone",
+"provincia": "Verona",
 "avvisi": 0,
 "errore": null
 },
@@ -184,6 +173,15 @@
 ],
 "provincia": "Pesaro e Urbino",
 "avvisi": 2,
+"errore": null
+},
+"https://fc.istruzioneer.gov.it/": {
+"grezzi": 17,
+"scartati": [
+"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2026-27/"
+],
+"provincia": "Forlì-Cesena",
+"avvisi": 16,
 "errore": null
 },
 "https://www.uspbenevento.it/": {
@@ -202,6 +200,18 @@
 "avvisi": 1,
 "errore": null
 },
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli": {
+"grezzi": 13,
+"scartati": [
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2158-avviso-di-interpello-aric81100b-c-d-c-eeee",
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2156-avviso-di-interpello-aric81300e-c-d-c-adee",
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2155-avviso-di-interpello-aric842003-c-d-c-eeee",
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2154-avviso-di-interpello-aric81100b-cdc-eeee-a"
+],
+"provincia": "Arezzo",
+"avvisi": 1,
+"errore": null
+},
 "https://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -216,25 +226,6 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli": {
-"grezzi": 13,
-"scartati": [
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2158-avviso-di-interpello-aric81100b-c-d-c-eeee",
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2156-avviso-di-interpello-aric81300e-c-d-c-adee",
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2155-avviso-di-interpello-aric842003-c-d-c-eeee",
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2154-avviso-di-interpello-aric81100b-cdc-eeee-a"
-],
-"provincia": "Arezzo",
-"avvisi": 1,
-"errore": null
-},
-"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Caserta",
-"avvisi": 1,
-"errore": null
-},
 "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
 "grezzi": 24,
 "scartati": [],
@@ -242,16 +233,23 @@
 "avvisi": 24,
 "errore": null
 },
-"https://www.uspsi.it/": {
-"grezzi": 40,
+"https://www.istruzioneatprc.it/category/recl/int/": {
+"grezzi": 20,
 "scartati": [
-"https://www.uspsi.it/uspsiena/albo/",
-"https://www.uspsi.it/uspsiena/docenti/",
-"https://www.uspsi.it/uspsiena/graduatorie-provinciali/",
-"https://www.uspsi.it/uspsiena/news/"
+"https://www.istruzioneatprc.it/category/recl/int/",
+"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-ai56/",
+"https://www.istruzioneatprc.it/interpelloliceofermi-nuoro-a041/",
+"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-eeem/"
 ],
-"provincia": "Siena",
-"avvisi": 33,
+"provincia": "Reggio Calabria",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Caserta",
+"avvisi": 0,
 "errore": null
 },
 "https://www.uspascolipiceno.it/": {
@@ -266,8 +264,20 @@
 "avvisi": 2,
 "errore": null
 },
+"https://www.uspsi.it/": {
+"grezzi": 40,
+"scartati": [
+"https://www.uspsi.it/uspsiena/albo/",
+"https://www.uspsi.it/uspsiena/docenti/",
+"https://www.uspsi.it/uspsiena/graduatorie-provinciali/",
+"https://www.uspsi.it/uspsiena/news/"
+],
+"provincia": "Siena",
+"avvisi": 33,
+"errore": null
+},
 "https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/": {
-"grezzi": 896,
+"grezzi": 898,
 "scartati": [
 "https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-nannini-per-la-formazione-di-ele",
 "https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-i-p-s-barone-de-franceschi-a-pacinotti-cl-conc-",
@@ -275,13 +285,13 @@
 "https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-libero-andreotti-supplenza-breve-classe-di-"
 ],
 "provincia": "Pistoia",
-"avvisi": 25,
+"avvisi": 27,
 "errore": null
 },
-"https://www.istruzioneatprc.it/category/recl/int/": {
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Reggio Calabria",
+"provincia": "Udine",
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
