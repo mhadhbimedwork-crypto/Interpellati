@@ -1,17 +1,17 @@
 {
-"https://lnx.uspistruzione.fr.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cremona",
 "avvisi": 0,
 "errore": null
+},
+"https://bergamo.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://cremona.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -27,12 +27,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://bergamo.istruzionelombardia.gov.it/": {
+"https://lnx.uspistruzione.fr.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Bergamo",
+"provincia": "Frosinone",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "ConnectionError"
 },
 "https://atcampobasso.it/argomento/servizi/servizi-al-personale-scolastico/interpelli-nazionali/": {
 "grezzi": 0,
@@ -42,20 +42,13 @@
 "errore": null
 },
 "https://re.istruzioneer.gov.it/": {
-"grezzi": 24,
+"grezzi": 23,
 "scartati": [
 "https://re.istruzioneer.gov.it/category/docenti/",
 "https://re.istruzioneer.gov.it/category/docenti/interpello/"
 ],
 "provincia": "Reggio Emilia",
-"avvisi": 22,
-"errore": null
-},
-"https://cl-en.usr.sicilia.it/": {
-"grezzi": 9,
-"scartati": [],
-"provincia": "Enna",
-"avvisi": 9,
+"avvisi": 21,
 "errore": null
 },
 "https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
@@ -71,6 +64,13 @@
 "provincia": "Varese",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://cl-en.usr.sicilia.it/": {
+"grezzi": 8,
+"scartati": [],
+"provincia": "Enna",
+"avvisi": 8,
+"errore": null
 },
 "https://pa.usr.sicilia.it/": {
 "grezzi": 2,
@@ -94,29 +94,15 @@
 "errore": null
 },
 "https://t.me/s/usr_sicilia": {
-"grezzi": 35,
+"grezzi": 30,
 "scartati": [
-"https://usr.sicilia.it/?p=37026",
-"https://usr.sicilia.it/?p=37027",
 "https://usr.sicilia.it/?p=37037",
-"https://usr.sicilia.it/?p=37048"
+"https://usr.sicilia.it/?p=37048",
+"https://usr.sicilia.it/?p=37062",
+"https://usr.sicilia.it/?p=37073"
 ],
 "provincia": null,
-"avvisi": 9,
-"errore": null
-},
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 2,
-"errore": null
-},
-"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Catanzaro",
-"avvisi": 0,
+"avvisi": 5,
 "errore": null
 },
 "https://fe.istruzioneer.gov.it/": {
@@ -129,34 +115,6 @@
 ],
 "provincia": "Ferrara",
 "avvisi": 30,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/mc-events/napoli_seminario-regionale_lo-sviluppo-del-servizio-di-scuola-in-ospedale-e-di-istruzione-domiciliare/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Napoli",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/torino/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Torino",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vercelli",
-"avvisi": 0,
 "errore": null
 },
 "https://www.csateramo.it/wpusp/archive/category/news": {
@@ -183,13 +141,46 @@
 "avvisi": 7,
 "errore": null
 },
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 24,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
-],
-"provincia": "Rovigo",
-"avvisi": 23,
+"https://www.istruzionepiemonte.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vercelli",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/mc-events/napoli_seminario-regionale_lo-sviluppo-del-servizio-di-scuola-in-ospedale-e-di-istruzione-domiciliare/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Napoli",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/torino/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Torino",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
+"avvisi": 0,
+"errore": null
+},
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 2,
+"errore": null
+},
+"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Catanzaro",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionerovigo.it/": {
@@ -206,20 +197,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.uspcagliari.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cagliari",
-"avvisi": 0,
-"errore": "HTTP 403"
-},
-"https://www.istruzionematera.it/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Matera",
-"avvisi": 3,
-"errore": null
-},
 "https://www.mim.gov.it/web/cagliari/": {
 "grezzi": 21,
 "scartati": [
@@ -232,18 +209,46 @@
 "avvisi": 8,
 "errore": null
 },
-"https://www.istruzionegenova.gov.it/": {
+"https://www.uspcagliari.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Genova",
+"provincia": "Cagliari",
 "avvisi": 0,
+"errore": "HTTP 403"
+},
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
+"grezzi": 105,
+"scartati": [
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/tag/a041/",
+"https://www.atpromaistruzione.it/atp/tag/aaaa/",
+"https://www.atpromaistruzione.it/atp/tag/adeee/"
+],
+"provincia": "Roma",
+"avvisi": 20,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.prato.it/": {
+"grezzi": 7,
+"scartati": [],
+"provincia": "Prato",
+"avvisi": 7,
+"errore": null
+},
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 24,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
+],
+"provincia": "Rovigo",
+"avvisi": 23,
 "errore": null
 },
 "https://www.usr.sicilia.it/feed/": {
-"grezzi": 2,
+"grezzi": 3,
 "scartati": [],
 "provincia": null,
-"avvisi": 2,
+"avvisi": 3,
 "errore": null
 },
 "https://www.istruzionebat.it/category/interpello/": {
@@ -258,25 +263,25 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
-"grezzi": 103,
-"scartati": [
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/tag/a041/",
-"https://www.atpromaistruzione.it/atp/tag/aaaa/",
-"https://www.atpromaistruzione.it/atp/tag/adeee/"
-],
-"provincia": "Roma",
-"avvisi": 20,
+"https://www.istruzionegenova.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Genova",
+"avvisi": 0,
 "errore": null
 },
-"https://www.ufficioscolasticoprovinciale.prato.it/": {
-"grezzi": 16,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.prato.it/Mese/novita/"
-],
-"provincia": "Prato",
-"avvisi": 15,
+"https://www.istruzionematera.it/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "Matera",
+"avvisi": 3,
+"errore": null
+},
+"https://www.ustms.it/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "Massa-Carrara",
+"avvisi": 3,
 "errore": null
 },
 "https://pc.istruzioneer.gov.it/interpelli/": {
@@ -291,11 +296,15 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.ustms.it/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Massa-Carrara",
-"avvisi": 3,
+"https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
+"grezzi": 36,
+"scartati": [
+"https://www.uat-napoli.it/category/docenti/",
+"https://www.uat-napoli.it/tag/avvisi/",
+"https://www.uat-napoli.it/tag/interpelli-personale-docente/"
+],
+"provincia": "Napoli",
+"avvisi": 33,
 "errore": null
 },
 "https://www.uspsi.it/?cat=264": {
@@ -311,7 +320,7 @@
 "errore": null
 },
 "https://www.uspascolipiceno.it/wordpress/": {
-"grezzi": 8,
+"grezzi": 16,
 "scartati": [
 "https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola",
 "https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
@@ -330,17 +339,6 @@
 ],
 "provincia": "Foggia",
 "avvisi": 24,
-"errore": null
-},
-"https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
-"grezzi": 38,
-"scartati": [
-"https://www.uat-napoli.it/category/docenti/",
-"https://www.uat-napoli.it/tag/avvisi/",
-"https://www.uat-napoli.it/tag/interpelli-personale-docente/"
-],
-"provincia": "Napoli",
-"avvisi": 35,
 "errore": null
 }
 }
