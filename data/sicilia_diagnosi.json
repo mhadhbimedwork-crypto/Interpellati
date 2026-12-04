@@ -340,20 +340,6 @@
    ]
   ]
  },
- "CLIC83200Q": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://istitutocomprensivoromagnoligela.edu.it/",
-  "sito": "https://istitutocomprensivoromagnoligela.edu.it/",
-  "tentativi": [
-   [
-    "https://www.istitutocomprensivoromagnoligela.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "CLIC83300G": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -970,6 +956,31 @@
    ]
   ]
  },
+ "MEIC876009": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 403",
+  "motivo": "risponde ma con errore: HTTP 403",
+  "sito": "https://ictorregrotta.edu.it/",
+  "tentativi": [
+   [
+    "https://www.ictorregrotta.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "http://www.ictorregrotta.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://ictorregrotta.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "http://ictorregrotta.edu.it/",
+    "HTTP 403"
+   ]
+  ]
+ },
  "PAIC817007": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -1096,13 +1107,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "SSLError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icvittorinisolarino.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.icvittorinisolarino.edu.it/",
   "tentativi": [
    [
     "https://www.icvittorinisolarino.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.icvittorinisolarino.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://icvittorinisolarino.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://icvittorinisolarino.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -1231,24 +1253,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.liceoruggierimarsala.edu.it/",
   "sito": "https://www.liceoruggierimarsala.edu.it/",
   "tentativi": [
    [
     "https://www.liceoruggierimarsala.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.liceoruggierimarsala.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://liceoruggierimarsala.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://liceoruggierimarsala.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  }
