@@ -377,13 +377,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icmontemurro.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.icmontemurro.edu.it/",
   "tentativi": [
    [
     "https://www.icmontemurro.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.icmontemurro.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://icmontemurro.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://icmontemurro.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -633,20 +644,6 @@
    ]
   ]
  },
- "BATD21000D": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://www.devitidemarco.edu.it/",
-  "sito": "https://www.devitidemarco.edu.it/",
-  "tentativi": [
-   [
-    "https://www.devitidemarco.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "BATE02000T": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -746,20 +743,6 @@
    ]
   ]
  },
- "BRIC811008": {
-  "dns_pubblico": "no",
-  "dns_runner": false,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.istitutocomprensivosanteliacommenda.edu.it/",
-  "sito": "https://www.comprensivosanteliacommenda.gov.it/",
-  "tentativi": [
-   [
-    "https://www.istitutocomprensivosanteliacommenda.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "BRIC820003": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -855,24 +838,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.iclatiano.edu.it/",
   "sito": "https://www.iclatiano.edu.it/",
   "tentativi": [
    [
     "https://www.iclatiano.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.iclatiano.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://iclatiano.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://iclatiano.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -929,13 +901,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icgiovannixxiiimoro.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.icgiovannixxiiimoro.edu.it/",
   "tentativi": [
    [
     "https://www.icgiovannixxiiimoro.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.icgiovannixxiiimoro.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://icgiovannixxiiimoro.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://icgiovannixxiiimoro.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -1034,8 +1017,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.salveminionline.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.salveminionline.edu.it/",
   "tentativi": [
    [
@@ -1044,7 +1026,15 @@
    ],
    [
     "http://www.salveminionline.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "https://salveminionline.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://salveminionline.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -1504,20 +1494,6 @@
    ]
   ]
  },
- "CZIS019007": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ReadTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://www.polotecnologico.edu.it/",
-  "sito": "https://www.polotecnologico.edu.it/",
-  "tentativi": [
-   [
-    "https://www.polotecnologico.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "CZMM00300E": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -1538,8 +1514,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.itmalafarina.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.itmalafarina.edu.it/",
   "tentativi": [
    [
@@ -1548,7 +1523,15 @@
    ],
    [
     "http://www.itmalafarina.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "https://itmalafarina.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://itmalafarina.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -1570,7 +1553,8 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icgreenascolisatriano.edu.it/",
   "sito": "https://www.icgreenascolisatriano.edu.it/",
   "tentativi": [
    [
@@ -1587,7 +1571,7 @@
    ],
    [
     "http://icgreenascolisatriano.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -1995,7 +1979,8 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://trinchesemartano.edu.it/",
   "sito": "https://www.trinchesemartano.edu.it/",
   "tentativi": [
    [
@@ -2008,11 +1993,7 @@
    ],
    [
     "https://trinchesemartano.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://trinchesemartano.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -2067,7 +2048,8 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.iisslanocemaglie.edu.it/",
   "sito": "https://www.iisslanocemaglie.edu.it/",
   "tentativi": [
    [
@@ -2080,27 +2062,7 @@
    ],
    [
     "https://iisslanocemaglie.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://iisslanocemaglie.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://www.iisslanocemaglie.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://www.iisslanocemaglie.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "https://iisslanocemaglie.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://iisslanocemaglie.it/",
-    "pagina non scolastica"
+    "OK"
    ]
   ]
  },
@@ -2319,24 +2281,6 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.itdeleddalecce.edu.it/",
-  "sito": "https://www.itdeleddalecce.edu.it/",
-  "tentativi": [
-   [
-    "https://www.itdeleddalecce.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.itdeleddalecce.edu.it/",
-    "OK"
-   ]
-  ]
- },
- "LETE010002": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 509",
   "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.itdeleddalecce.edu.it/",
   "tentativi": [
@@ -2355,6 +2299,20 @@
    [
     "http://itdeleddalecce.edu.it/",
     "HTTP 509"
+   ]
+  ]
+ },
+ "LETE010002": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.itdeleddalecce.edu.it/",
+  "sito": "https://www.itdeleddalecce.edu.it/",
+  "tentativi": [
+   [
+    "https://www.itdeleddalecce.edu.it/",
+    "OK"
    ]
   ]
  },
@@ -2434,24 +2392,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.iccatanosodegasperi.edu.it/",
   "sito": "https://www.iccatanosodegasperi.edu.it/",
   "tentativi": [
    [
     "https://www.iccatanosodegasperi.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.iccatanosodegasperi.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://iccatanosodegasperi.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://iccatanosodegasperi.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -2459,24 +2406,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icmarinadigioiosamammola.edu.it/",
   "sito": "https://www.icmarinadigioiosamammola.edu.it/",
   "tentativi": [
    [
     "https://www.icmarinadigioiosamammola.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.icmarinadigioiosamammola.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://icmarinadigioiosamammola.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://icmarinadigioiosamammola.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -2484,8 +2420,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icsanluca-bovalino.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.icsanluca-bovalino.edu.it/",
   "tentativi": [
    [
@@ -2494,7 +2429,15 @@
    ],
    [
     "http://www.icsanluca-bovalino.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "https://icsanluca-bovalino.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://icsanluca-bovalino.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -2619,7 +2562,8 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icdeamicis-plati.edu.it/",
   "sito": "https://www.icdeamicis-plati.edu.it/",
   "tentativi": [
    [
@@ -2636,7 +2580,7 @@
    ],
    [
     "http://icdeamicis-plati.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -2736,8 +2680,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icsiderno.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.icsiderno.edu.it/",
   "tentativi": [
    [
@@ -2754,7 +2697,7 @@
    ],
    [
     "http://icsiderno.edu.it/",
-    "OK"
+    "HTTP 509"
    ]
   ]
  },
@@ -2912,8 +2855,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.iisseveri.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 403",
   "sito": "https://www.iisseveri.edu.it/",
   "tentativi": [
    [
@@ -2942,7 +2884,11 @@
    ],
    [
     "https://iisseveri.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://iisseveri.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -3182,7 +3128,8 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "ConnectTimeout",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.ipalbturvillasangiovanni.edu.it/",
   "sito": "https://www.ipalbturvillasangiovanni.edu.it/",
   "tentativi": [
    [
@@ -3199,7 +3146,7 @@
    ],
    [
     "http://ipalbturvillasangiovanni.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
