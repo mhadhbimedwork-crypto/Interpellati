@@ -6,17 +6,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://lodi.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lodi",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://milano.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Milano",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://lodi.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lodi",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -69,6 +69,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://padova.istruzioneveneto.gov.it/": {
+"grezzi": 41,
+"scartati": [],
+"provincia": "Padova",
+"avvisi": 41,
+"errore": null
+},
 "https://tp.usr.sicilia.it/": {
 "grezzi": 21,
 "scartati": [
@@ -93,22 +100,8 @@
 "avvisi": 4,
 "errore": null
 },
-"https://vicenza.istruzioneveneto.gov.it/avvisi-interpelli-docenti-vicenza/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
-"https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 41,
-"scartati": [],
-"provincia": "Padova",
-"avvisi": 41,
-"errore": null
-},
 "https://fe.istruzioneer.gov.it/category/assunzioni-e-concorsi/interpelli_docenti/": {
-"grezzi": 74,
+"grezzi": 61,
 "scartati": [
 "https://fe.istruzioneer.gov.it/tag/a041/",
 "https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
@@ -116,7 +109,7 @@
 "https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
 ],
 "provincia": "Ferrara",
-"avvisi": 36,
+"avvisi": 27,
 "errore": null
 },
 "https://venezia.istruzioneveneto.gov.it/": {
@@ -130,6 +123,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://vicenza.istruzioneveneto.gov.it/avvisi-interpelli-docenti-vicenza/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionepiacenza.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -137,11 +137,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/": {
-"grezzi": 26,
+"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
+"grezzi": 0,
 "scartati": [],
-"provincia": "Rovigo",
-"avvisi": 26,
+"provincia": "Biella",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
@@ -165,22 +165,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://re.istruzioneer.gov.it/category/docenti/": {
-"grezzi": 59,
-"scartati": [
-"https://re.istruzioneer.gov.it/category/docenti/",
-"https://re.istruzioneer.gov.it/category/docenti/interpello/",
-"https://re.istruzioneer.gov.it/",
-"https://re.istruzioneer.gov.it/category/docenti/"
-],
-"provincia": "Reggio Emilia",
-"avvisi": 34,
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/": {
+"grezzi": 26,
+"scartati": [],
+"provincia": "Rovigo",
+"avvisi": 26,
 "errore": null
 },
-"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
+"https://www.istruzionesavona.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Biella",
+"provincia": "Savona",
 "avvisi": 0,
 "errore": null
 },
@@ -191,11 +186,16 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://www.istruzionesavona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Savona",
-"avvisi": 0,
+"https://re.istruzioneer.gov.it/category/docenti/": {
+"grezzi": 61,
+"scartati": [
+"https://re.istruzioneer.gov.it/category/docenti/",
+"https://re.istruzioneer.gov.it/category/docenti/interpello/",
+"https://re.istruzioneer.gov.it/",
+"https://re.istruzioneer.gov.it/category/docenti/"
+],
+"provincia": "Reggio Emilia",
+"avvisi": 34,
 "errore": null
 },
 "https://www.usp-rieti.it/feed/": {
@@ -204,13 +204,6 @@
 "provincia": "Rieti",
 "avvisi": 4,
 "errore": null
-},
-"http://www.uspmc.sinp.net/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Macerata",
-"avvisi": 0,
-"errore": "ConnectTimeout"
 },
 "https://www.istruzione.calabria.it/vibovalentia/": {
 "grezzi": 8,
@@ -223,6 +216,13 @@
 "provincia": "Vibo Valentia",
 "avvisi": 0,
 "errore": null
+},
+"http://www.uspmc.sinp.net/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Macerata",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://uspistruzione.fr.it/wp2/category/interpello-nazionale/": {
 "grezzi": 16,
@@ -241,6 +241,18 @@
 "scartati": [],
 "provincia": "Firenze",
 "avvisi": 9,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
+"grezzi": 901,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-leonardo-da-vinci-conferimento-un-posto-a-2",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ic-salutati-cavalcanti-buggiano-posto-comune-sc",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-nannini-per-la-formazione-di-ele"
+],
+"provincia": "Pistoia",
+"avvisi": 27,
 "errore": null
 },
 "https://www.istruzioneimperia.gov.it/": {
@@ -262,18 +274,6 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.istruzione-ancona.it/category/docenti/": {
-"grezzi": 68,
-"scartati": [
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
-"https://www.istruzione-ancona.it/author/veroli/",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
-],
-"provincia": "Ancona",
-"avvisi": 17,
-"errore": null
-},
 "https://www.usr.sicilia.it/": {
 "grezzi": 21,
 "scartati": [
@@ -284,18 +284,6 @@
 ],
 "provincia": "Palermo",
 "avvisi": 12,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
-"grezzi": 901,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-leonardo-da-vinci-conferimento-un-posto-a-2",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ic-salutati-cavalcanti-buggiano-posto-comune-sc",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-nannini-per-la-formazione-di-ele"
-],
-"provincia": "Pistoia",
-"avvisi": 27,
 "errore": null
 },
 "https://www.istruzionebrindisi.it/category/interpelli/": {
@@ -310,13 +298,6 @@
 "avvisi": 7,
 "errore": null
 },
-"https://www.csa.fi.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Firenze",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.uspbari.it/": {
 "grezzi": 42,
 "scartati": [
@@ -328,6 +309,25 @@
 "provincia": "Bari",
 "avvisi": 12,
 "errore": null
+},
+"https://www.istruzione-ancona.it/category/docenti/": {
+"grezzi": 68,
+"scartati": [
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
+"https://www.istruzione-ancona.it/author/veroli/",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
+],
+"provincia": "Ancona",
+"avvisi": 17,
+"errore": null
+},
+"https://www.csa.fi.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Firenze",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.ustlecce.it/index.php/interpelli": {
 "grezzi": 39,
