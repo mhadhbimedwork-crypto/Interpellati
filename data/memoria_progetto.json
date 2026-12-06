@@ -3083,10 +3083,10 @@
 {
 "data": "2026-12-06",
 "scuole": 7780,
-"verdi": 7126,
-"arancioni": 25,
-"rossi": 629,
-"percentuale_verdi": 91.6,
+"verdi": 7144,
+"arancioni": 9,
+"rossi": 627,
+"percentuale_verdi": 91.8,
 "per_regione": {
 "Abruzzo": {
 "verde": 194,
@@ -3099,13 +3099,13 @@
 "rosso": 7
 },
 "Calabria": {
-"verde": 279,
-"arancione": 1,
+"verde": 280,
+"arancione": 0,
 "rosso": 39
 },
 "Campania": {
-"verde": 821,
-"arancione": 0,
+"verde": 820,
+"arancione": 1,
 "rosso": 50
 },
 "Emilia-Romagna": {
@@ -3119,9 +3119,9 @@
 "rosso": 14
 },
 "Lazio": {
-"verde": 659,
+"verde": 661,
 "arancione": 1,
-"rosso": 54
+"rosso": 52
 },
 "Liguria": {
 "verde": 166,
@@ -3134,8 +3134,8 @@
 "rosso": 85
 },
 "Marche": {
-"verde": 143,
-"arancione": 1,
+"verde": 144,
+"arancione": 0,
 "rosso": 31
 },
 "Molise": {
@@ -3144,28 +3144,28 @@
 "rosso": 2
 },
 "Piemonte": {
-"verde": 489,
-"arancione": 0,
+"verde": 488,
+"arancione": 1,
 "rosso": 39
 },
 "Puglia": {
-"verde": 533,
-"arancione": 13,
+"verde": 546,
+"arancione": 0,
 "rosso": 39
 },
 "Sardegna": {
-"verde": 222,
-"arancione": 2,
+"verde": 223,
+"arancione": 1,
 "rosso": 17
 },
 "Sicilia": {
-"verde": 682,
-"arancione": 1,
+"verde": 681,
+"arancione": 2,
 "rosso": 50
 },
 "Toscana": {
-"verde": 435,
-"arancione": 3,
+"verde": 438,
+"arancione": 0,
 "rosso": 33
 },
 "Trentino-Alto Adige": {
@@ -6964,7 +6964,7 @@
 "data": "2026-12-06",
 "tipo": "causa",
 "causa": "irraggiungibile da 29 giorni",
-"scuole": 171
+"scuole": 169
 },
 {
 "data": "2026-12-06",
@@ -6975,14 +6975,14 @@
 {
 "data": "2026-12-06",
 "tipo": "causa",
-"causa": "errore recente",
-"scuole": 25
+"causa": "irraggiungibile da 28 giorni",
+"scuole": 22
 },
 {
 "data": "2026-12-06",
 "tipo": "causa",
-"causa": "irraggiungibile da 28 giorni",
-"scuole": 22
+"causa": "errore recente",
+"scuole": 9
 },
 {
 "data": "2026-12-06",
@@ -7005,102 +7005,72 @@
 {
 "data": "2026-12-06",
 "tipo": "recuperate",
-"scuole": 13,
+"scuole": 21,
 "esempi": [
 {
-"codice": "CTIC83400C",
-"nome": "IC FEDERICO II DI SVEVIA",
+"codice": "RMIC8FJ00B",
+"nome": "IC TERESA SARTI",
+"prima": "rosso"
+},
+{
+"codice": "RMIC8E900B",
+"nome": "I. C. ELISA SCALA",
+"prima": "rosso"
+},
+{
+"codice": "FIMM16500D",
+"nome": "MEDIA ANNESSA EDUC. ANNUNZIATA",
 "prima": "arancione"
 },
 {
-"codice": "LTIC85100N",
-"nome": "TORQUATO TASSO",
-"prima": "rosso"
+"codice": "ANIS00400L",
+"nome": "VANVITELLI - STRACCA - ANGELINI",
+"prima": "arancione"
 },
 {
-"codice": "RMIC8BU00G",
-"nome": "GROTTAFERRATA-SAN NILO",
-"prima": "rosso"
+"codice": "SIIS00400L",
+"nome": "IS \"CASELLI\"",
+"prima": "arancione"
 },
 {
-"codice": "RMIC8CP00E",
-"nome": "IC CASTELVERDE",
-"prima": "rosso"
+"codice": "FIPC180001",
+"nome": "SCUOLE INTERNE C/O EDUCANDATO SS.ANNUNZI",
+"prima": "arancione"
 },
 {
-"codice": "RMIC89900T",
-"nome": "IC ALBERTO MANZI-GUIDONIA",
-"prima": "rosso"
+"codice": "ORIS011007",
+"nome": "I.I.S. \"DE CASTRO-CONTINI\"",
+"prima": "arancione"
 },
 {
-"codice": "RMIC876005",
-"nome": "GIACOMO MATTEOTTI",
-"prima": "rosso"
-},
-{
-"codice": "RMIC86700A",
-"nome": "STATALE \"PUBLIO VIBIO MARIANO\"",
-"prima": "rosso"
-},
-{
-"codice": "RMIC8CE00V",
-"nome": "LEONARDO DA VINCI",
-"prima": "rosso"
+"codice": "BAIC83100B",
+"nome": "I.C. \"MARCONI - OLIVA\"",
+"prima": "arancione"
 }
 ]
 },
 {
 "data": "2026-12-06",
 "tipo": "peggiorate",
-"scuole": 18,
+"scuole": 3,
 "esempi": [
 {
-"codice": "FIMM16500D",
-"nome": "MEDIA ANNESSA EDUC. ANNUNZIATA",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "ANIS00400L",
-"nome": "VANVITELLI - STRACCA - ANGELINI",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "FIPC180001",
-"nome": "SCUOLE INTERNE C/O EDUCANDATO SS.ANNUNZI",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "BSTA01000V",
-"nome": "\"G.PASTORI\"",
+"codice": "SRPM01000P",
+"nome": "8 I.I.S.S. \"M.F.QUINTILIANO\"",
 "ora": "arancione",
 "motivo": "errore recente (HTTP 403): si riprova ogni giorno"
 },
 {
-"codice": "ORIS011007",
-"nome": "I.I.S. \"DE CASTRO-CONTINI\"",
+"codice": "CNPS010003",
+"nome": "FOSSANO - \"G.ANCINA\"",
 "ora": "arancione",
-"motivo": "errore recente (ConnectionError): si riprova ogni giorno"
+"motivo": "errore recente (SSLError): si riprova ogni giorno"
 },
 {
-"codice": "BAIC83100B",
-"nome": "I.C. \"MARCONI - OLIVA\"",
+"codice": "AVIC87500G",
+"nome": "I.C. CRISCUOLI",
 "ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "FGIC87400N",
-"nome": "I.C. \"DI VITTORIO - PADRE PIO\"",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "FGIC87300T",
-"nome": "I.C. \"CARDUCCI - PAOLILLO\"",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+"motivo": "errore recente (HTTP 410): si riprova ogni giorno"
 }
 ]
 }
