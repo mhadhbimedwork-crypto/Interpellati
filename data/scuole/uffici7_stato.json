@@ -6,10 +6,10 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://monza.istruzionelombardia.gov.it/": {
+"https://como.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Monza e Brianza",
+"provincia": "Como",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -20,10 +20,10 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://como.istruzionelombardia.gov.it/": {
+"https://monza.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Como",
+"provincia": "Monza e Brianza",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -67,13 +67,6 @@
 "avvisi": 2,
 "errore": null
 },
-"https://belluno.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Belluno",
-"avvisi": 0,
-"errore": null
-},
 "https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
 "grezzi": 0,
 "scartati": [],
@@ -81,10 +74,19 @@
 "avvisi": 0,
 "errore": null
 },
-"https://me.usr.sicilia.it/": {
+"https://fc.istruzioneer.gov.it/": {
+"grezzi": 9,
+"scartati": [
+"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2026-27/"
+],
+"provincia": "Forlì-Cesena",
+"avvisi": 8,
+"errore": null
+},
+"https://belluno.istruzioneveneto.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Messina",
+"provincia": "Belluno",
 "avvisi": 0,
 "errore": null
 },
@@ -98,15 +100,6 @@
 "avvisi": 9,
 "errore": null
 },
-"https://fc.istruzioneer.gov.it/": {
-"grezzi": 9,
-"scartati": [
-"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2026-27/"
-],
-"provincia": "Forlì-Cesena",
-"avvisi": 8,
-"errore": null
-},
 "https://atavellino.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -118,6 +111,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Novara",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/cuneo/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
 "avvisi": 0,
 "errore": null
 },
@@ -142,10 +142,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzionepiemonte.it/cuneo/": {
+"https://me.usr.sicilia.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Cuneo",
+"provincia": "Messina",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Crotone",
 "avvisi": 0,
 "errore": null
 },
@@ -166,13 +173,6 @@
 ],
 "provincia": "Pesaro e Urbino",
 "avvisi": 2,
-"errore": null
-},
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Crotone",
-"avvisi": 0,
 "errore": null
 },
 "https://www.regione.vda.it/istruzione/": {
@@ -208,6 +208,18 @@
 "scartati": [],
 "provincia": "Rieti",
 "avvisi": 2,
+"errore": null
+},
+"https://www.istruzioneatprc.it/category/recl/int/": {
+"grezzi": 20,
+"scartati": [
+"https://www.istruzioneatprc.it/category/recl/int/",
+"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-ai56/",
+"https://www.istruzioneatprc.it/interpelloliceofermi-nuoro-a041/",
+"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-eeem/"
+],
+"provincia": "Reggio Calabria",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
@@ -253,25 +265,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzioneatprc.it/category/recl/int/": {
-"grezzi": 20,
-"scartati": [
-"https://www.istruzioneatprc.it/category/recl/int/",
-"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-ai56/",
-"https://www.istruzioneatprc.it/interpelloliceofermi-nuoro-a041/",
-"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-eeem/"
-],
-"provincia": "Reggio Calabria",
-"avvisi": 0,
-"errore": null
-},
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Udine",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.uspascolipiceno.it/wordpress/interpelli/": {
 "grezzi": 15,
 "scartati": [
@@ -283,6 +276,13 @@
 "provincia": "Fermo",
 "avvisi": 0,
 "errore": null
+},
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Udine",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
 "grezzi": 22,
