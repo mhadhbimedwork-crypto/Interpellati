@@ -1,202 +1,210 @@
 [
-  {
-    "quando": "2026-12-01T00:33:21+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-01T08:33:30+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-01T16:33:33+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-02T00:33:41+01:00",
-    "stato": "allarme",
-    "problema": "Controllo completezza: 15 avvisi mancanti su 222 di riferimento (soglia 10), non grave; nessun guasto di workflow, nessuna issue Sentinella aperta",
-    "azione": "Nessuna modifica al codice: è un divario di dati/copertura, non un errore dello script; da osservare nelle prossime scansioni",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se persiste, valutare le scuole con avvisi mancanti in data/controllo.json"
-  },
-  {
-    "quando": "2026-12-02T08:33:51+01:00",
-    "stato": "allarme",
-    "problema": "Controllo completezza invariato: 15 avvisi mancanti su 222 di riferimento (soglia 10); nessun guasto di workflow, nessuna issue Sentinella",
-    "azione": "Nessuna modifica: divario di copertura dati, non errore dello script; persiste dall'ultimo giro",
-    "pr": null,
-    "serve_all_utente": "Se persiste ancora, esaminare gli avvisi mancanti in data/controllo.json"
-  },
-  {
-    "quando": "2026-12-02T16:33:35+01:00",
-    "stato": "allarme",
-    "problema": "Controllo completezza invariato: 15 avvisi mancanti su 222 (soglia 10); nessuna issue Sentinella, nessun guasto workflow",
-    "azione": "Nessuna modifica al codice: divario di copertura dati, non errore di script; già segnalato nei giri precedenti",
-    "pr": null,
-    "serve_all_utente": "Esaminare gli avvisi mancanti in data/controllo.json se si vuole ridurre il divario"
-  },
-  {
-    "quando": "2026-12-03T00:33:58+01:00",
-    "stato": "allarme",
-    "problema": "Scansione interpelli ferma 7 h (soglia 6 h); completezza: 22 avvisi mancanti su 314 (attenzione)",
-    "azione": "Nessuna modifica al codice: la Sentinella ha già rilanciato il workflow e l'ultimo run (02/12 23:20 UTC) è success, causa transitoria. Issue #23 resta aperta alla Sentinella.",
-    "pr": null,
-    "serve_all_utente": "Nulla subito; verificare al prossimo ciclo che stato torni ok e i 22 mancanti calino."
-  },
-  {
-    "quando": "2026-12-03T08:33:21+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 11 avvisi mancanti su 198 (soglia 10), stato attenzione non grave; nessuna issue Sentinella aperta",
-    "azione": "Nessuna modifica: scarto marginale sopra soglia, non un guasto di codice",
-    "pr": null,
-    "serve_all_utente": "Nulla; se persiste, esaminare data/controllo.json"
-  },
-  {
-    "quando": "2026-12-03T16:33:21+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 11 avvisi mancanti su 198 (soglia 10), stato attenzione non grave; invariato rispetto all'ultimo giro; nessuna issue Sentinella aperta",
-    "azione": "Nessuna modifica al codice: scarto marginale, non un guasto",
-    "pr": null,
-    "serve_all_utente": "Nulla; se persiste ancora, esaminare data/controllo.json"
-  },
-  {
-    "quando": "2026-12-04T00:33+01:00",
-    "stato": "allarme",
-    "problema": "Controllo completezza: 19 avvisi mancanti su 282 di riferimento (soglia 10). Non grave, nessun errore di script/workflow.",
-    "azione": "Nessuna modifica al codice: è un buco di copertura dati, non un guasto.",
-    "pr": null,
-    "serve_all_utente": "Valutare se le fonti mancanti vanno aggiunte; altrimenti si risolve da solo col prossimo giro."
-  },
-  {
-    "quando": "2026-12-04T08:40:00+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 19 avvisi mancanti su 282 (6,7%, soglia 10), stato attenzione; invariato rispetto all'ultimo giro; nessuna issue Sentinella aperta (non verificabile via gh: GraphQL bloccato)",
-    "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto di script/workflow",
-    "pr": null,
-    "serve_all_utente": "Valutare se aggiungere le fonti mancanti (vedi data/controllo.json); altrimenti nulla"
-  },
-  {
-    "quando": "2026-12-04T16:30:00+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 12 mancanti su 182 di riferimento (soglia 10), in calo da 19; nessun errore di script/workflow; issue Sentinella non verificabili (gh GraphQL bloccato, API REST: nessuna issue aperta)",
-    "azione": "Nessuna modifica al codice: buco di copertura dati in miglioramento",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti (data/controllo.json)"
-  },
-  {
-    "quando": "2026-12-05T00:33:09+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 19 mancanti su 254 di riferimento (era 12 su 182 il 04/12); nessun errore di script/workflow; nessuna issue Sentinella aperta",
-    "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto; non toccato nulla",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se i mancanti continuano a crescere valutare nuove fonti"
-  },
-  {
-    "quando": "2026-12-05T08:33:04+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 19 mancanti su 254 di riferimento, invariato dall'ultimo controllo; nessun errore di script/workflow; nessuna issue Sentinella aperta (via API REST)",
-    "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti"
-  },
-  {
-    "quando": "2026-12-05T16:33:21+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 14 mancanti su 156 di riferimento (soglia 10), in calo da 19; nessun errore di script/workflow; nessuna issue Sentinella aperta (REST)",
-    "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti"
-  },
-  {
-    "quando": "2026-12-06T00:33:24+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 14 mancanti su 156 di riferimento, invariato; nessun errore di script/workflow; nessuna issue Sentinella aperta (REST)",
-    "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti"
-  },
-  {
-    "quando": "2026-12-06T08:33:11+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-06T16:33:08+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-07T00:33:07+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-07T08:33:09+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-07T16:33+01:00",
-    "stato": "ok",
-    "problema": "Allarme «Ricerca B015-B017» fermo da 12 h (salute.json delle 14:54 UTC)",
-    "azione": "Nessuna modifica al codice: la sentinella ha già rilanciato il workflow; i run successivi risultano success (15:00, 15:14 UTC) e uno è in corso",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-08T00:33:05+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-08T08:33:06+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-08T16:33:10+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
-    "quando": "2026-12-09T00:33:00+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  }
+ {
+  "quando": "2026-12-01T00:33:21+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-01T08:33:30+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-01T16:33:33+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-02T00:33:41+01:00",
+  "stato": "allarme",
+  "problema": "Controllo completezza: 15 avvisi mancanti su 222 di riferimento (soglia 10), non grave; nessun guasto di workflow, nessuna issue Sentinella aperta",
+  "azione": "Nessuna modifica al codice: è un divario di dati/copertura, non un errore dello script; da osservare nelle prossime scansioni",
+  "pr": null,
+  "serve_all_utente": "Nulla di urgente; se persiste, valutare le scuole con avvisi mancanti in data/controllo.json"
+ },
+ {
+  "quando": "2026-12-02T08:33:51+01:00",
+  "stato": "allarme",
+  "problema": "Controllo completezza invariato: 15 avvisi mancanti su 222 di riferimento (soglia 10); nessun guasto di workflow, nessuna issue Sentinella",
+  "azione": "Nessuna modifica: divario di copertura dati, non errore dello script; persiste dall'ultimo giro",
+  "pr": null,
+  "serve_all_utente": "Se persiste ancora, esaminare gli avvisi mancanti in data/controllo.json"
+ },
+ {
+  "quando": "2026-12-02T16:33:35+01:00",
+  "stato": "allarme",
+  "problema": "Controllo completezza invariato: 15 avvisi mancanti su 222 (soglia 10); nessuna issue Sentinella, nessun guasto workflow",
+  "azione": "Nessuna modifica al codice: divario di copertura dati, non errore di script; già segnalato nei giri precedenti",
+  "pr": null,
+  "serve_all_utente": "Esaminare gli avvisi mancanti in data/controllo.json se si vuole ridurre il divario"
+ },
+ {
+  "quando": "2026-12-03T00:33:58+01:00",
+  "stato": "allarme",
+  "problema": "Scansione interpelli ferma 7 h (soglia 6 h); completezza: 22 avvisi mancanti su 314 (attenzione)",
+  "azione": "Nessuna modifica al codice: la Sentinella ha già rilanciato il workflow e l'ultimo run (02/12 23:20 UTC) è success, causa transitoria. Issue #23 resta aperta alla Sentinella.",
+  "pr": null,
+  "serve_all_utente": "Nulla subito; verificare al prossimo ciclo che stato torni ok e i 22 mancanti calino."
+ },
+ {
+  "quando": "2026-12-03T08:33:21+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 11 avvisi mancanti su 198 (soglia 10), stato attenzione non grave; nessuna issue Sentinella aperta",
+  "azione": "Nessuna modifica: scarto marginale sopra soglia, non un guasto di codice",
+  "pr": null,
+  "serve_all_utente": "Nulla; se persiste, esaminare data/controllo.json"
+ },
+ {
+  "quando": "2026-12-03T16:33:21+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 11 avvisi mancanti su 198 (soglia 10), stato attenzione non grave; invariato rispetto all'ultimo giro; nessuna issue Sentinella aperta",
+  "azione": "Nessuna modifica al codice: scarto marginale, non un guasto",
+  "pr": null,
+  "serve_all_utente": "Nulla; se persiste ancora, esaminare data/controllo.json"
+ },
+ {
+  "quando": "2026-12-04T00:33+01:00",
+  "stato": "allarme",
+  "problema": "Controllo completezza: 19 avvisi mancanti su 282 di riferimento (soglia 10). Non grave, nessun errore di script/workflow.",
+  "azione": "Nessuna modifica al codice: è un buco di copertura dati, non un guasto.",
+  "pr": null,
+  "serve_all_utente": "Valutare se le fonti mancanti vanno aggiunte; altrimenti si risolve da solo col prossimo giro."
+ },
+ {
+  "quando": "2026-12-04T08:40:00+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 19 avvisi mancanti su 282 (6,7%, soglia 10), stato attenzione; invariato rispetto all'ultimo giro; nessuna issue Sentinella aperta (non verificabile via gh: GraphQL bloccato)",
+  "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto di script/workflow",
+  "pr": null,
+  "serve_all_utente": "Valutare se aggiungere le fonti mancanti (vedi data/controllo.json); altrimenti nulla"
+ },
+ {
+  "quando": "2026-12-04T16:30:00+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 12 mancanti su 182 di riferimento (soglia 10), in calo da 19; nessun errore di script/workflow; issue Sentinella non verificabili (gh GraphQL bloccato, API REST: nessuna issue aperta)",
+  "azione": "Nessuna modifica al codice: buco di copertura dati in miglioramento",
+  "pr": null,
+  "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti (data/controllo.json)"
+ },
+ {
+  "quando": "2026-12-05T00:33:09+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 19 mancanti su 254 di riferimento (era 12 su 182 il 04/12); nessun errore di script/workflow; nessuna issue Sentinella aperta",
+  "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto; non toccato nulla",
+  "pr": null,
+  "serve_all_utente": "Nulla di urgente; se i mancanti continuano a crescere valutare nuove fonti"
+ },
+ {
+  "quando": "2026-12-05T08:33:04+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 19 mancanti su 254 di riferimento, invariato dall'ultimo controllo; nessun errore di script/workflow; nessuna issue Sentinella aperta (via API REST)",
+  "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto",
+  "pr": null,
+  "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti"
+ },
+ {
+  "quando": "2026-12-05T16:33:21+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 14 mancanti su 156 di riferimento (soglia 10), in calo da 19; nessun errore di script/workflow; nessuna issue Sentinella aperta (REST)",
+  "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto",
+  "pr": null,
+  "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti"
+ },
+ {
+  "quando": "2026-12-06T00:33:24+01:00",
+  "stato": "allarme",
+  "problema": "Completezza: 14 mancanti su 156 di riferimento, invariato; nessun errore di script/workflow; nessuna issue Sentinella aperta (REST)",
+  "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto",
+  "pr": null,
+  "serve_all_utente": "Nulla di urgente; se persiste valutare nuove fonti"
+ },
+ {
+  "quando": "2026-12-06T08:33:11+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-06T16:33:08+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-07T00:33:07+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-07T08:33:09+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-07T16:33+01:00",
+  "stato": "ok",
+  "problema": "Allarme «Ricerca B015-B017» fermo da 12 h (salute.json delle 14:54 UTC)",
+  "azione": "Nessuna modifica al codice: la sentinella ha già rilanciato il workflow; i run successivi risultano success (15:00, 15:14 UTC) e uno è in corso",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-08T00:33:05+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-08T08:33:06+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-08T16:33:10+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-09T00:33:00+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ },
+ {
+  "quando": "2026-12-09T08:33:13+01:00",
+  "stato": "ok",
+  "problema": "",
+  "azione": "Tutto ok, nessuna azione",
+  "pr": null,
+  "serve_all_utente": ""
+ }
 ]
