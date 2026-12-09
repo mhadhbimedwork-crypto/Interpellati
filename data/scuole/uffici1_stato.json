@@ -1,11 +1,4 @@
 {
-"http://www.ustcremona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": null
-},
 "https://lnx.uspistruzione.fr.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -13,10 +6,17 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://lecco.istruzionelombardia.gov.it/": {
+"http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Lecco",
+"provincia": "Cremona",
+"avvisi": 0,
+"errore": null
+},
+"https://bergamo.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -27,10 +27,10 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://bergamo.istruzionelombardia.gov.it/": {
+"https://lecco.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Bergamo",
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -41,6 +41,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Salerno",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://re.istruzioneer.gov.it/": {
 "grezzi": 16,
 "scartati": [
@@ -49,22 +56,6 @@
 ],
 "provincia": "Reggio Emilia",
 "avvisi": 14,
-"errore": null
-},
-"https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Salerno",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://pa.usr.sicilia.it/": {
-"grezzi": 2,
-"scartati": [
-"https://pa.usr.sicilia.it/"
-],
-"provincia": "Palermo",
-"avvisi": 1,
 "errore": null
 },
 "https://varese.istruzionelombardia.gov.it/": {
@@ -79,6 +70,15 @@
 "scartati": [],
 "provincia": "Enna",
 "avvisi": 0,
+"errore": null
+},
+"https://pa.usr.sicilia.it/": {
+"grezzi": 2,
+"scartati": [
+"https://pa.usr.sicilia.it/"
+],
+"provincia": "Palermo",
+"avvisi": 1,
 "errore": null
 },
 "http://www.provveditoratostudiviterbo.it/": {
@@ -105,20 +105,8 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.csateramo.it/wpusp/archive/category/news": {
-"grezzi": 51,
-"scartati": [
-"https://www.csateramo.it/wpusp/archive/tag/assistenti-amministrativi",
-"https://www.csateramo.it/wpusp/archive/tag/assistenti-tecnici",
-"https://www.csateramo.it/wpusp/archive/tag/collaboratori-scolastici",
-"https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-da-gps-a-s-20262027-turno-n-14-del-212"
-],
-"provincia": "Teramo",
-"avvisi": 4,
-"errore": null
-},
 "https://fe.istruzioneer.gov.it/": {
-"grezzi": 40,
+"grezzi": 52,
 "scartati": [
 "https://fe.istruzioneer.gov.it/tag/a041/",
 "https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
@@ -126,7 +114,19 @@
 "https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
 ],
 "provincia": "Ferrara",
-"avvisi": 20,
+"avvisi": 30,
+"errore": null
+},
+"https://www.csateramo.it/wpusp/archive/category/news": {
+"grezzi": 51,
+"scartati": [
+"https://www.csateramo.it/wpusp/archive/interpello-per-supplenze-su-classe-di-concorso-a040-denominazione-cdc-s",
+"https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/I__Interpello_per_supplenze_su_classe_di_concorso_A0",
+"https://www.csateramo.it/wpusp/archive/tag/assistenti-amministrativi",
+"https://www.csateramo.it/wpusp/archive/tag/assistenti-tecnici"
+],
+"provincia": "Teramo",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/": {
@@ -176,6 +176,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Catanzaro",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionerovigo.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -199,6 +206,22 @@
 "avvisi": 26,
 "errore": null
 },
+"https://www.usp-rieti.it/feed/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 1,
+"errore": null
+},
+"https://www.istruzionematera.it/": {
+"grezzi": 1,
+"scartati": [
+"https://www.istruzionematera.it/i-c-valsinni-tursi-interpello-per-il-conferimento-di-n-1-supplenza-breve-nella"
+],
+"provincia": "Matera",
+"avvisi": 0,
+"errore": null
+},
 "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
 "grezzi": 103,
 "scartati": [
@@ -211,25 +234,11 @@
 "avvisi": 12,
 "errore": null
 },
-"https://www.istruzionematera.it/": {
-"grezzi": 1,
+"https://www.ust.fi.it/feed/": {
+"grezzi": 8,
 "scartati": [],
-"provincia": "Matera",
-"avvisi": 1,
-"errore": null
-},
-"https://www.usp-rieti.it/feed/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 1,
-"errore": null
-},
-"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Catanzaro",
-"avvisi": 0,
+"provincia": "Firenze",
+"avvisi": 8,
 "errore": null
 },
 "https://www.istruzionegenova.gov.it/": {
@@ -237,13 +246,6 @@
 "scartati": [],
 "provincia": "Genova",
 "avvisi": 0,
-"errore": null
-},
-"https://www.ust.fi.it/feed/": {
-"grezzi": 8,
-"scartati": [],
-"provincia": "Firenze",
-"avvisi": 8,
 "errore": null
 },
 "https://www.istruzionebat.it/category/interpello/": {
@@ -258,28 +260,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/interpelli/": {
-"grezzi": 27,
+"https://www.mim.gov.it/web/cagliari/": {
+"grezzi": 19,
 "scartati": [
-"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
-"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
-"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
-"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
+"https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fcagliari%2F-%2Finterpello-per-su",
+"https://twitter.com/share?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fcagliari%2F-%2Finterpello-per-supplenza-per",
+"https://telegram.me/share/url?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fcagliari%2F-%2Finterpello-per-supplenza",
+"https://www.mim.gov.it/web/cagliari/"
 ],
-"provincia": "Piacenza",
-"avvisi": 3,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
-"grezzi": 898,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-c-salutati-a-cavalcanti-per-supplenza-scuol",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-per-supplenza-brev",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-rita-levi-montalcini-per-supplenza-breve-sc"
-],
-"provincia": "Pistoia",
-"avvisi": 18,
+"provincia": "Cagliari",
+"avvisi": 6,
 "errore": null
 },
 "https://www.usr.sicilia.it/": {
@@ -294,16 +284,16 @@
 "avvisi": 12,
 "errore": null
 },
-"https://www.mim.gov.it/web/cagliari/": {
-"grezzi": 19,
+"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
+"grezzi": 898,
 "scartati": [
-"https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fcagliari%2F-%2Finterpello-per-su",
-"https://twitter.com/share?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fcagliari%2F-%2Finterpello-per-supplenza-per",
-"https://telegram.me/share/url?url=https%3A%2F%2Fwww.mim.gov.it%2Fweb%2Fcagliari%2F-%2Finterpello-per-supplenza",
-"https://www.mim.gov.it/web/cagliari/"
+"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-c-salutati-a-cavalcanti-per-supplenza-scuol",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-per-supplenza-brev",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-rita-levi-montalcini-per-supplenza-breve-sc"
 ],
-"provincia": "Cagliari",
-"avvisi": 6,
+"provincia": "Pistoia",
+"avvisi": 18,
 "errore": null
 },
 "https://www.usppesarourbino.it/": {
@@ -328,6 +318,18 @@
 ],
 "provincia": "Isernia",
 "avvisi": 0,
+"errore": null
+},
+"https://pc.istruzioneer.gov.it/interpelli/": {
+"grezzi": 27,
+"scartati": [
+"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
+"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
+"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
+"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
+],
+"provincia": "Piacenza",
+"avvisi": 3,
 "errore": null
 },
 "https://www.uspbari.it/": {
