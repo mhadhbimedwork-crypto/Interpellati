@@ -13,19 +13,19 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Perugia",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "https://monza.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Monza e Brianza",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Perugia",
+"avvisi": 0,
+"errore": "HTTP 404"
 },
 "https://brescia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -49,10 +49,21 @@
 "errore": null
 },
 "https://pc.istruzioneer.gov.it/": {
-"grezzi": 2,
+"grezzi": 0,
 "scartati": [],
 "provincia": "Piacenza",
-"avvisi": 2,
+"avvisi": 0,
+"errore": null
+},
+"https://ra.istruzioneer.gov.it/": {
+"grezzi": 14,
+"scartati": [
+"https://www.icconselice.edu.it/albo-online",
+"https://www.portaleargo.it/albopretorio/online/",
+"https://web.spaggiari.eu/sdg2/AlboOnline/RAIP0011"
+],
+"provincia": "Ravenna",
+"avvisi": 11,
 "errore": null
 },
 "https://fc.istruzioneer.gov.it/": {
@@ -62,13 +73,6 @@
 ],
 "provincia": "Forlì-Cesena",
 "avvisi": 8,
-"errore": null
-},
-"https://www.csanuoro.it/wp2019/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Nuoro",
-"avvisi": 0,
 "errore": null
 },
 "https://sr.usr.sicilia.it/": {
@@ -83,21 +87,10 @@
 "avvisi": 1,
 "errore": null
 },
-"https://ra.istruzioneer.gov.it/": {
-"grezzi": 12,
-"scartati": [
-"https://www.icconselice.edu.it/albo-online",
-"https://www.portaleargo.it/albopretorio/online/",
-"https://web.spaggiari.eu/sdg2/AlboOnline/RAIP0011"
-],
-"provincia": "Ravenna",
-"avvisi": 9,
-"errore": null
-},
-"https://atavellino.it/": {
+"https://www.csanuoro.it/wp2019/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Avellino",
+"provincia": "Nuoro",
 "avvisi": 0,
 "errore": null
 },
@@ -105,6 +98,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Messina",
+"avvisi": 0,
+"errore": null
+},
+"https://atavellino.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Avellino",
 "avvisi": 0,
 "errore": null
 },
@@ -136,6 +136,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://belluno.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Belluno",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -162,20 +169,6 @@
 "avvisi": 2,
 "errore": null
 },
-"https://belluno.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Belluno",
-"avvisi": 0,
-"errore": null
-},
-"https://verona.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": null
-},
 "https://www.toscana-istruzione.it/atpisa/category/news/": {
 "grezzi": 0,
 "scartati": [],
@@ -183,24 +176,10 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://www.usp-rieti.it/feed/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 1,
-"errore": null
-},
-"https://www.istruzionematera.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Matera",
-"avvisi": 1,
-"errore": null
-},
-"https://www.usppotenza.it/": {
+"https://verona.istruzioneveneto.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Potenza",
+"provincia": "Verona",
 "avvisi": 0,
 "errore": null
 },
@@ -214,12 +193,54 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.usp-rieti.it/feed/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 1,
+"errore": null
+},
+"https://www.istruzionematera.it/": {
+"grezzi": 1,
+"scartati": [
+"https://www.istruzionematera.it/i-c-valsinni-tursi-interpello-per-il-conferimento-di-n-1-supplenza-breve-nella"
+],
+"provincia": "Matera",
+"avvisi": 0,
+"errore": null
+},
+"https://www.usppotenza.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Potenza",
+"avvisi": 0,
+"errore": null
+},
 "https://www.mim.gov.it/web/sondrio/": {
 "grezzi": 1,
 "scartati": [
 "https://www.mim.gov.it/web/sondrio/-/interpello-i-c-martino-anzi-di-bormio-adee"
 ],
 "provincia": "Sondrio",
+"avvisi": 0,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
+"grezzi": 894,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-c-salutati-a-cavalcanti-per-supplenza-scuol",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-per-supplenza-brev",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-rita-levi-montalcini-per-supplenza-breve-sc"
+],
+"provincia": "Pistoia",
+"avvisi": 14,
+"errore": null
+},
+"https://www.mim.gov.it/web/lecco/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": null
 },
@@ -254,11 +275,16 @@
 "avvisi": 24,
 "errore": null
 },
-"https://www.mim.gov.it/web/lecco/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lecco",
-"avvisi": 0,
+"https://www.ustlecce.it/index.php/personale-docente": {
+"grezzi": 37,
+"scartati": [
+"https://www.ustlecce.it/index.php/interpelli/file/3980-interpello-nazionale-per-supplenza-su-classe-di-concors",
+"https://www.ustlecce.it/index.php/interpelli/file/3979-interpello-nazionale-per-supplenza-su-classe-di-concors",
+"https://www.ustlecce.it/index.php/interpelli/file/3978-interpello-nazionale-per-supplenza-su-classe-di-concors",
+"https://www.ustlecce.it/index.php/interpelli/file/3974-interpello-nazionale-per-supplenza-su-classe-di-concors"
+],
+"provincia": "Lecce",
+"avvisi": 6,
 "errore": null
 },
 "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli": {
@@ -273,6 +299,24 @@
 "avvisi": 1,
 "errore": null
 },
+"https://www.ust.fi.it/mese/interpelli/": {
+"grezzi": 48,
+"scartati": [
+"https://www.ust.fi.it/mese/interpelli/",
+"https://www.ust.fi.it/mese/interpelli/interpelli-primaria/",
+"https://www.ust.fi.it/mese/interpelli/interpelli-infanzia/"
+],
+"provincia": "Firenze",
+"avvisi": 45,
+"errore": null
+},
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Udine",
+"avvisi": 0,
+"errore": "ConnectTimeout"
+},
 "https://www.uspbari.it/": {
 "grezzi": 34,
 "scartati": [
@@ -283,48 +327,6 @@
 ],
 "provincia": "Bari",
 "avvisi": 11,
-"errore": null
-},
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Udine",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
-"https://www.ustlecce.it/index.php/personale-docente": {
-"grezzi": 37,
-"scartati": [
-"https://www.ustlecce.it/index.php/interpelli/file/3980-interpello-nazionale-per-supplenza-su-classe-di-concors",
-"https://www.ustlecce.it/index.php/interpelli/file/3979-interpello-nazionale-per-supplenza-su-classe-di-concors",
-"https://www.ustlecce.it/index.php/interpelli/file/3978-interpello-nazionale-per-supplenza-su-classe-di-concors",
-"https://www.ustlecce.it/index.php/interpelli/file/3974-interpello-nazionale-per-supplenza-su-classe-di-concors"
-],
-"provincia": "Lecce",
-"avvisi": 6,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
-"grezzi": 896,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-c-salutati-a-cavalcanti-per-supplenza-scuol",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-per-supplenza-brev",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-rita-levi-montalcini-per-supplenza-breve-sc"
-],
-"provincia": "Pistoia",
-"avvisi": 16,
-"errore": null
-},
-"https://www.ust.fi.it/mese/interpelli/": {
-"grezzi": 48,
-"scartati": [
-"https://www.ust.fi.it/mese/interpelli/",
-"https://www.ust.fi.it/mese/interpelli/interpelli-primaria/",
-"https://www.ust.fi.it/mese/interpelli/interpelli-infanzia/"
-],
-"provincia": "Firenze",
-"avvisi": 45,
 "errore": null
 }
 }
