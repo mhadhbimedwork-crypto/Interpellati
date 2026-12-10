@@ -20,17 +20,17 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://bergamo.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://lecco.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecco",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://bergamo.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -58,21 +58,19 @@
 "avvisi": 18,
 "errore": null
 },
+"https://cl-en.usr.sicilia.it/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "Enna",
+"avvisi": 3,
+"errore": null
+},
 "https://varese.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Varese",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://pa.usr.sicilia.it/": {
-"grezzi": 2,
-"scartati": [
-"https://pa.usr.sicilia.it/"
-],
-"provincia": "Palermo",
-"avvisi": 1,
-"errore": null
 },
 "https://www.atpromaistruzione.it/": {
 "grezzi": 0,
@@ -81,18 +79,20 @@
 "avvisi": 0,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Enna",
-"avvisi": 3,
-"errore": null
-},
 "https://www.csateramo.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Teramo",
 "avvisi": 0,
+"errore": null
+},
+"https://pa.usr.sicilia.it/": {
+"grezzi": 2,
+"scartati": [
+"https://pa.usr.sicilia.it/"
+],
+"provincia": "Palermo",
+"avvisi": 1,
 "errore": null
 },
 "http://www.provveditoratostudiviterbo.it/": {
@@ -154,6 +154,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 2,
+"errore": null
+},
 "https://fe.istruzioneer.gov.it/": {
 "grezzi": 50,
 "scartati": [
@@ -164,13 +171,6 @@
 ],
 "provincia": "Ferrara",
 "avvisi": 30,
-"errore": null
-},
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 2,
 "errore": null
 },
 "https://www.orizzontescuola.it/tag/interpelli/": {
@@ -192,22 +192,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 28,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
-],
-"provincia": "Rovigo",
-"avvisi": 27,
-"errore": null
-},
-"https://www.istruzionegenova.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Genova",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzionebat.it/category/interpello/": {
 "grezzi": 56,
 "scartati": [
@@ -220,6 +204,20 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.mim.gov.it/web/como/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Como",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzionegenova.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Genova",
+"avvisi": 0,
+"errore": null
+},
 "https://www.uspbenevento.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -227,10 +225,24 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://www.mim.gov.it/web/como/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Como",
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 28,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
+],
+"provincia": "Rovigo",
+"avvisi": 27,
+"errore": null
+},
+"https://www.istruzionematera.it/category/interpelli/": {
+"grezzi": 7,
+"scartati": [
+"https://www.istruzionematera.it/interpello-per-individuazione-reclutamento-personale-docente-scuola-infanzia-h",
+"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
+"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
+"https://www.istruzionematera.it/i-c-bramante-torraca-di-matera-interpello-per-supplenze-brevi-e-saltuarie-fino"
+],
+"provincia": "Matera",
 "avvisi": 0,
 "errore": null
 },
@@ -246,15 +258,10 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.istruzionematera.it/category/interpelli/": {
-"grezzi": 7,
-"scartati": [
-"https://www.istruzionematera.it/interpello-per-individuazione-reclutamento-personale-docente-scuola-infanzia-h",
-"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
-"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
-"https://www.istruzionematera.it/i-c-bramante-torraca-di-matera-interpello-per-supplenze-brevi-e-saltuarie-fino"
-],
-"provincia": "Matera",
+"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Caserta",
 "avvisi": 0,
 "errore": null
 },
@@ -270,10 +277,12 @@
 "avvisi": 16,
 "errore": null
 },
-"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Caserta",
+"https://www.istruzionesavona.gov.it/pagine/interpelli-sv---as-2024-2025": {
+"grezzi": 1,
+"scartati": [
+"https://web.spaggiari.eu/ber/app/default/gestione_mad.php?mod=MAD_03&target=sdg&sede_codice=SVII0004"
+],
+"provincia": "Savona",
 "avvisi": 0,
 "errore": null
 },
@@ -289,13 +298,16 @@
 "avvisi": 17,
 "errore": null
 },
-"https://www.istruzionesavona.gov.it/pagine/interpelli-sv---as-2024-2025": {
-"grezzi": 1,
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
+"grezzi": 42,
 "scartati": [
-"https://web.spaggiari.eu/ber/app/default/gestione_mad.php?mod=MAD_03&target=sdg&sede_codice=SVII0004"
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/news/",
+"https://www.usr.sicilia.it/decreto-di-individuazione-delle-istituzioni-scolastiche-beneficiare-del-finanziamen"
 ],
-"provincia": "Savona",
-"avvisi": 0,
+"provincia": "Ragusa",
+"avvisi": 14,
 "errore": null
 },
 "https://www.ustfoggia.it/": {
@@ -319,18 +331,6 @@
 ],
 "provincia": "Ascoli Piceno",
 "avvisi": 1,
-"errore": null
-},
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
-"grezzi": 42,
-"scartati": [
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/news/",
-"https://www.usr.sicilia.it/decreto-di-individuazione-delle-istituzioni-scolastiche-beneficiare-del-finanziamen"
-],
-"provincia": "Ragusa",
-"avvisi": 14,
 "errore": null
 },
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
