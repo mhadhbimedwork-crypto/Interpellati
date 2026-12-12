@@ -14,10 +14,10 @@
 "errore": "SSLError"
 },
 "https://interpelloweb.it/interpelli-supplenze/": {
-"grezzi": 6,
+"grezzi": 5,
 "scartati": [],
 "provincia": null,
-"avvisi": 6,
+"avvisi": 5,
 "errore": null
 },
 "https://pr.istruzioneer.gov.it/feed/": {
@@ -41,6 +41,13 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://bo.istruzioneer.gov.it/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Bologna",
+"avvisi": 2,
+"errore": null
+},
 "https://rg.usr.sicilia.it/": {
 "grezzi": 7,
 "scartati": [
@@ -53,6 +60,13 @@
 "avvisi": 3,
 "errore": null
 },
+"https://win.istruzioneverona.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": "ConnectionError"
+},
 "https://uspistruzione.fr.it/wp2/feed/": {
 "grezzi": 2,
 "scartati": [],
@@ -60,19 +74,12 @@
 "avvisi": 2,
 "errore": null
 },
-"https://bo.istruzioneer.gov.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Bologna",
-"avvisi": 2,
-"errore": null
-},
-"https://win.istruzioneverona.it/": {
+"https://www.hotels-ferrara.com/it/b19703/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Verona",
+"provincia": "Ferrara",
 "avvisi": 0,
-"errore": "ConnectionError"
+"errore": null
 },
 "https://www.atpsassari.it/": {
 "grezzi": 0,
@@ -81,11 +88,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.hotels-ferrara.com/it/b19703/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Ferrara",
-"avvisi": 0,
+"https://ag.usr.sicilia.it/": {
+"grezzi": 14,
+"scartati": [
+"https://ag.usr.sicilia.it/",
+"https://ag.usr.sicilia.it/interpello-nazionale-supplenza-per-n-24-24-ore-adee-sostegno-scuola-primaria-aviglia",
+"https://ag.usr.sicilia.it/category/eventi-manifestazioni/news/",
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/"
+],
+"provincia": "Agrigento",
+"avvisi": 6,
 "errore": null
 },
 "https://mo.istruzioneer.gov.it/": {
@@ -110,18 +122,6 @@
 ],
 "provincia": "Catania",
 "avvisi": 0,
-"errore": null
-},
-"https://ag.usr.sicilia.it/": {
-"grezzi": 14,
-"scartati": [
-"https://ag.usr.sicilia.it/",
-"https://ag.usr.sicilia.it/interpello-nazionale-supplenza-per-n-24-24-ore-adee-sostegno-scuola-primaria-aviglia",
-"https://ag.usr.sicilia.it/category/eventi-manifestazioni/news/",
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/"
-],
-"provincia": "Agrigento",
-"avvisi": 6,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
@@ -164,6 +164,16 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.mim.gov.it/web/campobasso/": {
+"grezzi": 2,
+"scartati": [
+"https://www.mim.gov.it/web/campobasso/-/interpello-per-n-2-supplenze-fino-al-termine-delle-attivita-didattiche",
+"https://www.mim.gov.it/web/campobasso/-/interpello-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-i"
+],
+"provincia": "Campobasso",
+"avvisi": 0,
+"errore": null
+},
 "https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
 "grezzi": 21,
 "scartati": [
@@ -176,16 +186,6 @@
 "avvisi": 6,
 "errore": null
 },
-"https://www.mim.gov.it/web/campobasso/": {
-"grezzi": 2,
-"scartati": [
-"https://www.mim.gov.it/web/campobasso/-/interpello-per-n-2-supplenze-fino-al-termine-delle-attivita-didattiche",
-"https://www.mim.gov.it/web/campobasso/-/interpello-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-i"
-],
-"provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzionematera.it/": {
 "grezzi": 1,
 "scartati": [
@@ -196,14 +196,21 @@
 "errore": null
 },
 "https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 9,
+"grezzi": 8,
 "scartati": [],
 "provincia": "L'Aquila",
-"avvisi": 9,
+"avvisi": 8,
 "errore": null
 },
+"https://www.toscana-istruzione.it/atpisa/category/news/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pisa",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
-"grezzi": 63,
+"grezzi": 61,
 "scartati": [
 "https://padova.istruzioneveneto.gov.it/2026/12/11/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esami",
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
@@ -211,7 +218,7 @@
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/"
 ],
 "provincia": "Padova",
-"avvisi": 59,
+"avvisi": 57,
 "errore": null
 },
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
@@ -225,13 +232,6 @@
 "provincia": "Trapani",
 "avvisi": 7,
 "errore": null
-},
-"https://www.toscana-istruzione.it/atpisa/category/news/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pisa",
-"avvisi": 0,
-"errore": "HTTP 404"
 },
 "https://www.usp-rieti.it/feed/": {
 "grezzi": 1,
@@ -264,13 +264,6 @@
 "avvisi": 11,
 "errore": null
 },
-"https://www.ust.fi.it/feed/": {
-"grezzi": 8,
-"scartati": [],
-"provincia": "Firenze",
-"avvisi": 8,
-"errore": null
-},
 "https://www.mim.gov.it/web/lecco/": {
 "grezzi": 0,
 "scartati": [],
@@ -278,16 +271,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usppesarourbino.it/": {
-"grezzi": 13,
-"scartati": [
-"http://www.specificfeeds.com/widgets/emailSubscribeEncFeed/K090UDFWL3Q0ZVBma0ZnNGFpNS9FbTc2SHRYeDJYdDI2elVWVzV",
-"http://twitter.com/share",
-"https://www.usppesarourbino.it/wp-content/uploads/2026/11/Interpello-A041.zip",
-"https://www.usppesarourbino.it/wp-content/uploads/2026/10/interpello-BI02-conversazione-lingua-Cinese.zip"
-],
-"provincia": "Pesaro e Urbino",
-"avvisi": 3,
+"https://www.ust.fi.it/feed/": {
+"grezzi": 8,
+"scartati": [],
+"provincia": "Firenze",
+"avvisi": 8,
 "errore": null
 },
 "https://www.usr.sicilia.it/": {
@@ -302,6 +290,30 @@
 "avvisi": 9,
 "errore": null
 },
+"https://www.usppesarourbino.it/": {
+"grezzi": 10,
+"scartati": [
+"http://www.specificfeeds.com/widgets/emailSubscribeEncFeed/K090UDFWL3Q0ZVBma0ZnNGFpNS9FbTc2SHRYeDJYdDI2elVWVzV",
+"http://twitter.com/share",
+"https://www.usppesarourbino.it/wp-content/uploads/2026/11/Interpello-A041.zip",
+"https://www.usppesarourbino.it/wp-content/uploads/2026/10/interpello-BI02-conversazione-lingua-Cinese.zip"
+],
+"provincia": "Pesaro e Urbino",
+"avvisi": 0,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
+"grezzi": 914,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-a-frank-carradori-per-supplenza-scuola-prim",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-cino-da-pistoia-g-galilei-per-supplenza-scu",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-galileo-chini-per-supplenza-scuola-primaria"
+],
+"provincia": "Pistoia",
+"avvisi": 31,
+"errore": null
+},
 "https://www.istruzionesavona.gov.it/": {
 "grezzi": 3,
 "scartati": [
@@ -313,20 +325,8 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
-"grezzi": 914,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-cino-da-pistoia-g-galilei-per-supplenza-scu",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-galileo-chini-per-supplenza-scuola-primaria",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-c-salutati-a-cavalcanti-per-supplenza-scuol"
-],
-"provincia": "Pistoia",
-"avvisi": 32,
-"errore": null
-},
 "https://www.uspbari.it/": {
-"grezzi": 51,
+"grezzi": 45,
 "scartati": [
 "https://www.uspbari.it/usp/author/mi20142",
 "https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
@@ -334,7 +334,7 @@
 "https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
 ],
 "provincia": "Bari",
-"avvisi": 21,
+"avvisi": 15,
 "errore": null
 },
 "https://www.ustlecce.it/index.php/interpelli": {
