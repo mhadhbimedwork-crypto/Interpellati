@@ -6,19 +6,19 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://lnx.csalatina.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 1,
-"errore": null
-},
 "https://pavia.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Pavia",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://lnx.csalatina.it/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Latina",
+"avvisi": 1,
+"errore": null
 },
 "https://pr.istruzioneer.gov.it/interpelli-2/": {
 "grezzi": 0,
@@ -34,24 +34,48 @@
 "avvisi": 0,
 "errore": null
 },
-"https://istruzione.umbria.it/": {
-"grezzi": 9,
-"scartati": [
-"https://nuvola.madisoft.it/interpelli/PGIC871001/docenti",
-"https://nuvola.madisoft.it/interpelli/PGIC842001/docenti",
-"https://web.spaggiari.eu/sdg2/Interpelli/PGME0045/84106406-94b2-4f39-bce1-a9cc95bfde9b",
-"https://nuvola.madisoft.it/interpelli/TREE00100C/docenti/0e45804a-0eb4-434e-8347-deaf1d306959/candidatura"
-],
-"provincia": "Perugia",
-"avvisi": 1,
-"errore": null
-},
 "https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Sondrio",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://istruzione.umbria.it/": {
+"grezzi": 6,
+"scartati": [
+"https://web.spaggiari.eu/sdg2/Interpelli/PGME0045/84106406-94b2-4f39-bce1-a9cc95bfde9b",
+"https://nuvola.madisoft.it/interpelli/TREE00100C/docenti/0e45804a-0eb4-434e-8347-deaf1d306959/candidatura",
+"https://nuvola.madisoft.it/interpelli/TREE00100C/docenti/33192249-3014-48bd-84df-01c056aea75f/candidatura",
+"https://nuvola.madisoft.it/interpelli/TREE00100C/docenti/7a6bb7d0-08a5-4bd0-9955-bd91d7b25bbf/candidatura"
+],
+"provincia": "Perugia",
+"avvisi": 0,
+"errore": null
+},
+"http://www.usppesarourbino.it/": {
+"grezzi": 10,
+"scartati": [
+"http://www.specificfeeds.com/widgets/emailSubscribeEncFeed/K090UDFWL3Q0ZVBma0ZnNGFpNS9FbTc2SHRYeDJYdDI2elVWVzV",
+"http://twitter.com/share",
+"https://www.usppesarourbino.it/wp-content/uploads/2026/11/Interpello-A041.zip",
+"https://www.usppesarourbino.it/wp-content/uploads/2026/10/interpello-BI02-conversazione-lingua-Cinese.zip"
+],
+"provincia": "Pesaro e Urbino",
+"avvisi": 0,
+"errore": null
+},
+"https://rn.istruzioneer.gov.it/": {
+"grezzi": 17,
+"scartati": [
+"https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personal",
+"https://rn.istruzioneer.gov.it/category/personale-docente/interpelli-docenti-2026-2027/",
+"https://rn.istruzioneer.gov.it/category/personale-docente/",
+"https://rn.istruzioneer.gov.it/category/personale-docente/primaria/"
+],
+"provincia": "Rimini",
+"avvisi": 12,
+"errore": null
 },
 "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
 "grezzi": 2,
@@ -63,36 +87,12 @@
 "avvisi": 0,
 "errore": null
 },
-"http://www.usppesarourbino.it/": {
-"grezzi": 13,
-"scartati": [
-"http://www.specificfeeds.com/widgets/emailSubscribeEncFeed/K090UDFWL3Q0ZVBma0ZnNGFpNS9FbTc2SHRYeDJYdDI2elVWVzV",
-"http://twitter.com/share",
-"https://www.usppesarourbino.it/wp-content/uploads/2026/11/Interpello-A041.zip",
-"https://www.usppesarourbino.it/wp-content/uploads/2026/10/interpello-BI02-conversazione-lingua-Cinese.zip"
-],
-"provincia": "Pesaro e Urbino",
-"avvisi": 3,
-"errore": null
-},
 "https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Verona",
 "avvisi": 0,
 "errore": "ConnectionError"
-},
-"https://rn.istruzioneer.gov.it/": {
-"grezzi": 19,
-"scartati": [
-"https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personal",
-"https://rn.istruzioneer.gov.it/category/personale-docente/interpelli-docenti-2026-2027/",
-"https://rn.istruzioneer.gov.it/category/personale-docente/",
-"https://rn.istruzioneer.gov.it/category/personale-docente/primaria/"
-],
-"provincia": "Rimini",
-"avvisi": 14,
-"errore": null
 },
 "https://mo.istruzioneer.gov.it/": {
 "grezzi": 34,
@@ -104,13 +104,6 @@
 ],
 "provincia": "Modena",
 "avvisi": 27,
-"errore": null
-},
-"https://treviso.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Treviso",
-"avvisi": 0,
 "errore": null
 },
 "https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
@@ -125,6 +118,16 @@
 "avvisi": 4,
 "errore": null
 },
+"https://ct.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
+"grezzi": 2,
+"scartati": [
+"https://twitter.com/home?status=Interpello nazionale per supplenza classe di concorso BB02 – CONVERSAZIONE IN ",
+"https://ct.usr.sicilia.it/avviso-disponibilita-per-contratti-a-t-d-per-lanno-scolastico-2026-2027-su-posti-com"
+],
+"provincia": "Catania",
+"avvisi": 0,
+"errore": null
+},
 "https://cl-en.usr.sicilia.it/interpelli-provinciali/": {
 "grezzi": 25,
 "scartati": [
@@ -137,20 +140,17 @@
 "avvisi": 2,
 "errore": null
 },
-"https://ct.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
-"grezzi": 2,
-"scartati": [
-"https://twitter.com/home?status=Interpello nazionale per supplenza classe di concorso BB02 – CONVERSAZIONE IN ",
-"https://ct.usr.sicilia.it/avviso-disponibilita-per-contratti-a-t-d-per-lanno-scolastico-2026-2027-su-posti-com"
-],
-"provincia": "Catania",
+"https://treviso.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Treviso",
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzionepiemonte.it/biella/": {
+"https://www.istruzionepiemonte.it/cuneo/tag/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Biella",
+"provincia": "Cuneo",
 "avvisi": 0,
 "errore": null
 },
@@ -168,17 +168,17 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzionepiemonte.it/biella/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Biella",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionegenova.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Genova",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/cuneo/tag/interpelli-supplenze/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
 "avvisi": 0,
 "errore": null
 },
@@ -219,7 +219,7 @@
 "errore": null
 },
 "https://www.istruzione-ancona.it/": {
-"grezzi": 67,
+"grezzi": 66,
 "scartati": [
 "https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
 "https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
@@ -227,15 +227,8 @@
 "https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/"
 ],
 "provincia": "Ancona",
-"avvisi": 16,
+"avvisi": 15,
 "errore": null
-},
-"https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 0,
-"errore": "HTTP 404"
 },
 "https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-gorizia/index.html": {
 "grezzi": 0,
@@ -244,11 +237,42 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
+"https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
+"https://www.mim.gov.it/web/campobasso/interpelli/": {
+"grezzi": 4,
+"scartati": [
+"https://www.mim.gov.it/web/campobasso/-/interpello-per-n-2-supplenze-fino-al-termine-delle-attivita-didattiche",
+"https://www.mim.gov.it/web/campobasso/-/interpello-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-i",
+"https://www.mim.gov.it/web/campobasso/-/interpello-per-n-2-supplenze-fino-al-termine-delle-attivita-didattiche",
+"https://www.mim.gov.it/web/campobasso/-/interpello-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-i"
+],
+"provincia": "Campobasso",
+"avvisi": 0,
+"errore": null
+},
 "https://www.usppotenza.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Potenza",
 "avvisi": 0,
+"errore": null
+},
+"https://www.uspbari.it/usp/pubblicazione-decreti-e-sentenze": {
+"grezzi": 25,
+"scartati": [
+"https://www.uspbari.it/usp/author/mi20142",
+"https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
+"https://www.uspbari.it/usp/tag/interpello",
+"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
+],
+"provincia": "Bari",
+"avvisi": 8,
 "errore": null
 },
 "https://www.uat-caserta.it/": {
@@ -286,18 +310,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.mim.gov.it/web/campobasso/interpelli/": {
-"grezzi": 4,
-"scartati": [
-"https://www.mim.gov.it/web/campobasso/-/interpello-per-n-2-supplenze-fino-al-termine-delle-attivita-didattiche",
-"https://www.mim.gov.it/web/campobasso/-/interpello-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-i",
-"https://www.mim.gov.it/web/campobasso/-/interpello-per-n-2-supplenze-fino-al-termine-delle-attivita-didattiche",
-"https://www.mim.gov.it/web/campobasso/-/interpello-supplenza-su-classe-di-concorso-a041-scienze-e-tecnologie-i"
-],
-"provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
 "https://www.usr.sicilia.it/": {
 "grezzi": 16,
 "scartati": [
@@ -310,16 +322,13 @@
 "avvisi": 9,
 "errore": null
 },
-"https://www.uspbari.it/usp/pubblicazione-decreti-e-sentenze": {
-"grezzi": 27,
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
+"grezzi": 25,
 "scartati": [
-"https://www.uspbari.it/usp/author/mi20142",
-"https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
-"https://www.uspbari.it/usp/tag/interpello",
-"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/"
 ],
-"provincia": "Bari",
-"avvisi": 10,
+"provincia": "Pistoia",
+"avvisi": 24,
 "errore": null
 },
 "https://www.ustlecce.it/index.php/personale-docente": {
@@ -334,22 +343,6 @@
 "avvisi": 9,
 "errore": null
 },
-"https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lecco",
-"avvisi": 0,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
-"grezzi": 25,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/"
-],
-"provincia": "Pistoia",
-"avvisi": 24,
-"errore": null
-},
 "https://www.ust.fi.it/mese/interpelli/": {
 "grezzi": 35,
 "scartati": [
@@ -359,6 +352,13 @@
 ],
 "provincia": "Firenze",
 "avvisi": 32,
+"errore": null
+},
+"https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecco",
+"avvisi": 0,
 "errore": null
 },
 "https://www.mim.gov.it/web/monza-brianza/": {
