@@ -6,6 +6,13 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Perugia",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
 "https://como.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -19,13 +26,6 @@
 "provincia": "Monza e Brianza",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Perugia",
-"avvisi": 0,
-"errore": "HTTP 404"
 },
 "https://brescia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -56,12 +56,12 @@
 "errore": null
 },
 "https://fc.istruzioneer.gov.it/": {
-"grezzi": 11,
+"grezzi": 13,
 "scartati": [
 "https://fc.istruzioneer.gov.it/category/interpelli-a-s-2026-27/"
 ],
 "provincia": "Forlì-Cesena",
-"avvisi": 10,
+"avvisi": 12,
 "errore": null
 },
 "https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
@@ -97,8 +97,8 @@
 "https://ra.istruzioneer.gov.it/": {
 "grezzi": 7,
 "scartati": [
-"https://www.icconselice.edu.it/albo-online",
 "https://www.portaleargo.it/albopretorio/online/",
+"https://www.icconselice.edu.it/albo-online",
 "https://web.spaggiari.eu/sdg2/AlboOnline/RAIP0011"
 ],
 "provincia": "Ravenna",
@@ -110,40 +110,40 @@
 "scartati": [],
 "provincia": "Novara",
 "avvisi": 0,
-"errore": null
+"errore": "ConnectionError"
 },
 "https://www.istruzionepiemonte.it/cuneo/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cuneo",
 "avvisi": 0,
-"errore": null
+"errore": "ConnectionError"
 },
 "https://www.istruzionepiemonte.it/le-nostre-scuole/verbano-cusio-ossola/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Verbano-Cusio-Ossola",
 "avvisi": 0,
-"errore": null
+"errore": "ConnectionError"
 },
 "https://www.istruzionepiemonte.it/riminiwellness-per-la-scuola-ingresso-gratuito-e-incontro-con-massimiliano-rosolino/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Rimini",
 "avvisi": 0,
-"errore": null
+"errore": "ConnectionError"
 },
 "https://www.istruzionepiemonte.it/vercelli/tag/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Vercelli",
 "avvisi": 0,
-"errore": null
+"errore": "ConnectionError"
 },
-"https://www.istruzione.calabria.it/": {
+"https://verona.istruzioneveneto.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Crotone",
+"provincia": "Verona",
 "avvisi": 0,
 "errore": null
 },
@@ -151,6 +151,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Belluno",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Crotone",
 "avvisi": 0,
 "errore": null
 },
@@ -166,21 +173,13 @@
 "avvisi": 0,
 "errore": null
 },
-"https://verona.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": null
-},
-"https://www.mim.gov.it/web/brescia/": {
-"grezzi": 2,
+"https://www.ufficioscolasticoprovinciale.prato.it/": {
+"grezzi": 15,
 "scartati": [
-"https://www.mim.gov.it/web/brescia/-/annullamento-interpello-ic-1-di-montichiari-scuola-primaria-posto-comune-",
-"https://www.mim.gov.it/web/brescia/-/annullamento-interpello-ic-di-villa-carcina-scuola-infanzia-posto-sostegn"
+"https://www.ufficioscolasticoprovinciale.prato.it/Mese/novita/"
 ],
-"provincia": "Brescia",
-"avvisi": 0,
+"provincia": "Prato",
+"avvisi": 14,
 "errore": null
 },
 "https://www.uspcagliari.it/": {
@@ -190,13 +189,14 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://www.ufficioscolasticoprovinciale.prato.it/": {
-"grezzi": 15,
+"https://www.mim.gov.it/web/brescia/": {
+"grezzi": 2,
 "scartati": [
-"https://www.ufficioscolasticoprovinciale.prato.it/Mese/novita/"
+"https://www.mim.gov.it/web/brescia/-/annullamento-interpello-ic-1-di-montichiari-scuola-primaria-posto-comune-",
+"https://www.mim.gov.it/web/brescia/-/annullamento-interpello-ic-di-villa-carcina-scuola-infanzia-posto-sostegn"
 ],
-"provincia": "Prato",
-"avvisi": 14,
+"provincia": "Brescia",
+"avvisi": 0,
 "errore": null
 },
 "https://www.usr.sicilia.it/feed/": {
@@ -232,28 +232,25 @@
 "avvisi": 6,
 "errore": null
 },
-"https://www.uspsi.it/?cat=264": {
-"grezzi": 35,
+"https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
+"grezzi": 31,
 "scartati": [
-"https://www.uspsi.it/uspsiena/albo/",
-"https://www.uspsi.it/uspsiena/docenti/",
-"https://www.uspsi.it/uspsiena/graduatorie-provinciali/",
-"https://www.uspsi.it/uspsiena/news/"
+"https://www.uat-napoli.it/category/docenti/",
+"https://www.uat-napoli.it/tag/avvisi/",
+"https://www.uat-napoli.it/tag/interpelli-personale-docente/",
+"https://www.uat-napoli.it/interpello-finalizzato-al-reclutamento-di-n-1-docente-specializzato-sul-sostegno-pri"
 ],
-"provincia": "Siena",
-"avvisi": 29,
+"provincia": "Napoli",
+"avvisi": 9,
 "errore": null
 },
-"https://www.ustms.it/": {
-"grezzi": 6,
+"https://www.uspsi.it/?cat=264": {
+"grezzi": 31,
 "scartati": [
-"https://twitter.com/home?status=IS Pacinotti-Belmesseri: Interpello nazionale per supplenze A040 e A042 – Tecn",
-"https://www.ustms.it/category/docenti/",
-"https://www.ustms.it/category/in-primo-piano/",
-"https://www.ustms.it/category/docenti/interpelli/"
+"https://www.uspsi.it/2026/12/"
 ],
-"provincia": "Massa-Carrara",
-"avvisi": 2,
+"provincia": "Siena",
+"avvisi": 30,
 "errore": null
 },
 "https://www.uspascolipiceno.it/wordpress/": {
@@ -268,24 +265,35 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.ustms.it/": {
+"grezzi": 6,
+"scartati": [
+"https://twitter.com/home?status=IS Pacinotti-Belmesseri: Interpello nazionale per supplenze A040 e A042 – Tecn",
+"https://www.ustms.it/category/docenti/",
+"https://www.ustms.it/category/in-primo-piano/",
+"https://www.ustms.it/category/docenti/interpelli/"
+],
+"provincia": "Massa-Carrara",
+"avvisi": 2,
+"errore": null
+},
+"https://www.ustfoggia.it/": {
+"grezzi": 23,
+"scartati": [
+"https://www.ustfoggia.it/category/albo-pretorio/",
+"https://www.ustfoggia.it/category/news/",
+"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
+],
+"provincia": "Foggia",
+"avvisi": 20,
+"errore": null
+},
 "https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Udine",
 "avvisi": 0,
 "errore": "ConnectTimeout"
-},
-"https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
-"grezzi": 33,
-"scartati": [
-"https://www.uat-napoli.it/category/docenti/",
-"https://www.uat-napoli.it/tag/avvisi/",
-"https://www.uat-napoli.it/tag/interpelli-personale-docente/",
-"https://www.uat-napoli.it/interpello-per-la-copertura-di-n-1-posto-tipo-di-posto-adee-naic8fb008-ic-romeo-camm"
-],
-"provincia": "Napoli",
-"avvisi": 18,
-"errore": null
 },
 "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli": {
 "grezzi": 17,
@@ -297,17 +305,6 @@
 ],
 "provincia": "Arezzo",
 "avvisi": 3,
-"errore": null
-},
-"https://www.ustfoggia.it/": {
-"grezzi": 20,
-"scartati": [
-"https://www.ustfoggia.it/category/albo-pretorio/",
-"https://www.ustfoggia.it/category/news/",
-"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
-],
-"provincia": "Foggia",
-"avvisi": 17,
 "errore": null
 },
 "https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
