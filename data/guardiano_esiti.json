@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-01T00:33:21+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
     "quando": "2026-12-01T08:33:30+01:00",
     "stato": "ok",
     "problema": "",
@@ -318,5 +310,13 @@
     "azione": "nessuna modifica al codice: avviso non grave sui dati, non un guasto riproducibile",
     "pr": null,
     "serve_all_utente": "Nulla di urgente; se restano >10 nei prossimi giorni indagare le scuole mancanti"
+  },
+  {
+    "quando": "2026-12-14T08:40:00+01:00",
+    "stato": "allarme",
+    "problema": "Controllo completezza: 13 avvisi mancanti su 115 di riferimento (era 22/247, 25/291); nessun workflow fermo, nessuna issue aperta",
+    "azione": "nessuna modifica al codice: copertura dati, non guasto riproducibile; trend in miglioramento. Nota: il clone locale del guardiano era divergente da origin/main, lavorato su copia di origin/main",
+    "pr": null,
+    "serve_all_utente": "Nulla di urgente; se i mancanti restano >10 nei prossimi giorni indicare di indagare le scuole mancanti"
   }
 ]
