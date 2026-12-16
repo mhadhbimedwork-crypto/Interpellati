@@ -2,15 +2,15 @@
 "esiti": [
 [
 "recuperata al riprovo",
-1098
+1143
 ],
 [
 "sempre in errore (509)",
-787
+768
 ],
 [
 "sempre in errore (ConnectionError)",
-342
+345
 ],
 [
 "sempre in errore (503)",
@@ -18,11 +18,11 @@
 ],
 [
 "sempre in errore (ConnectTimeout)",
-159
+178
 ],
 [
 "sempre in errore (ReadTimeout)",
-45
+46
 ],
 [
 "sempre in errore (MissingSchema)",
@@ -49,16 +49,12 @@
 17
 ],
 [
-"sempre in errore (404)",
-7
-],
-[
 "sempre in errore (526)",
 6
 ],
 [
-"sempre in errore (202)",
-1
+"sempre in errore (404)",
+5
 ],
 [
 "sempre in errore (410)",
@@ -83,7 +79,7 @@
 ],
 "ip_piu_comuni": [
 [
-1365,
+1364,
 "217.27.72.228"
 ],
 [
@@ -99,16 +95,24 @@
 "0.0.0.0"
 ],
 [
+21,
+"37.156.244.22"
+],
+[
 16,
 "86.107.36.118"
 ],
 [
-13,
+14,
 "52.18.59.124"
 ],
 [
 12,
 "46.44.251.13"
+],
+[
+12,
+"18.102.110.64"
 ],
 [
 10,
@@ -117,10 +121,6 @@
 [
 10,
 "18.102.152.78"
-],
-[
-8,
-"37.156.244.22"
 ],
 [
 6,
@@ -137,10 +137,6 @@
 [
 6,
 "15.160.80.164"
-],
-[
-5,
-"86.107.33.71"
 ]
 ],
 "scuole": {
@@ -655,7 +651,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "RMIC8CM003": {
 "url": "https://www.icviagentile40.gov.it/",
@@ -831,7 +827,7 @@
 "testo": "HTTPConnectionPool(host='www.icalberti.gov.it', port=80): Max retries exceeded with url: / (Caused by NameResolutionErro"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SOIC801006": {
 "url": "https://www.icfumasoni.gov.it/",
@@ -869,7 +865,7 @@
 "testo": "HTTPSConnectionPool(host='www.europaunitaenriques.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRe"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VEPC01000R": {
 "url": "https://www.convittofoscarini.edu.it/",
@@ -1050,7 +1046,7 @@
 "testo": "HTTPSConnectionPool(host='wwwconvittonifo.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VRIC88900P": {
 "url": "https://ic18vr.edu.it/",
@@ -1099,7 +1095,7 @@
 "testo": "HTTPSConnectionPool(host='www.dedalo2000.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "LCIC82600D": {
 "url": "https://stoppanicomprensivo.edu.it/",
@@ -1148,7 +1144,7 @@
 "testo": "HTTPConnectionPool(host='www.comprensivoteggiano.it', port=80): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VRIC87000N": {
 "url": "https://www.comprensivocolognola.edu.it/",
@@ -1390,7 +1386,7 @@
 "testo": "HTTPSConnectionPool(host='www.icvoltalazzate.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PIIC82100L": {
 "url": "https://www.icfucinipisa.edu.it/",
@@ -1739,7 +1735,7 @@
 "testo": "HTTPSConnectionPool(host='www.icaccadia.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PGEE04000B": {
 "url": "https://www.circolodidatticomagione.edu.it/",
@@ -2167,6 +2163,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icarquatavignole.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -2175,7 +2175,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "RMIC8GG001": {
 "url": "https://www.icparcodegliacquedotti.edu.it/",
@@ -2197,19 +2197,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.istitutodonadoni.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTi"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='istitutodonadoni.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnection"
 },
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.istitutodonadoni.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnec"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.istitutodonadoni.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.istitutodonadoni.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTi"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MOPS04000L": {
 "url": "https://www.liceomorandi.edu.it/",
@@ -2255,7 +2255,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "RMIS06100G": {
 "url": "https://www.domizialucilla.edu.it/",
@@ -2319,13 +2319,13 @@
 },
 "RMIC8E600X": {
 "url": "https://www.icviaemiliomacro.it/",
-"ip": "74.207.241.245",
+"ip": "23.239.4.93",
 "t": [
 {
 "st": "robots vieta"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BSIC899007": {
 "url": "https://www.icgottolengo.edu.it/",
@@ -2472,31 +2472,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 95039,
+"len": 95413,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CHEE10000P": {
 "url": "https://www.convittogbvico.edu.it/",
@@ -2649,7 +2633,7 @@
 "testo": "HTTPSConnectionPool(host='www.iciseo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "VIIC85200Q": {
 "url": "https://www.icarsiero.edu.it/",
@@ -2878,7 +2862,7 @@
 "testo": "HTTPSConnectionPool(host='www.icg23.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTT"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "NAIS04100B": {
 "url": "https://www.grazinicesarovesevus.edu.it/",
@@ -3028,7 +3012,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "LTIC80100L": {
 "url": "https://www.icsonnino.gov.it/",
@@ -3047,7 +3031,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsonnino.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BGIC846006": {
 "url": "https://www.icfara.gov.it/",
@@ -3073,31 +3057,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 121212,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FRPS070001": {
 "url": "https://www.liceoceccano.edu.it/",
@@ -3189,7 +3157,7 @@
 "testo": "HTTPSConnectionPool(host='www.iissmoccia.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "KRIC826005": {
 "url": "https://www.icutrokr.it/",
@@ -3208,7 +3176,7 @@
 "testo": "HTTPSConnectionPool(host='www.icutrokr.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FRIC83600X": {
 "url": "https://istitutocomprensivofiuggi.edu.it/",
@@ -3419,7 +3387,7 @@
 "testo": "HTTPSConnectionPool(host='www.icmontechiarugolo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameReso"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "LUIS01200P": {
 "url": "https://www.isipertinilucca.edu.it/",
@@ -3763,7 +3731,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1296928,
+"len": 1296991,
 "testo": ""
 }
 ],
@@ -3923,19 +3891,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.ddcastelsanpietro.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1289236,
+"len": 1289112,
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "NAIC8E6001": {
 "url": "https://www.icgragnano3.edu.it/",
@@ -4065,7 +4029,7 @@
 "testo": "HTTPSConnectionPool(host='www.icfollonica1.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MNIC80600V": {
 "url": "https://www.icguidizzolo.edu.it/",
@@ -4273,7 +4237,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutocomprensivodiolginate.gov.it', port=443): Max retries exceeded with url: / (Caused"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ROIC815008": {
 "url": "https://www.adriauno.edu.it/",
@@ -4414,19 +4378,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icbariano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icbariano.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icbariano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icbariano.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icbariano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "VIIC89000E": {
 "url": "https://www.icsossano.gov.it/",
@@ -4714,18 +4678,18 @@
 "t": [
 {
 "st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icvestone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+"testo": "HTTPSConnectionPool(host='icvestone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError("
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icvestone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icvestone.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icvestone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "GEEE02200L": {
 "url": "https://www.convittogenova.edu.it/",
@@ -4744,7 +4708,7 @@
 "testo": "HTTPSConnectionPool(host='www.convittogenova.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "NAEE10100Q": {
 "url": "https://www.primocircoloacerra.edu.it/",
@@ -4854,6 +4818,10 @@
 "url": "https://www.icnoridenobili.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icnoridenobili.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": 200,
 "server": "nginx",
@@ -5227,7 +5195,7 @@
 "testo": "HTTPSConnectionPool(host='www.icgorlago.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MOTA03000B": {
 "url": "https://www.its-calvi.edu.it/",
@@ -5660,7 +5628,7 @@
 "testo": "HTTPSConnectionPool(host='icgiannone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MOIS024009": {
 "url": "https://www.istitutoguarini.edu.it/",
@@ -6007,10 +5975,6 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.ic1belluno.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -6019,7 +5983,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "MCIC804006": {
 "url": "https://www.icsarnano.edu.it/",
@@ -6138,8 +6102,8 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.cpia1bergamo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.cpia1bergamo.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnection"
 },
 {
 "st": "ConnectTimeout",
@@ -6150,7 +6114,7 @@
 "testo": "HTTPSConnectionPool(host='www.cpia1bergamo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BGIS01600E": {
 "url": "https://www.istitutovalleseriana.edu.it/",
@@ -6180,19 +6144,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdarfo1.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='icdarfo1.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdarfo1.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+"st": "ConnectionError",
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icdarfo1.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "UDIC82300R": {
 "url": "https://icvaltagliamento.edu.it/",
@@ -6230,18 +6194,18 @@
 "t": [
 {
 "st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.cpia1brescia.edu.it', port=443): Read timed out. (read timeout=25)"
+"testo": "HTTPSConnectionPool(host='cpia1brescia.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.cpia1brescia.edu.it', port=443): Max retries exceeded with url: /index.php?idpag=1/ (Cause"
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.cpia1brescia.edu.it', port=443): Max retries exceeded with url: /index.php?idpag=1/ (Cause"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "RMIC83600P": {
 "url": "https://ictraiano.edu.it/",
@@ -6482,7 +6446,7 @@
 "st": "robots vieta"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BAIS069002": {
 "url": "https://www.iissconsoli.edu.it/",
@@ -6555,7 +6519,7 @@
 "testo": "HTTPSConnectionPool(host='www.icrivoltadadda.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TVIC874009": {
 "url": "https://comprensivo5colettitv.edu.it/",
@@ -6741,7 +6705,7 @@
 "testo": "HTTPSConnectionPool(host='www.scuoletrevi.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PEIC82900X": {
 "url": "https://www.iccsa.edu.it/",
@@ -6986,7 +6950,7 @@
 "testo": "HTTPSConnectionPool(host='www.icfarra.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PDIS00200D": {
 "url": "https://www.istitutoeinstein.edu.it/",
@@ -7233,7 +7197,7 @@
 "testo": "HTTPSConnectionPool(host='www.icgrantorto.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VAIC83800Q": {
 "url": "https://www.davincisomma.edu.it/",
@@ -7706,7 +7670,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutoglobalesantantioco.edu.it', port=443): Max retries exceeded with url: / (Caused by"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "VRIC85500G": {
 "url": "https://www.icsommariva.edu.it/",
@@ -8098,7 +8062,7 @@
 "testo": "HTTPSConnectionPool(host='www.3circoloportici.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TRPS020009": {
 "url": "https://www.galileiterni.edu.it/",
@@ -8389,31 +8353,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 71240,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VAMM325009": {
 "url": "https://www.cpia1varese.edu.it/",
@@ -8458,6 +8406,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpagani.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -8485,7 +8437,7 @@
 "testo": "HTTPSConnectionPool(host='www.icmontecchio.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PZIC83300E": {
 "url": "https://www.icmarsiconuovo.edu.it/",
@@ -9112,7 +9064,7 @@
 "testo": "HTTPSConnectionPool(host='scuolamediaduse.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FEIC82100E": {
 "url": "https://www.iccomacchio.it/",
@@ -9131,7 +9083,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccomacchio.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "AOIP015000": {
 "url": "https://www.lbarone.edu.it/",
@@ -9235,7 +9187,7 @@
 "testo": "HTTPSConnectionPool(host='www.iisbaronissi.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "GEPM030004": {
 "url": "https://www.gobetti.edu.it/",
@@ -9752,6 +9704,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.scuolafilottrano.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -9810,7 +9766,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutolorenzetti.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PCIS001003": {
 "url": "https://www.polovolta.edu.it/",
@@ -9921,7 +9877,7 @@
 "testo": "HTTPSConnectionPool(host='www.icscastano.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TRIS00200A": {
 "url": "https://www.iisacp.edu.it/",
@@ -10117,7 +10073,7 @@
 "testo": "HTTPSConnectionPool(host='www.icdazegliodenittis.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BSIC88300N": {
 "url": "https://www.icnord1brescia.gov.it/",
@@ -10136,7 +10092,7 @@
 "testo": "HTTPSConnectionPool(host='www.icnord1brescia.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIS11400V": {
 "url": "https://www.istitutotorricelli.edu.it/",
@@ -10209,7 +10165,7 @@
 "testo": "HTTPSConnectionPool(host='www.icnord2brescia.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "REIC834005": {
 "url": "https://www.icligabue-re.edu.it/",
@@ -10231,49 +10187,38 @@
 "ts": "2026-12-13"
 },
 "BRTF02000P": {
-"url": "https://www.ittfermi.edu.it/",
+"url": "https://ittfermi.edu.it/",
 "ip": "35.214.247.73",
 "t": [
 {
-"st": 202,
+"st": 200,
 "server": "nginx",
 "ra": "",
 "via": "",
-"len": 169,
-"testo": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F&y=ipc:74.235.134.164:1792650813.381\"></meta></hea"
-},
-{
-"st": 202,
-"server": "nginx",
-"ra": "",
-"via": "",
-"len": 169,
-"testo": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F&y=ipc:74.235.134.164:1792650839.500\"></meta></hea"
-},
-{
-"st": 202,
-"server": "nginx",
-"ra": "",
-"via": "",
-"len": 169,
-"testo": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F&y=ipc:74.235.134.164:1792650867.616\"></meta></hea"
+"len": 284846,
+"testo": ""
 }
-]
+],
+"ts": "2026-12-15"
 },
 "BOIC839001": {
 "url": "https://icmarzabottobologna.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1305973,
-"testo": ""
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='icmarzabottobologna.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icmarzabottobologna.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icmarzabottobologna.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "MOIC846002": {
 "url": "https://www.ic7modena.edu.it/",
@@ -10388,15 +10333,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1288252,
-"testo": ""
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='iccentro.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
+"st": "ConnectionError",
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccentro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "BRIC847003": {
 "url": "https://www.icgiovannixxiiimoro.edu.it/",
@@ -10594,19 +10543,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icovest1brescia.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='icovest1brescia.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icovest1brescia.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+"st": "ConnectionError",
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icovest1brescia.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "NAIC8FW00G": {
 "url": "https://www.davincicomes.edu.it/",
@@ -10950,7 +10899,7 @@
 "testo": "HTTPSConnectionPool(host='www.icnievocinto.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TSIC80800L": {
 "url": "https://www.icdantetrieste.edu.it/",
@@ -11266,7 +11215,7 @@
 "testo": "HTTPSConnectionPool(host='www.professionalevcuococb.it', port=443): Max retries exceeded with url: / (Caused by NameReso"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIS08700Q": {
 "url": "http://www.istitutoframmartino.it/",
@@ -11937,6 +11886,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsenigalliacentro.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -12148,7 +12101,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "BSIC851006": {
 "url": "https://www.icnuvolento.edu.it/",
@@ -12245,34 +12198,22 @@
 },
 "TAIC880009": {
 "url": "https://www.manzonimottola.edu.it/",
-"ip": "217.27.72.228",
+"ip": "",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.manzonimottola.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 },
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.manzonimottola.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 },
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.manzonimottola.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CNIC86500N": {
 "url": "https://www.icpaglieri.edu.it/",
@@ -12504,27 +12445,11 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 82877,
 "testo": ""
 }
 ],
@@ -12547,7 +12472,7 @@
 "testo": "HTTPSConnectionPool(host='www.ioslongobucco.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CAIC89400B": {
 "url": "https://www.icsestu.edu.it/",
@@ -12726,7 +12651,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "BIIC802005": {
 "url": "https://www.istitutocomprensivodipray.edu.it/",
@@ -12737,11 +12662,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1291627,
+"len": 1291634,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "VRIC815005": {
 "url": "https://www.grezzanascuole.edu.it/",
@@ -12814,7 +12739,7 @@
 "testo": "HTTPConnectionPool(host='www.icracconigi.gov.it', port=80): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PDRI07000P": {
 "url": "https://www.ipsiabernardi.edu.it/",
@@ -13146,7 +13071,7 @@
 "testo": "HTTPSConnectionPool(host='www.convittofilangierivibo.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "NAIC8CX00G": {
 "url": "https://www.silioitalico.edu.it/",
@@ -13288,7 +13213,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccrespellano.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BLIS008006": {
 "url": "https://www.istitutosuperiorefeltre.edu.it/",
@@ -13341,15 +13266,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccostigliole.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1304409,
+"len": 1308164,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "MBIC8F4007": {
 "url": "https://www.iclissoneprimo.edu.it/",
@@ -13482,7 +13411,7 @@
 "testo": "HTTPSConnectionPool(host='istitutoglobalesantantioco.edu.it', port=443): Max retries exceeded with url: / (Caused by Con"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "TEIC82300G": {
 "url": "https://www.iccampli.edu.it/",
@@ -13862,7 +13791,7 @@
 "testo": "HTTPSConnectionPool(host='www.donboscomanzoni.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MCIS01100D": {
 "url": "https://www.bonifazicorridoni.edu.it/",
@@ -14100,31 +14029,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 83918,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VIIC88300B": {
 "url": "https://www.icthiene.edu.it/",
@@ -14241,31 +14154,15 @@
 "ip": "217.27.72.236",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 80989,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PRIC80900A": {
 "url": "https://www.icmedesano.edu.it/",
@@ -14338,7 +14235,7 @@
 "testo": "HTTPSConnectionPool(host='www.lavallettabrianza.gov.it', port=443): Max retries exceeded with url: / (Caused by NameReso"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ARIC83700G": {
 "url": "https://www.ic4novembre.edu.it/",
@@ -14506,19 +14403,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icdeamicistreviglio.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+},
+{
 "st": "ReadTimeout",
 "testo": "HTTPSConnectionPool(host='www.icdeamicistreviglio.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.icdeamicistreviglio.edu.it', port=443): Max retries exceeded with url: / (Caused by NewCon"
-},
-{
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.icdeamicistreviglio.edu.it', port=443): Max retries exceeded with url: / (Caused by NewCon"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icdeamicistreviglio.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "RMIC83100G": {
 "url": "https://istitutoalzavole.edu.it/",
@@ -14660,19 +14557,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.agrariofeltre.edu.it', port=443): Read timed out. (read timeout=25)"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.agrariofeltre.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 },
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1308493,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.agrariofeltre.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.agrariofeltre.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "MNIC819001": {
 "url": "https://icpoggio.edu.it/",
@@ -14957,7 +14854,7 @@
 "testo": "HTTPSConnectionPool(host='www.comprensivocentrobr.gov.it', port=443): Max retries exceeded with url: / (Caused by NameRe"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MSIS001007": {
 "url": "https://www.liceorossi.edu.it/",
@@ -15053,7 +14950,7 @@
 "testo": "HTTPSConnectionPool(host='www.icgenzanodilucania.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BTMM08900R": {
 "url": "https://www.scuolamediamonterisi.edu.it/",
@@ -15072,7 +14969,7 @@
 "testo": "HTTPSConnectionPool(host='www.scuolamediamonterisi.edu.it', port=443): Max retries exceeded with url: / (Caused by Conne"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "TVIC832007": {
 "url": "https://www.icsanbiagio.edu.it/",
@@ -15386,7 +15283,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "PDIC882006": {
 "url": "https://www.quintoicpadova.edu.it/",
@@ -15428,15 +15325,15 @@
 "testo": "HTTPSConnectionPool(host='www.icvilminorediscalve.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icvilminorediscalve.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icvilminorediscalve.edu.it', port=443): Max retries exceeded with url: / (Caused by NewCon"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icvilminorediscalve.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "PRIC834003": {
 "url": "https://www.icmontebelloparma.it/",
@@ -15740,7 +15637,7 @@
 "testo": "HTTPSConnectionPool(host='www.liceofederici.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "SIIC82000A": {
 "url": "https://icvirgiliomontepulciano.edu.it/",
@@ -16027,7 +15924,7 @@
 "testo": "HTTPSConnectionPool(host='www.icvadoligure.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MIIS016005": {
 "url": "https://www.iisinveruno.edu.it/",
@@ -16103,15 +16000,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1281953,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='ic2sanlazzaro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='ic2sanlazzaro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='ic2sanlazzaro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "PCIC81500R": {
 "url": "https://www.iccastellarquato.edu.it/",
@@ -16367,7 +16268,7 @@
 "testo": "HTTPSConnectionPool(host='www.icalbinea.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PGIC80700N": {
 "url": "https://www.omnicomprensivonorcia.gov.it/",
@@ -16405,7 +16306,7 @@
 "testo": "HTTPSConnectionPool(host='www.icnarnicentro.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SAIC83800T": {
 "url": "https://www.istitutocomprensivogatto.edu.it/",
@@ -16720,15 +16621,15 @@
 "testo": "HTTPSConnectionPool(host='www.ic-camisano.vi.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BSIS03400L": {
 "url": "https://www.falconeiis.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.falconeiis.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutE"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.falconeiis.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionEr"
 },
 {
 "st": "ConnectTimeout",
@@ -16739,7 +16640,7 @@
 "testo": "HTTPSConnectionPool(host='www.falconeiis.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutE"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BLIC816001": {
 "url": "http://www.ictrichiana.edu.it/",
@@ -16805,7 +16706,7 @@
 "testo": "HTTPSConnectionPool(host='www.alighierispoleto.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BGIC89900P": {
 "url": "https://www.iccolognoalserio.edu.it/",
@@ -16843,19 +16744,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.icverolanuova.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectio"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icverolanuova.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icverolanuova.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icverolanuova.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icverolanuova.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "PZIC886003": {
 "url": "https://www.ictorracalavista.edu.it/",
@@ -17125,19 +17026,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.iccast.edu.it', port=443): Read timed out. (read timeout=25)"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccast.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError"
 },
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1290638,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccast.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccast.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "MIIC8CA003": {
 "url": "https://www.icinzago.edu.it/",
@@ -17450,7 +17351,7 @@
 "testo": "HTTPSConnectionPool(host='www.omnicomprensivosandemetrio.it', port=443): Max retries exceeded with url: / (Caused by Nam"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ALIC807009": {
 "url": "https://www.icserravallescrivia.edu.it/pagine/scuola-primaria-guglielmo-marconi/",
@@ -17770,7 +17671,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsersale.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "NAIC8JF00E": {
 "url": "https://www.iscuolapoerioriviera.edu.it/",
@@ -17808,7 +17709,7 @@
 "testo": "HTTPSConnectionPool(host='www.comprensivocingoli.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VAIC83700X": {
 "url": "https://www.istitutocomprensivocastronno.edu.it/",
@@ -18142,7 +18043,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsangiovannibianco.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "FIIC84900N": {
 "url": "https://www.comprensivomasaccio.edu.it/",
@@ -18380,6 +18281,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsoprani.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -18407,7 +18312,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutogiovanni23.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BOIC810009": {
 "url": "https://www.iccastellodiserravalle.it/",
@@ -18464,31 +18369,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 79551,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FRIC82900R": {
 "url": "https://www.icciceronearpino.edu.it/",
@@ -18575,7 +18464,7 @@
 "st": "robots vieta"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VRIS003003": {
 "url": "https://www.minghetti.edu.it/",
@@ -19084,12 +18973,16 @@
 "testo": "HTTPSConnectionPool(host='www.icgaggio.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BGIC861008": {
 "url": "https://icosiosotto-papagiovanni.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='icosiosotto-papagiovanni.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": "ConnectionError",
 "testo": "HTTPSConnectionPool(host='icosiosotto-papagiovanni.edu.it', port=443): Max retries exceeded with url: / (Caused by NewCo"
@@ -19097,13 +18990,9 @@
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='icosiosotto-papagiovanni.edu.it', port=443): Max retries exceeded with url: / (Caused by Conne"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icosiosotto-papagiovanni.edu.it', port=443): Max retries exceeded with url: / (Caused by Conne"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "FEIS01300Q": {
 "url": "https://www.einaudiferrara.edu.it/",
@@ -19414,7 +19303,7 @@
 "testo": "HTTPSConnectionPool(host='www.ics.bellano.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RESD01000L": {
 "url": "https://www.liceochierici-re.edu.it/",
@@ -19459,7 +19348,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1149666,
+"len": 1149477,
 "testo": ""
 }
 ],
@@ -19575,7 +19464,7 @@
 "testo": "HTTPSConnectionPool(host='istitutocomprensivoquartucciu.edu.it', port=443): Max retries exceeded with url: / (Caused by "
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "RCRH100001": {
 "url": "https://www.ipalbturvillasangiovanni.edu.it/",
@@ -19640,7 +19529,7 @@
 "testo": "HTTPSConnectionPool(host='icvirgilio.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SOIC80400N": {
 "url": "https://www.icponte.edu.it/",
@@ -20064,15 +19953,7 @@
 "t": [
 {
 "st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
@@ -20080,14 +19961,14 @@
 },
 {
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 141958,
+"len": 141975,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VRIS01200T": {
 "url": "https://www.stefanibentegodi.edu.it/",
@@ -20148,31 +20029,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 90290,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FEIC801009": {
 "url": "https://www.icmesola.edu.it/",
@@ -20264,23 +20129,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 81183,
+"len": 81997,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MOIC824005": {
 "url": "https://www.icsergioneri.edu.it/",
@@ -20981,7 +20838,7 @@
 "testo": "HTTPSConnectionPool(host='www.scuolamolinovecchio.gov.it', port=443): Max retries exceeded with url: / (Caused by NameRe"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "LTIC84200V": {
 "url": "https://www.icdonandreasantoro.edu.it/",
@@ -21103,7 +20960,7 @@
 "testo": "HTTPSConnectionPool(host='www.icscamposampiero.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIC8CD003": {
 "url": "https://www.iccave.edu.it/",
@@ -21225,7 +21082,7 @@
 "testo": "HTTPSConnectionPool(host='www.icgromo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "REIC855006": {
 "url": "https://www.icboiardo.edu.it/",
@@ -21493,7 +21350,7 @@
 "testo": "HTTPSConnectionPool(host='www.ic11viaprati.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMPC40000T": {
 "url": "https://www.liceocatullo.edu.it/",
@@ -22020,19 +21877,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='liceogambara.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='liceogambara.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='liceogambara.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='liceogambara.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErro"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='liceogambara.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MBIS00600B": {
 "url": "https://www.mkgandhi.edu.it/",
@@ -22370,7 +22227,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "VIIC82200X": {
 "url": "https://comprensivodinove.edu.it/",
@@ -22782,14 +22639,14 @@
 "t": [
 {
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 83298,
+"len": 83353,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TVIC861007": {
 "url": "https://www.icpontepiave.edu.it/",
@@ -22808,7 +22665,7 @@
 "testo": "HTTPSConnectionPool(host='www.icpontepiave.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BGIS041007": {
 "url": "https://www.issanpellegrino.edu.it/",
@@ -23197,7 +23054,7 @@
 "testo": "HTTPSConnectionPool(host='www.liceoalberti.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "RIPS08000Q": {
 "url": "https://www.istitutopertini.altervista.org/",
@@ -23216,7 +23073,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutopertini.altervista.org', port=443): Max retries exceeded with url: / (Caused by Na"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "LEIC8AW004": {
 "url": "https://2ledeamicis.edu.it/",
@@ -23353,18 +23210,18 @@
 "t": [
 {
 "st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icdonadonisarnico.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+},
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icdonadonisarnico.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
+"st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icdonadonisarnico.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectT"
-},
-{
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.icdonadonisarnico.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConne"
-},
-{
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.icdonadonisarnico.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConne"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "SOIC80300T": {
 "url": "https://www.comprensivolivigno.edu.it/",
@@ -23586,7 +23443,7 @@
 "testo": "HTTPSConnectionPool(host='www.icadro.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PVIC83200L": {
 "url": "https://www.icpiazzavittorioveneto.edu.it/",
@@ -23773,31 +23630,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 102476,
+"len": 103037,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "NUIS014007": {
 "url": "https://www.iisvoltanuoro.edu.it/",
@@ -23904,7 +23745,7 @@
 "testo": "HTTPConnectionPool(host='icdeamicis-luserna.it', port=80): Max retries exceeded with url: / (Caused by NameResolutionErr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MCIS00400A": {
 "url": "https://www.ismatteirecanati.it/",
@@ -24035,7 +23876,7 @@
 "testo": "HTTPSConnectionPool(host='www.icgemona.gov.it.', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TVIC838006": {
 "url": "https://www.icspresiano.edu.it/",
@@ -24072,23 +23913,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 78541,
+"len": 78611,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIC8A3002": {
 "url": "https://www.icvitovolterra.edu.it/",
@@ -24255,19 +24088,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='ic10bo.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='ic10bo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='ic10bo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT"
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
+"len": 1326320,
+"testo": ""
 }
 ],
-"ts": "2026-12-11"
+"ts": "2026-12-15"
 },
 "AVIC87500G": {
 "url": "https://www.iccriscuoli.eu/",
@@ -24547,7 +24376,7 @@
 "testo": "HTTPSConnectionPool(host='wwwceccoangiolieri3.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolu"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TSIC812008": {
 "url": "https://icsangiovanni.edu.it/le_scuole/primaria-filzi/",
@@ -24657,15 +24486,15 @@
 "testo": "HTTPSConnectionPool(host='comprensivocastegnato.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectT"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='comprensivocastegnato.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectT"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='comprensivocastegnato.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConne"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='comprensivocastegnato.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectT"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "RMPS50000T": {
 "url": "https://www.liceoaristotele.edu.it/",
@@ -25065,18 +24894,18 @@
 "t": [
 {
 "st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icgandino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+"testo": "HTTPSConnectionPool(host='icgandino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError("
 },
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.icgandino.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icgandino.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icgandino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "AOIP012000": {
 "url": "https://www.montemilius3.it/",
@@ -25440,46 +25269,34 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1129811,
-"testo": ""
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='ic7imola.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
+"st": "ConnectionError",
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.ic7imola.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErro"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "AOIP018000": {
 "url": "https://www.ereinotti.edu.it/",
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 85074,
+"len": 77114,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BNPM02000T": {
 "url": "https://www.liceoguaccibn.edu.it/",
@@ -25583,7 +25400,7 @@
 "testo": "HTTPSConnectionPool(host='www.convittonazionalepasqualegalluppi.gov.it', port=443): Max retries exceeded with url: / (Ca"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PNIS001004": {
 "url": "https://www.leomajor.edu.it/",
@@ -25710,14 +25527,14 @@
 },
 "MCIC825007": {
 "url": "https://www.icdellarobbia.it/",
-"ip": "104.21.9.33",
+"ip": "104.21.32.1",
 "t": [
 {
 "st": 526,
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7746,
+"len": 7741,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -25725,7 +25542,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7746,
+"len": 7741,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -25733,11 +25550,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7746,
+"len": 7741,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MIIS03900T": {
 "url": "https://www.iis-russell.edu.it/",
@@ -25916,7 +25733,7 @@
 "testo": "HTTPSConnectionPool(host='www.convittodelfico.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIC8D2002": {
 "url": "https://www.icnettunotre.edu.it/",
@@ -26143,7 +25960,7 @@
 "testo": "HTTPSConnectionPool(host='www.itimarconi.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VEIS00300B": {
 "url": "https://www.majoranacorner.edu.it/",
@@ -26220,7 +26037,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "MIIC8A6001": {
 "url": "https://www.icgessate.edu.it/",
@@ -26380,7 +26197,7 @@
 "testo": "HTTPSConnectionPool(host='www.ic46scialoiacortese.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRe"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "REIC82200V": {
 "url": "https://www.iccavriago.edu.it/",
@@ -26563,7 +26380,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutocomprensivofosso.gov.it', port=443): Max retries exceeded with url: / (Caused by N"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "GEIC859005": {
 "url": "https://www.icquarto.edu.it/",
@@ -26770,7 +26587,7 @@
 "testo": "HTTPSConnectionPool(host='www.comprensivoangius.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectT"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "CEIC86200A": {
 "url": "https://www.icparente.it/",
@@ -27223,7 +27040,7 @@
 "testo": "HTTPConnectionPool(host='wwwicgp2.edu.it', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HT"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMEE309003": {
 "url": "https://www.cdtrilussapomezia.edu.it/",
@@ -27261,31 +27078,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 80288,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PVIC835004": {
 "url": "https://www.istitutocomprensivogarlasco.edu.it/",
@@ -27366,7 +27167,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsorianonelcimino.edu.itwww.icsorianonelcimino.edu.it', port=443): Max retries exceeded w"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "REIS01600Q": {
 "url": "https://www.pascal.edu.it/",
@@ -27555,7 +27356,7 @@
 "testo": "HTTPSConnectionPool(host='istitutocomprensivotiriolo.edu.it', port=443): Max retries exceeded with url: / (Caused by Con"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "RCIC868003": {
 "url": "https://www.iccatona.edu.it/",
@@ -27896,18 +27697,22 @@
 "testo": "HTTPConnectionPool(host='www.francamazzarello.it', port=80): Max retries exceeded with url: / (Caused by NameResolutionE"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ANIC806004": {
 "url": "https://www.icsassoferrato.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsassoferrato.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1295111,
+"len": 1294133,
 "testo": ""
 }
 ],
@@ -28007,7 +27812,7 @@
 "testo": "HTTPSConnectionPool(host='icgalileicampagnola.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolu"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BGIC80600Q": {
 "url": "https://www.icclusone.edu.it/",
@@ -28018,15 +27823,15 @@
 "testo": "HTTPSConnectionPool(host='www.icclusone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icclusone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icclusone.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icclusone.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "SSIS01100G": {
 "url": "https://www.istitutoamsicora.edu.it/",
@@ -28141,11 +27946,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icrodarimarconi.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1313328,
+"len": 1312798,
 "testo": ""
 }
 ],
@@ -28415,7 +28224,7 @@
 "testo": "HTTPSConnectionPool(host='www.ic14bo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VIPS08000D": {
 "url": "https://liceoarzignano.edu.it/",
@@ -28452,6 +28261,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.ic7bologna.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -28460,7 +28273,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "MIPS070007": {
 "url": "https://www.liceovittorioveneto.edu.it/",
@@ -28651,7 +28464,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "BAIS084004": {
 "url": "https://www.lcoriani-corato.it/",
@@ -28670,7 +28483,7 @@
 "testo": "HTTPSConnectionPool(host='www.lcoriani-corato.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "GRIS003001": {
 "url": "https://www.poloamiataovest.edu.it/",
@@ -28788,7 +28601,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "PGIC84300R": {
 "url": "https://www.icbastia1.edu.it/",
@@ -28991,30 +28804,22 @@
 "t": [
 {
 "st": 509,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
 "testo": ""
 },
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 110297,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BOTD080001": {
 "url": "https://www.salvemini.bo.it/",
@@ -29213,7 +29018,7 @@
 "testo": "HTTPSConnectionPool(host='www.circolodidatticoguardiagrele.it', port=443): Max retries exceeded with url: / (Caused by N"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FGMM15400A": {
 "url": "https://www.cpia1foggia.edu.it/",
@@ -29232,7 +29037,7 @@
 "testo": "HTTPSConnectionPool(host='www.cpia1foggia.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "SVIS00600T": {
 "url": "https://www.iisboselli-alberti-mazzini-davinci.edu.it/",
@@ -29707,7 +29512,7 @@
 "testo": "HTTPSConnectionPool(host='www.icscopellitigirifalco.edu.it', port=443): Max retries exceeded with url: / (Caused by Conn"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "VVIC829008": {
 "url": "https://www.comprensivofiladelfia.gov.it/",
@@ -29730,14 +29535,14 @@
 },
 "PVIC805008": {
 "url": "https://www.istitutocomprensivocasorate.it/",
-"ip": "104.21.39.82",
+"ip": "104.21.32.1",
 "t": [
 {
 "st": 526,
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7830,
+"len": 7825,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -29745,7 +29550,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7830,
+"len": 7825,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -29753,11 +29558,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7830,
+"len": 7825,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIC8A400T": {
 "url": "https://www.icsmmole.edu.it/",
@@ -29895,7 +29700,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "APIC811006": {
 "url": "https://www.icdeltrontoevalfluvione.edu.it/",
@@ -29945,7 +29750,7 @@
 "testo": "HTTPSConnectionPool(host='istitutocomprensivotortora.edu.it', port=443): Max retries exceeded with url: / (Caused by Con"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "RMRH04000N": {
 "url": "https://www.amerigovespucci.edu.it/",
@@ -30418,7 +30223,7 @@
 "testo": "HTTPSConnectionPool(host='wwwcircolodonmilani.com', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VRPC01000C": {
 "url": "https://www.liceocotta.edu.it/",
@@ -30455,6 +30260,10 @@
 "url": "https://www.scuolepelago.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.scuolepelago.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": 200,
 "server": "nginx",
@@ -30525,11 +30334,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.liceotco.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1314760,
+"len": 1314751,
 "testo": ""
 }
 ],
@@ -30646,11 +30459,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1284045,
+"len": 1285279,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "VRIC89600T": {
 "url": "https://www.icvigasio.edu.it/",
@@ -30689,18 +30502,18 @@
 "t": [
 {
 "st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.scuolerovetta.edu.it', port=443): Read timed out. (read timeout=25)"
+"testo": "HTTPSConnectionPool(host='scuolerovetta.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.scuolerovetta.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectio"
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 },
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.scuolerovetta.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectio"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.scuolerovetta.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "TREE00100C": {
 "url": "https://www.ddmazziniterni.edu.it/",
@@ -30802,7 +30615,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsanbiagioravenna.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CEPS210001": {
 "url": "https://convittonifo.it/",
@@ -30940,19 +30753,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.iccroce.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1288154,
+"len": 1287974,
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "BRIC84900P": {
 "url": "https://www.comprensivocentrobr.gov.it/",
@@ -31108,11 +30917,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1295192,
+"len": 1295436,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "VIIC820008": {
 "url": "https://www.icbolzanoquinto.edu.it/",
@@ -31761,23 +31570,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 93987,
+"len": 100565,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SSIC826005": {
 "url": "https://www.icscalangianus.edu.it/",
@@ -32276,7 +32077,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "TRIC810005": {
 "url": "https://istitutocomprensivoattigliano.edu.it/",
@@ -32298,19 +32099,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.ic2bo.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1381307,
+"len": 1381351,
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "RAIC823008": {
 "url": "https://www.icfaenzasanrocco.edu.it/",
@@ -32460,7 +32257,7 @@
 "testo": "HTTPSConnectionPool(host='www.superioredesanctis.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MOIS02100T": {
 "url": "https://www.istitutoselmi.edu.it/pvw/app/MOIT0002/pvw_sito.php/",
@@ -32570,23 +32367,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 97349,
+"len": 96477,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VAIS02700D": {
 "url": "https://www.liceocrespi.edu.it/",
@@ -32669,6 +32458,10 @@
 "url": "https://www.liceopetrarca.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.liceopetrarca.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": 200,
 "server": "nginx",
@@ -33190,7 +32983,7 @@
 "testo": "HTTPSConnectionPool(host='www.ic5imola.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PGIC83200A": {
 "url": "https://www.iogiano.edu.it/",
@@ -33379,7 +33172,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutocomprensivoelsamorante.it', port=443): Max retries exceeded with url: / (Caused by"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "LTIS026005": {
 "url": "https://www.gobetti-delibero.edu.it/",
@@ -33613,6 +33406,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccarru.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -33621,7 +33418,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "ARIC81600E": {
 "url": "https://www.icterranuova.edu.it/",
@@ -33733,7 +33530,7 @@
 "testo": "HTTPConnectionPool(host='www.icsantadi.edu.it', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "PDSD03000D": {
 "url": "https://www.liceoartisticoselvatico.edu.it/",
@@ -33775,11 +33572,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1300349,
+"len": 1300650,
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "MIIC8E7007": {
 "url": "https://www.icterzani.edu.it/",
@@ -34155,6 +33952,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='comprensivoostellato.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -34163,7 +33964,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "MITD400008": {
 "url": "https://www.itsos-mariecurie.edu.it/",
@@ -34680,28 +34481,16 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 404,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1220999,
-"testo": "<!doctype html><html lang=it><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Pagina non"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='icposatorapianoarchi.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
-"st": 404,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1220999,
-"testo": "<!doctype html><html lang=it><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Pagina non"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icposatorapianoarchi.edu.it', port=443): Max retries exceeded with url: /manlio-marinelli/ (Ca"
 },
 {
-"st": 404,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1220999,
-"testo": "<!doctype html><html lang=it><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Pagina non"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icposatorapianoarchi.edu.it', port=443): Max retries exceeded with url: /manlio-marinelli/ (Ca"
 }
 ],
 "ts": "2026-12-15"
@@ -34773,23 +34562,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 76097,
+"len": 80291,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TOIC84800C": {
 "url": "https://icfornocanavese.edu.it/",
@@ -34875,15 +34656,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1315336,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icest1.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icest1.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icest1.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT"
 }
 ],
-"ts": "2026-12-03"
+"ts": "2026-12-15"
 },
 "BGIC84300P": {
 "url": "https://www.iccostavolpino.edu.it/",
@@ -34902,7 +34687,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccostavolpino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTime"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "PCIC82500B": {
 "url": "https://iobobbio.edu.it/",
@@ -35096,18 +34881,18 @@
 "t": [
 {
 "st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdarosciate.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+"testo": "HTTPSConnectionPool(host='icdarosciate.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdarosciate.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icdarosciate.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icdarosciate.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "LOIC80900D": {
 "url": "https://www.iccasalpusterlengo.edu.it/",
@@ -35258,7 +35043,7 @@
 "testo": "HTTPSConnectionPool(host='www.cassandroferminervi.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "TOIC85300X": {
 "url": "https://www.icbrandizzo.edu.it/",
@@ -35464,7 +35249,7 @@
 "testo": "HTTPSConnectionPool(host='www.icbotticino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "VAIC857005": {
 "url": "https://www.istitutobertacchi.edu.it/",
@@ -35567,15 +35352,15 @@
 "testo": "HTTPSConnectionPool(host='istitutocomprensivoborgosatollo.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
-"st": "ConnectTimeout",
+"st": "ConnectionError",
 "testo": "HTTPSConnectionPool(host='istitutocomprensivoborgosatollo.edu.it', port=443): Max retries exceeded with url: / (Caused b"
 },
 {
-"st": "ConnectionError",
+"st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='istitutocomprensivoborgosatollo.edu.it', port=443): Max retries exceeded with url: / (Caused b"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "PIPM050007": {
 "url": "https://liceomontale.edu.it/",
@@ -36131,14 +35916,14 @@
 },
 "BGIC891004": {
 "url": "https://www.icvillongo.it/",
-"ip": "104.21.55.224",
+"ip": "104.21.16.1",
 "t": [
 {
 "st": 526,
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7725,
+"len": 7723,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -36146,7 +35931,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7725,
+"len": 7723,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -36154,11 +35939,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 7725,
+"len": 7723,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ALPS020009": {
 "url": "https://www.liceopeano.it/",
@@ -36482,15 +36267,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iisdandolo.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1292863,
+"len": 1292985,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "ARIC84000B": {
 "url": "https://www.icsansepolcro.edu.it/",
@@ -36944,11 +36733,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1303429,
+"len": 1304288,
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "RMIC8ET00C": {
 "url": "https://www.icvialeveneziagiulia.it/",
@@ -37127,7 +36916,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1303181,
+"len": 1303243,
 "testo": ""
 }
 ],
@@ -37200,7 +36989,7 @@
 "testo": "HTTPSConnectionPool(host='www.icvilminorediscalve.gov.it', port=443): Max retries exceeded with url: / (Caused by NameRe"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "REIC83700L": {
 "url": "https://www.iccastellarano.gov.it/",
@@ -37911,7 +37700,7 @@
 "testo": "HTTPConnectionPool(host='www.scuola-parri-to.gov.it', port=80): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MIIS029007": {
 "url": "https://www.iismachiavelli.edu.it/",
@@ -38430,7 +38219,7 @@
 "testo": "HTTPSConnectionPool(host='www.iostrongolikr.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PNIC822001": {
 "url": "https://www.icporcia.edu.it/",
@@ -38522,7 +38311,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "ALIS00700D": {
 "url": "https://www.barlettiovada.edu.it/",
@@ -38620,6 +38409,10 @@
 "url": "https://www.icgalileoferraris.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icgalileoferraris.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": 200,
 "server": "nginx",
@@ -38945,15 +38738,7 @@
 "t": [
 {
 "st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
@@ -38961,14 +38746,14 @@
 },
 {
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 93974,
+"len": 94906,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CZIC81500Q": {
 "url": "https://htt//www.icrodarisoveria.edu.it/",
@@ -38987,7 +38772,7 @@
 "testo": "HTTPSConnectionPool(host='htt', port=443): Max retries exceeded with url: /www.icrodarisoveria.edu.it/ (Caused by NameRe"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CTIC86300C": {
 "url": "https//www.iccampanellasturzo.edu.it/",
@@ -39114,7 +38899,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "VIPS02000T": {
 "url": "https://www.liceolioy.edu.it/",
@@ -39195,7 +38980,7 @@
 "testo": "HTTPSConnectionPool(host='www.ic2montecchio.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CSIS086006": {
 "url": "https://www.itcpalma.it/",
@@ -39234,30 +39019,22 @@
 "t": [
 {
 "st": 509,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
 "testo": ""
 },
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 97859,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "LCIC829001": {
 "url": "https://www.icsmissaglia.gov.it/",
@@ -39276,7 +39053,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsmissaglia.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FIIC855001": {
 "url": "https://www.icbotticelli.edu.it/",
@@ -39623,31 +39400,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 96277,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ROIC807009": {
 "url": "https://www.icvilladose.edu.it/",
@@ -39685,31 +39446,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 71607,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ORIS00600Q": {
 "url": "https://www.isislorenzomossa.edu.it/",
@@ -39910,14 +39655,14 @@
 "t": [
 {
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 113503,
+"len": 113520,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PDIS01900V": {
 "url": "https://www.rolandodapiazzola.edu.it/",
@@ -39998,7 +39743,7 @@
 "testo": "HTTPSConnectionPool(host='comprensivofenegro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTime"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "APIC824008": {
 "url": "https://www.iscmontegranaro.it/",
@@ -40425,15 +40170,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsantarosasavigliano.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1347466,
+"len": 1347586,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "BIIC81900E": {
 "url": "https://www.icvaldilana.edu.it/",
@@ -40471,6 +40220,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icmonteurano.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -40498,7 +40251,7 @@
 "testo": "HTTPSConnectionPool(host='www.icgalilei-re.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VRIC895002": {
 "url": "https://www.icmozzecane.edu.it/",
@@ -40655,6 +40408,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.omnirotellamontalto.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -40685,31 +40442,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 84457,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SSRH07000E": {
 "url": "https://www.alberghieroarzachena.edu.it/",
@@ -40770,31 +40511,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 96870,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "FIIS00700Q": {
 "url": "https://www.agrariofirenze.edu.it/",
@@ -41036,6 +40761,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccremonauno.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -41044,7 +40773,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "CLIS002004": {
 "url": "https://www.leonardoniscemi.edu.it/",
@@ -41165,11 +40894,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1315816,
+"len": 1315629,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "PGIS034006": {
 "url": "https://www.iisgubbio.edu.it/",
@@ -41312,7 +41041,7 @@
 "t": [
 {
 "st": 509,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
@@ -41320,22 +41049,22 @@
 },
 {
 "st": 509,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
 "testo": ""
 },
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 83305,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CEMM13000R": {
 "url": "https://www.convittonazionalenifo.edu.it/",
@@ -41698,30 +41427,22 @@
 "t": [
 {
 "st": 509,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
 "testo": ""
 },
 {
-"st": 509,
-"server": "nginx/1.26.1",
+"st": 200,
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 84791,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MNIC80000X": {
 "url": "https://www.icasola.edu.it/",
@@ -41775,18 +41496,18 @@
 "t": [
 {
 "st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icmalgesini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+"testo": "HTTPSConnectionPool(host='icmalgesini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icmalgesini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icmalgesini.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icmalgesini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "ALIS003006": {
 "url": "https://www.iislevimontalcini.edu.it/",
@@ -41921,7 +41642,7 @@
 "testo": "HTTPSConnectionPool(host='www.ictizianaweiss.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolut"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SAIC8CK00V": {
 "url": "https://www.isancelkeys.edu.it/",
@@ -42086,7 +41807,7 @@
 "testo": "HTTPSConnectionPool(host='www.icroveretosud.eu', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "VEIS02400C": {
 "url": "https://www.iismarcopololiceoartisticovenezia.edu.it/",
@@ -42229,26 +41950,22 @@
 "testo": "HTTPSConnectionPool(host='www.ddbudrio.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BOIC84400C": {
 "url": "https://www.icdozza.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdozza.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1299459,
+"len": 1299652,
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "ANIC84600E": {
 "url": "https://www.icmpolo.gov.it/",
@@ -42286,7 +42003,7 @@
 "testo": "HTTPSConnectionPool(host='icolgiatecomasco.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "COIC832003": {
 "url": "https://www.icsfaloppio.edu.it/",
@@ -43855,34 +43572,26 @@
 "server": "nginx",
 "ra": "",
 "via": "",
-"len": 128818,
+"len": 126494,
 "testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-15"
 },
 "PGIC86400T": {
 "url": "https://www.istitutocomprensivoperugia7.edu.it/",
 "ip": "46.231.27.45",
 "t": [
 {
-"st": 403,
+"st": 200,
 "server": "nginx",
 "ra": "",
 "via": "",
-"len": 318,
-"testo": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden</h1> <p>You don't have permission to ac"
-},
-{
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.istitutocomprensivoperugia7.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.istitutocomprensivoperugia7.edu.it', port=443): Max retries exceeded with url: / (Caused b"
+"len": 108611,
+"testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-15"
 },
 "PGIC838009": {
 "url": "https://www.icsangiustino.edu.it/",
@@ -44011,19 +43720,15 @@
 "ip": "46.231.27.45",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.istitutocomprensivoperugia11.edu.it', port=443): Max retries exceeded with url: / (Caused "
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.istitutocomprensivoperugia11.edu.it', port=443): Max retries exceeded with url: / (Caused "
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.istitutocomprensivoperugia11.edu.it', port=443): Max retries exceeded with url: / (Caused "
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "",
+"len": 90639,
+"testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-15"
 },
 "RMPS44000B": {
 "url": "https://www.liceonomentano.edu.it/",
@@ -44360,7 +44065,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutoistruzionesuperioreaversa.edu.it', port=443): Max retries exceeded with url: / (Ca"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TOIS059003": {
 "url": "https://www.itisgiulionatta.it/",
@@ -51778,7 +51483,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4555,
+"len": 4553,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51786,7 +51491,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4555,
+"len": 4553,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51794,11 +51499,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4555,
+"len": 4553,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIC8AW00A": {
 "url": "https://www.icmontelibretti.edu.it/",
@@ -51833,14 +51538,14 @@
 },
 "RMIC8EC00C": {
 "url": "https://www.icpiazzawinckelmann.edu.it/",
-"ip": "104.21.76.140",
+"ip": "172.67.196.25",
 "t": [
 {
 "st": 403,
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4563,
+"len": 4561,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51848,7 +51553,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4563,
+"len": 4561,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51856,11 +51561,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4563,
+"len": 4561,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMPS39000G": {
 "url": "https://www.liceovailatigenzano.edu.it/",
@@ -51871,7 +51576,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4563,
+"len": 4561,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51879,7 +51584,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4563,
+"len": 4561,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51887,11 +51592,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4563,
+"len": 4561,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIC8FB007": {
 "url": "https://www.hypatia.edu.it/",
@@ -51902,7 +51607,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4551,
+"len": 4549,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51910,7 +51615,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4551,
+"len": 4549,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51918,11 +51623,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4551,
+"len": 4549,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIS05900G": {
 "url": "https://www.isisdivittorio.edu.it/",
@@ -51933,7 +51638,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4558,
+"len": 4556,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51941,7 +51646,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4558,
+"len": 4556,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -51949,11 +51654,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4558,
+"len": 4556,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMIC82700X": {
 "url": "https://www.icmelissabassiroma.edu.it/",
@@ -52050,14 +51755,14 @@
 },
 "RMPS12000G": {
 "url": "https://www.liceopeanoroma.edu.it/",
-"ip": "172.67.151.235",
+"ip": "104.21.12.81",
 "t": [
 {
 "st": 403,
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4558,
+"len": 4556,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -52065,7 +51770,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4558,
+"len": 4556,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -52073,22 +51778,22 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4558,
+"len": 4556,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMPC29000G": {
 "url": "https://www.liceocicerone.edu.it/",
-"ip": "172.67.179.144",
+"ip": "104.21.35.205",
 "t": [
 {
 "st": 403,
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4557,
+"len": 4555,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -52096,7 +51801,7 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4557,
+"len": 4555,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 },
 {
@@ -52104,11 +51809,11 @@
 "server": "cloudflare",
 "ra": "",
 "via": "",
-"len": 4557,
+"len": 4555,
 "testo": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RMRH02000C": {
 "url": "https://www.artusiroma.edu.it/",
@@ -54203,6 +53908,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='iccupra-ripatransone.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -54278,6 +53987,10 @@
 "url": "https://www.iccupraserra.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccupraserra.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": 200,
 "server": "nginx",
@@ -54601,6 +54314,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iclucignano.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -54624,7 +54341,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "LEIS00600N": {
 "url": "https://www.iisameucci.edu.it/",
@@ -54762,7 +54479,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "BOIC85500V": {
 "url": "https://www.ic12bo.it/",
@@ -54792,22 +54509,26 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "BOIC86400N": {
 "url": "https://www.iczolabo.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1329391,
-"testo": ""
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='iczolabo.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
+"st": "ConnectionError",
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iczolabo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "MOIC84100V": {
 "url": "https://www.ic1modena.edu.it/",
@@ -54948,7 +54669,7 @@
 "testo": "HTTPSConnectionPool(host='www.ictavernolabergamasca.edu.it', port=443): Max retries exceeded with url: / (Caused by Conn"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BGIC855001": {
 "url": "https://www.iclovere.edu.it/",
@@ -54970,19 +54691,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icmastricaravaggini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icmastricaravaggini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icmastricaravaggini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
+"len": 1286213,
+"testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BAIC87300D": {
 "url": "https://www.icmodugnogalilei.edu.it/",
@@ -55899,7 +55616,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1298081,
+"len": 1298634,
 "testo": ""
 }
 ],
@@ -56087,6 +55804,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icspinetoli.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -56102,6 +55823,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.imondiromagnoli.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -56116,6 +55841,10 @@
 "url": "https://www.isclucianiap.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.isclucianiap.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": 200,
 "server": "nginx",
@@ -56163,6 +55892,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.liceostelluti.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -56208,6 +55941,10 @@
 "url": "https://www.iscnardi.edu.it/",
 "ip": "13.37.102.167",
 "t": [
+{
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iscnardi.edu.it', port=443): Read timed out. (read timeout=25)"
+},
 {
 "st": 200,
 "server": "nginx",
@@ -56586,6 +56323,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.liceostabilitrebbiani.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -56659,11 +56400,11 @@
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 87128,
+"len": 86974,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "FEIC82200A": {
 "url": "https://icgiorgiobassani.edu.it/",
@@ -56678,7 +56419,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "PRIC825008": {
 "url": "https://www.ictoscaniniparma.edu.it/",
@@ -56708,10 +56449,6 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.iccavicchi.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -56720,7 +56457,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "VRRI01000R": {
 "url": "https://www.giorgivr.edu.it/",
@@ -56804,19 +56541,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='icaldacostaferrara.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1323329,
+"len": 1322976,
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "VEMM03600G": {
 "url": "https://www.convittofoscarini.edu.it/",
@@ -56970,7 +56703,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "UDIS014006": {
 "url": "https://www.isisfermosolari.edu.it/",
@@ -57062,7 +56795,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "REIS01800B": {
 "url": "https://www.pascal.edu.it/",
@@ -57162,38 +56895,22 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "VRIC899009": {
 "url": "https://www.ic1pescantina.edu.it/",
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.26.1",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
-"server": "nginx/1.26.1",
+"server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 81676,
+"len": 78724,
 "testo": ""
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "BOIC86000A": {
 "url": "https://www.iccrevalcore.edu.it/",
@@ -57349,6 +57066,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpieroangelabra.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -57357,7 +57078,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "SVIC809005": {
 "url": "https://www.icquiliano.gov.it/",
@@ -57395,7 +57116,7 @@
 "testo": "HTTPSConnectionPool(host='www.taddeocossu.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BOPS17000B": {
 "url": "https://www.imolalicei.edu.it/",
@@ -57551,7 +57272,7 @@
 "testo": "HTTPSConnectionPool(host='ictrescorebalneario.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "VATD22000N": {
 "url": "https://www.isismontaletradate.com/",
@@ -57597,7 +57318,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "LCIS01300G": {
 "url": "http://www.iismedardorosso.gov.it/",
@@ -57623,8 +57344,8 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icmazzano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icmazzano.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
@@ -57635,7 +57356,7 @@
 "testo": "HTTPSConnectionPool(host='www.icmazzano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BGVC010005": {
 "url": "https://www.convittolovere.bg.it/",
@@ -57665,15 +57386,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1281178,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccremonatre.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccremonatre.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccremonatre.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "AVMM007002": {
 "url": "https://www.convittocolletta.edu.it/",
@@ -57826,30 +57551,38 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1311618,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icmarconicasalmaggiore.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icmarconicasalmaggiore.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icmarconicasalmaggiore.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "CRIC81400L": {
 "url": "https://www.icpiadena.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1309029,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpiadena.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpiadena.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpiadena.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "LCIC827009": {
 "url": "https://www.icslecco1.gov.it/",
@@ -57902,7 +57635,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsfederico2.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CRIC825003": {
 "url": "https://www.iccremadue.gov.it/",
@@ -57921,7 +57654,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccremadue.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "ATIC815009": {
 "url": "https://www.icdellequattrovalli.edu.it/",
@@ -58009,7 +57742,7 @@
 "testo": "HTTPSConnectionPool(host='www.ic61sauropascoli.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResol"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MIIC8B3004": {
 "url": "https://www.icsdiazvaprio.gov.it/",
@@ -58054,8 +57787,8 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icospitaletto.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icospitaletto.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
@@ -58066,7 +57799,7 @@
 "testo": "HTTPSConnectionPool(host='www.icospitaletto.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MNIS00200Q": {
 "url": "https://www.galileiostiglia.edu.it/",
@@ -58158,15 +57891,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1288427,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.cremauno.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.cremauno.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.cremauno.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "VAIC87400V": {
 "url": "https://www.danteweb.edu.it/",
@@ -58273,7 +58010,7 @@
 "testo": "HTTPSConnectionPool(host='www.icborgonovo.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionErro"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "AVEE007003": {
 "url": "https://www.convittocolletta.edu.it/",
@@ -58367,15 +58104,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1350360,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccastelverde.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccastelverde.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccastelverde.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "GEMM02000X": {
 "url": "https://www.convittocolombo.gov.it/",
@@ -58394,7 +58135,7 @@
 "testo": "HTTPSConnectionPool(host='www.convittocolombo.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolu"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "PVIS002001": {
 "url": "https://www.caramuelroncalli.it/",
@@ -58462,19 +58203,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='iisdavincisangiovanniinfiore.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='iisdavincisangiovanniinfiore.edu.it', port=443): Max retries exceeded with url: / (Caused by C"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='iisdavincisangiovanniinfiore.edu.it', port=443): Max retries exceeded with url: / (Caused by C"
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
+"len": 1300848,
+"testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "LEPS01000P": {
 "url": "https://liceodegiorgi.edu.it/",
@@ -58562,7 +58299,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutoangeloni.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SARI18000X": {
 "url": "https://www.convittonazionalesalerno.edu.it/",
@@ -58750,7 +58487,7 @@
 "testo": "HTTPSConnectionPool(host='istitutocomprensivobitetto.edu.it', port=443): Max retries exceeded with url: / (Caused by Con"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MNIC80300B": {
 "url": "https://www.iccastelgoffredo.edu.it/",
@@ -58842,7 +58579,7 @@
 "testo": "HTTPSConnectionPool(host='www.icscandale.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MIIC8AR001": {
 "url": "https://iscgaribaldi.gov.it/",
@@ -58880,7 +58617,7 @@
 "testo": "HTTPSConnectionPool(host='www.cassanoscuole.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MIIC8F100V": {
 "url": "https://www.icscabrini.edu.it/",
@@ -58918,6 +58655,10 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.iismajoranagirifalco.edu.it', port=443): Read timed out. (read timeout=25)"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -58926,7 +58667,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "PRIC83000Q": {
 "url": "https://www.icsansecondoparmense.it/",
@@ -58945,7 +58686,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsansecondoparmense.it', port=443): Max retries exceeded with url: / (Caused by NameResol"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CRPC02000A": {
 "url": "https://www.liceomanin-cr.edu.it/",
@@ -58993,7 +58734,7 @@
 "st": "robots vieta"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CZPC09000X": {
 "url": "https://www.liceoclassicogalluppi.edu.it/",
@@ -59031,7 +58772,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutoomnicomprensivopertini.gov.it', port=443): Max retries exceeded with url: / (Cause"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "RCIC826001": {
 "url": "https://www.istitutocomprensivocaulonia.edu.it/",
@@ -59103,31 +58844,15 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 113621,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "SOTA01000X": {
 "url": "https://www.cnpiazzisondrio.edu.it/",
@@ -59318,7 +59043,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "MIIC8EN00G": {
 "url": "https://www.ic25aprilecormano.it/",
@@ -59337,53 +59062,41 @@
 "testo": "HTTPSConnectionPool(host='www.ic25aprilecormano.it', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CRIC824007": {
 "url": "https://www.iccremona2.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1291419,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccremona2.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutE"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccremona2.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutE"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.iccremona2.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutE"
 }
 ],
-"ts": "2026-11-20"
+"ts": "2026-12-15"
 },
 "ALIC81800Q": {
 "url": "https://www.icpascoli-felizzano.edu.it/",
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 94745,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "IMIC82000A": {
 "url": "https://www.comprensivotaggia.edu.it/",
@@ -59417,7 +59130,7 @@
 "testo": "HTTPSConnectionPool(host='www.icsestola.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SAPC110009": {
 "url": "https://www.convittonazionalesalerno.edu.it/",
@@ -59463,7 +59176,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "BSIC894004": {
 "url": "https://www.icpralboino.it/",
@@ -59513,7 +59226,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccmanzonisamarate.gov.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "AOPS010002": {
 "url": "https://www.lberard.edu.it/",
@@ -59547,15 +59260,15 @@
 "testo": "HTTPSConnectionPool(host='www.icmozzanica.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icmozzanica.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icmozzanica.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionE"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icmozzanica.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icmozzanica.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionE"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MOIS017006": {
 "url": "https://www.ferrari.edu.it/",
@@ -59585,8 +59298,8 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.antoniettiseo.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectio"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.antoniettiseo.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
@@ -59597,7 +59310,7 @@
 "testo": "HTTPSConnectionPool(host='www.antoniettiseo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BSIC87400V": {
 "url": "https://www.icgavardo.edu.it/",
@@ -59681,7 +59394,7 @@
 "testo": "HTTPSConnectionPool(host='www.icgattaticocampegine.it', port=443): Max retries exceeded with url: / (Caused by NameResol"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "KRIC813003": {
 "url": "https://www.icrosminicrotone.it/",
@@ -59807,22 +59520,26 @@
 "testo": "HTTPSConnectionPool(host='www.convittonifo.edu.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CRIC81500C": {
 "url": "https://www.icsospiro.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1298518,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsospiro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsospiro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsospiro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "MIIC887003": {
 "url": "https://www.istitutocomprensivogalilei.it/",
@@ -59852,26 +59569,30 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1289520,
+"len": 1289687,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "CRIC808009": {
 "url": "https://www.icpizzighettonesanbassano.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1301713,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpizzighettonesanbassano.edu.it', port=443): Max retries exceeded with url: / (Caused by "
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpizzighettonesanbassano.edu.it', port=443): Max retries exceeded with url: / (Caused by "
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpizzighettonesanbassano.edu.it', port=443): Max retries exceeded with url: / (Caused by "
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "CNMM162004": {
 "url": "https://cpia2albabramondovi.edu.it/",
@@ -59890,7 +59611,7 @@
 "testo": "HTTPSConnectionPool(host='cpia2albabramondovi.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "SAIC8AP00R": {
 "url": "http://www.iccentola.gov.it/",
@@ -59947,15 +59668,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1307703,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsergnanoprimolevi.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsergnanoprimolevi.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsergnanoprimolevi.edu.it', port=443): Max retries exceeded with url: / (Caused by Connec"
 }
 ],
-"ts": "2026-11-20"
+"ts": "2026-12-15"
 },
 "VAPC020001": {
 "url": "https://www.liceoclassicovarese.edu.it/",
@@ -60024,7 +59749,7 @@
 "testo": "HTTPSConnectionPool(host='www.istitutopertini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "NAIC80300C": {
 "url": "https://www.icdonofrio.edu.it/",
@@ -60074,7 +59799,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccomorebbio.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "TEIC825007": {
 "url": "http://www.moscianoscuola.it/",
@@ -60100,15 +59825,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1343440,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icmonterenzio.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icmonterenzio.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icmonterenzio.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo"
 }
 ],
-"ts": "2026-12-13"
+"ts": "2026-12-15"
 },
 "CBIC82300X": {
 "url": "https://www.istitutocomprensivojovinecb.it/",
@@ -60134,19 +59863,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icuggiatetrevano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='icuggiatetrevano.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='icuggiatetrevano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icuggiatetrevano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='icuggiatetrevano.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnection"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "TREE00400X": {
 "url": "https://www.ddsangiovanni.it/",
@@ -60222,15 +59951,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1336047,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icfalbor.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icfalbor.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icfalbor.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "RCIS034004": {
 "url": "https://www.iisrighi.edu.it/",
@@ -60352,7 +60085,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccastiglioni.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "MIIS101008": {
 "url": "https://torricellimi.edu.it/",
@@ -60439,7 +60172,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "PGIS018008": {
 "url": "https://www.iisbattaglia.it/",
@@ -60492,7 +60225,7 @@
 "testo": "HTTPSConnectionPool(host='www.gdafioresgf.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "SAIC8AE005": {
 "url": "https://www.icfiorentino.edu.it/",
@@ -60523,18 +60256,18 @@
 "t": [
 {
 "st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.cpiachiari.edu.it', port=443): Read timed out. (read timeout=25)"
+"testo": "HTTPSConnectionPool(host='cpiachiari.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.cpiachiari.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionEr"
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.cpiachiari.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutE"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "AVIS008001": {
 "url": "https://www.istitutosuperioremaffucci.it/",
@@ -60572,7 +60305,7 @@
 "testo": "HTTPSConnectionPool(host='www.scuolamarconicerignola.edu.it', port=443): Max retries exceeded with url: / (Caused by Con"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "CHIC832007": {
 "url": "https://www.icsalvodacquisto.gov.it/",
@@ -60610,7 +60343,7 @@
 "testo": "HTTPSConnectionPool(host='www.civitanovatacito.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResol"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CAIC83500G": {
 "url": "https://icvillaputzusanvito.edu.it/",
@@ -60629,7 +60362,7 @@
 "testo": "HTTPSConnectionPool(host='icvillaputzusanvito.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "MIIC8FX00T": {
 "url": "https://www.icsmoiseloria.edu.it/",
@@ -60667,8 +60400,8 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='icvilla.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HT"
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icvilla.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<H"
 },
 {
 "st": "ReadTimeout",
@@ -60679,7 +60412,7 @@
 "testo": "HTTPSConnectionPool(host='www.icvilla.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "NAIC8HR008": {
 "url": "http://www.icungarettifucini.edu.it/",
@@ -60717,15 +60450,19 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1289701,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='iccremonaquattro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='iccremonaquattro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='iccremonaquattro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
 }
 ],
-"ts": "2026-11-20"
+"ts": "2026-12-15"
 },
 "COIC845005": {
 "url": "https://www.iccomoborgovico.edu.it/",
@@ -60744,7 +60481,7 @@
 "testo": "HTTPSConnectionPool(host='www.iccomoborgovico.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BIIS00100D": {
 "url": "https://www.liceosella.it/",
@@ -60794,7 +60531,7 @@
 "testo": "HTTPSConnectionPool(host='www.icduecarrare.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutio"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CSRI310006": {
 "url": "https://www.istitutoomnicomprensivocampana.it/",
@@ -60813,22 +60550,26 @@
 "testo": "HTTPSConnectionPool(host='www.istitutoomnicomprensivocampana.it', port=443): Max retries exceeded with url: / (Caused by"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "CRIC811005": {
 "url": "https://www.icsoncino.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": 200,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1124100,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsoncino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsoncino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsoncino.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr"
 }
 ],
-"ts": "2026-11-19"
+"ts": "2026-12-15"
 },
 "VIPC02000P": {
 "url": "https://www.liceocorradini.edu.it/",
@@ -60908,15 +60649,15 @@
 "testo": "HTTPSConnectionPool(host='www.icappianogentile.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTi"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icappianogentile.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTi"
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icappianogentile.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnec"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icappianogentile.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTi"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "BSIC81200G": {
 "url": "https://www.icpassirano.edu.it/",
@@ -60924,18 +60665,18 @@
 "t": [
 {
 "st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icpassirano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+"testo": "HTTPSConnectionPool(host='icpassirano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icpassirano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icpassirano.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icpassirano.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "REIC83600R": {
 "url": "https://www.icrubiera.gov.it/primariadeamicis/",
@@ -60954,7 +60695,7 @@
 "testo": "HTTPSConnectionPool(host='www.icrubiera.gov.it', port=443): Max retries exceeded with url: /primariadeamicis/ (Caused by"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "NUIC86000R": {
 "url": "https://www.istitutocomprensivojerzu.gov.it/",
@@ -61030,7 +60771,7 @@
 "testo": "HTTPSConnectionPool(host='www.iolilio.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"H"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "AVPC040003": {
 "url": "https://www.convittocolletta.edu.it/",
@@ -61205,7 +60946,7 @@
 "testo": "HTTPSConnectionPool(host='www.poloisiscvp.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolution"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "COIC83600A": {
 "url": "https://www.icsfinomornasco.edu.it/",
@@ -61213,18 +60954,18 @@
 "t": [
 {
 "st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icsfinomornasco.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+"testo": "HTTPSConnectionPool(host='icsfinomornasco.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
 },
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icsfinomornasco.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='www.icsfinomornasco.edu.it', port=443): Read timed out. (read timeout=25)"
 },
 {
 "st": "ConnectTimeout",
 "testo": "HTTPSConnectionPool(host='www.icsfinomornasco.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "APIC83100B": {
 "url": "https://www.icsolecanta.gov.it/",
@@ -61277,7 +61018,7 @@
 "testo": "HTTPSConnectionPool(host='www.icpontelambro.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-15"
 },
 "KRIS006004": {
 "url": "https://www.polodicutro.it/",
@@ -61326,11 +61067,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1284827,
+"len": 1284081,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-15"
 },
 "LEPS25000V": {
 "url": "https://www.liceogalileinardo.edu.it/",
@@ -64157,11 +63898,11 @@
 "server": "nginx",
 "ra": "",
 "via": "",
-"len": 55964,
+"len": 57298,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "REIS00900L": {
 "url": "https://www.zanelli.edu.it/",
@@ -65251,12 +64992,12 @@
 "st": 200,
 "server": "BitNinja-WafPro",
 "ra": "",
-"via": "1.1 Caddy",
-"len": 422407,
+"via": "",
+"len": 422966,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "TOIS06900N": {
 "url": "https://plana.edu.it/",
@@ -65266,12 +65007,12 @@
 "st": 200,
 "server": "BitNinja-WafPro",
 "ra": "",
-"via": "1.1 Caddy",
-"len": 422407,
+"via": "",
+"len": 422966,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "AVIS00300T": {
 "url": "http://www.istitutosuperiorefermi.it/",
@@ -65796,11 +65537,11 @@
 "server": "LiteSpeed",
 "ra": "",
 "via": "",
-"len": 102322,
+"len": 93127,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "CRIS00200E": {
 "url": "https://istitutostanga.edu.it/",
@@ -65815,7 +65556,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-12"
+"ts": "2026-12-15"
 },
 "LCIS01200Q": {
 "url": "https://www.istitutofiocchi.edu.it/",
@@ -65826,11 +65567,11 @@
 "server": "LiteSpeed",
 "ra": "",
 "via": "",
-"len": 133931,
+"len": 140519,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-15"
 },
 "SVIS00700N": {
 "url": "https://www.isgiancardigalileiaicardi.edu.it/",
@@ -67520,11 +67261,11 @@
 "server": "LiteSpeed",
 "ra": "",
 "via": "",
-"len": 65847,
+"len": 71525,
 "testo": ""
 }
 ],
-"ts": "2026-12-12"
+"ts": "2026-12-15"
 },
 "CRIC80100E": {
 "url": "https://www.icdiotti.edu.it/",
@@ -67535,11 +67276,11 @@
 "server": "LiteSpeed",
 "ra": "",
 "via": "",
-"len": 80699,
+"len": 82237,
 "testo": ""
 }
 ],
-"ts": "2026-12-12"
+"ts": "2026-12-15"
 },
 "MBIC8DM00A": {
 "url": "https://www.icconcorezzo.edu.it/",
@@ -67716,12 +67457,8 @@
 "testo": "<!doctype html><html lang=it><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Pagina non"
 },
 {
-"st": 404,
-"server": "nginx",
-"ra": "",
-"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1216314,
-"testo": "<!doctype html><html lang=it><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"><title>Pagina non"
+"st": "ReadTimeout",
+"testo": "HTTPSConnectionPool(host='istitutocomprensivocutrofiano.edu.it', port=443): Read timed out. (read timeout=25)"
 }
 ],
 "ts": "2026-12-15"
@@ -67827,6 +67564,712 @@
 }
 ],
 "ts": "2026-12-14"
+},
+"FRTF06000C": {
+"url": "https://www.itismorosini.edu.it/",
+"ip": "94.177.219.218",
+"t": [
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.itismorosini.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnection"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.itismorosini.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnection"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.itismorosini.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnection"
+}
+],
+"ts": "2026-12-15"
+},
+"VBIC81400T": {
+"url": "https://www.icannaantonini.edu.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 207614,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"VBIC804007": {
+"url": "https://www.icandreatestore.edu.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 375310,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC82600D": {
+"url": "https://www.icsolivelli.edu.it/",
+"ip": "86.105.14.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 75799,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"LTIC825005": {
+"url": "https://omnicastelforte-albertiminturno.edu.it/",
+"ip": "80.88.84.229",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 435351,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC886005": {
+"url": "https://www.icovest2brescia.edu.it/",
+"ip": "86.105.14.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 84873,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"VBIS00400B": {
+"url": "https://www.dallachiesaspinelli.edu.it/",
+"ip": "86.107.33.43",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 105597,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC8AJ00Q": {
+"url": "https://icghedi.edu.it/",
+"ip": "185.116.60.14",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 74873,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC8AF00V": {
+"url": "https://www.iclapira.edu.it/",
+"ip": "185.116.60.9",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 76442,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"MSIS002003": {
+"url": "https://www.montessori-repetti.edu.it/",
+"ip": "",
+"t": [
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.montessori-repetti.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.montessori-repetti.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.montessori-repetti.edu.it', port=443): Max retries exceeded with url: / (Caused by NameRes"
+}
+],
+"ts": "2026-12-15"
+},
+"ALIC824003": {
+"url": "https://www.comprensivonegricasale.edu.it/",
+"ip": "86.107.32.161",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 107073,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"VAIS023006": {
+"url": "https://www.isfalconegallarate.edu.it/",
+"ip": "86.107.32.146",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 311205,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"CRIS00600T": {
+"url": "https://www.einaudicremona.edu.it/",
+"ip": "77.39.211.74",
+"t": [
+{
+"st": 200,
+"server": "Apache",
+"ra": "",
+"via": "",
+"len": 69787,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"IMIC81100G": {
+"url": "https://www.icsauroimperia.edu.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 257354,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC88900L": {
+"url": "https://www.icgussago.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 74750,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"CRIC82800E": {
+"url": "https://www.icbagnolocr.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 72211,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC829001": {
+"url": "https://iccalcinato.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 1705,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"IMIS00400L": {
+"url": "https://www.ruffiniaicardi.edu.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 370628,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"PVRI06000G": {
+"url": "https://www.cardano.pv.it/",
+"ip": "",
+"t": [
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.cardano.pv.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.cardano.pv.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.cardano.pv.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionError"
+}
+],
+"ts": "2026-12-15"
+},
+"CNIC86000E": {
+"url": "https://www.icvialeangelicuneo.edu.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 204912,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"IMIC81000Q": {
+"url": "https://www.iclittardi.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 432000,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"GEIS012004": {
+"url": "https://www.iismarsano.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 212219,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"NAIS06700G": {
+"url": "https://www.istorrente.edu.it/",
+"ip": "172.67.208.184",
+"t": [
+{
+"st": 200,
+"server": "cloudflare",
+"ra": "",
+"via": "",
+"len": 436489,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC849006": {
+"url": "https://iccarpenedolo.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 74682,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"CRIC817004": {
+"url": "https://www.icspinodadda.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 86058,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC836004": {
+"url": "https://www.icbovezzo.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 70277,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIS029005": {
+"url": "https://www.istitutogolgibrescia.edu.it/",
+"ip": "46.254.38.129",
+"t": [
+{
+"st": 200,
+"server": "Apache",
+"ra": "",
+"via": "",
+"len": 273204,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"VARI04000E": {
+"url": "https://www.ipsiasar.edu.it/",
+"ip": "86.107.36.90",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 124197,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"VAIS001009": {
+"url": "https://www.liceogallarate.edu.it/",
+"ip": "77.39.213.210",
+"t": [
+{
+"st": 200,
+"server": "Apache",
+"ra": "",
+"via": "",
+"len": 519958,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC8AP00P": {
+"url": "https://ic1montichiari.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 79647,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC81600V": {
+"url": "https://www.iccentro3.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 69002,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSPC020001": {
+"url": "https://www.liceobagatta.it/",
+"ip": "86.107.36.138",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 283533,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"GEIC80500R": {
+"url": "https://www.comprensivovalliecarasco.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 369568,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIS03300R": {
+"url": "https://iislonato.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 245627,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BGIC87700T": {
+"url": "https://www.icsorisole.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 112248,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"GEIC83500L": {
+"url": "https://www.icpra.edu.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 375581,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BGIC83600G": {
+"url": "https://www.iccarvico.edu.it/",
+"ip": "185.116.60.9",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 75280,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"COIS003007": {
+"url": "https://www.istitutosantelia.edu.it/",
+"ip": "86.107.36.175",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 121254,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"IMPC040002": {
+"url": "https://www.liceogdcassini.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 217938,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC85500D": {
+"url": "https://www.icgardone.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 67005,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC8AN003": {
+"url": "https://ic1montichiari.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 79647,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"TVIS02300L": {
+"url": "https://www.giorgifermi.edu.it/",
+"ip": "52.18.59.124",
+"t": [
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.giorgifermi.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.giorgifermi.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.giorgifermi.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeout"
+}
+],
+"ts": "2026-12-15"
+},
+"BSIC8AQ00E": {
+"url": "https://ic1montichiari.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": 200,
+"server": "LiteSpeed",
+"ra": "",
+"via": "",
+"len": 79647,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"BGPS04000R": {
+"url": "https://old.liceogalilei.edu.it/",
+"ip": "86.107.36.135",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 174370,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"ATIC80100B": {
+"url": "https://www.iccastelnuovodonbosco.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 206342,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
+},
+"CNIC855003": {
+"url": "https://www.icquartieremoretta.edu.it/",
+"ip": "18.102.110.64",
+"t": [
+{
+"st": 200,
+"server": "BitNinja-WafPro",
+"ra": "",
+"via": "",
+"len": 367254,
+"testo": ""
+}
+],
+"ts": "2026-12-15"
 }
 }
 }
