@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-03T08:33:21+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 11 avvisi mancanti su 198 (soglia 10), stato attenzione non grave; nessuna issue Sentinella aperta",
-    "azione": "Nessuna modifica: scarto marginale sopra soglia, non un guasto di codice",
-    "pr": null,
-    "serve_all_utente": "Nulla; se persiste, esaminare data/controllo.json"
-  },
-  {
     "quando": "2026-12-03T16:33:21+01:00",
     "stato": "allarme",
     "problema": "Completezza: 11 avvisi mancanti su 198 (soglia 10), stato attenzione non grave; invariato rispetto all'ultimo giro; nessuna issue Sentinella aperta",
@@ -316,6 +308,14 @@
     "stato": "ok",
     "problema": "Allarme transitorio: Scansione interpelli ferma da 6 h (issue #79)",
     "azione": "Nessuna modifica al codice: la Sentinella ha rilanciato il workflow e la scansione è terminata con successo alle 07:00 UTC; la issue si chiude da sola",
+    "pr": null,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-16T16:35:00+01:00",
+    "stato": "risolto",
+    "problema": "salute.json: «Controllo completezza» senza successi da 12 h; 15 avvisi mancanti su 198",
+    "azione": "Nessuna modifica al codice: il workflow è già stato rilanciato dalla Sentinella e l'ultima esecuzione (15:09Z) è success; il ritardo era transitorio. Il controllo non è riproducibile qui (rete bloccata verso le fonti).",
     "pr": null,
     "serve_all_utente": ""
   }
