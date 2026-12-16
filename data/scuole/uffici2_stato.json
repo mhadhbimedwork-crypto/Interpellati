@@ -1,10 +1,10 @@
 {
-"https://lnx.uspistruzione.fr.it/": {
+"https://bergamo.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Frosinone",
+"provincia": "Bergamo",
 "avvisi": 0,
-"errore": "ConnectionError"
+"errore": "SSLError"
 },
 "https://lecco.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -13,12 +13,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://bergamo.istruzionelombardia.gov.it/": {
+"https://lnx.uspistruzione.fr.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Bergamo",
+"provincia": "Frosinone",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "ConnectionError"
 },
 "https://cremona.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -44,13 +44,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Salerno",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://atpisernia.it/": {
 "grezzi": 23,
 "scartati": [
@@ -70,6 +63,13 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Salerno",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://t.me/s/usr_sicilia": {
 "grezzi": 17,
 "scartati": [
@@ -80,6 +80,13 @@
 ],
 "provincia": null,
 "avvisi": 3,
+"errore": null
+},
+"https://www.atpromaistruzione.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Roma",
+"avvisi": 0,
 "errore": null
 },
 "https://cl-en.usr.sicilia.it/": {
@@ -94,17 +101,17 @@
 "avvisi": 13,
 "errore": null
 },
-"https://www.atpromaistruzione.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Roma",
-"avvisi": 0,
-"errore": null
-},
 "https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Nuoro",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Crotone",
 "avvisi": 0,
 "errore": null
 },
@@ -118,13 +125,6 @@
 ],
 "provincia": "Ferrara",
 "avvisi": 24,
-"errore": null
-},
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Crotone",
-"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/": {
@@ -162,6 +162,25 @@
 "avvisi": 0,
 "errore": null
 },
+"http://www.ustlucca.it/": {
+"grezzi": 32,
+"scartati": [
+"https://ustlucca.it/category/docenti/",
+"https://ustlucca.it/category/notizie/",
+"https://ustlucca.it/category/notizie-in-primo-piano/",
+"https://ustlucca.it/category/interpelli/"
+],
+"provincia": "Lucca",
+"avvisi": 23,
+"errore": null
+},
+"https://www.toscana-istruzione.it/atpisa/category/news/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pisa",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
 "https://me.usr.sicilia.it/personale-scuola/interpelli/": {
 "grezzi": 30,
 "scartati": [
@@ -174,6 +193,13 @@
 "avvisi": 8,
 "errore": null
 },
+"https://www.usp-rieti.it/feed/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 1,
+"errore": null
+},
 "https://rovigo.istruzioneveneto.gov.it/": {
 "grezzi": 24,
 "scartati": [
@@ -183,49 +209,25 @@
 "avvisi": 23,
 "errore": null
 },
-"https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lecco",
-"avvisi": 0,
-"errore": "HTTP 403"
-},
-"https://www.toscana-istruzione.it/atpisa/category/news/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pisa",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm": {
 "grezzi": 47,
 "scartati": [
+"https://www.icnepistradella.edu.it/candidatura-interpello-art-13-o-m-88-2024/",
 "https://www.icpaoloterzo.edu.it/interpelli-personale-docente/",
 "https://www.portaleargo.it/albopretorio/online/",
-"https://madinterpello.portaleargo.it/index.html",
-"https://www.icmontaltodicastro.edu.it/interpelli/"
+"https://madinterpello.portaleargo.it/index.html"
 ],
 "provincia": "Viterbo",
 "avvisi": 0,
 "errore": null
 },
-"https://www.usp-rieti.it/feed/": {
+"https://vicenza.istruzioneveneto.gov.it/": {
 "grezzi": 1,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 1,
-"errore": null
-},
-"http://www.ustlucca.it/": {
-"grezzi": 32,
 "scartati": [
-"https://ustlucca.it/category/docenti/",
-"https://ustlucca.it/category/notizie/",
-"https://ustlucca.it/category/notizie-in-primo-piano/",
-"https://ustlucca.it/category/interpelli/"
+"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
 ],
-"provincia": "Lucca",
-"avvisi": 23,
+"provincia": "Vicenza",
+"avvisi": 0,
 "errore": null
 },
 "https://www.usr.sicilia.it/": {
@@ -242,19 +244,22 @@
 "avvisi": 7,
 "errore": null
 },
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
-],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
 "https://www.usppesarourbino.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Pesaro e Urbino",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzioneatprc.it/category/recl/int/": {
+"grezzi": 19,
+"scartati": [
+"https://www.istruzioneatprc.it/category/recl/int/",
+"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-ai56/",
+"https://www.istruzioneatprc.it/interpelloliceofermi-nuoro-a041/",
+"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-eeem/"
+],
+"provincia": "Reggio Calabria",
 "avvisi": 0,
 "errore": null
 },
@@ -265,15 +270,22 @@
 "avvisi": 6,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/interpelli/": {
-"grezzi": 26,
+"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
+"grezzi": 948,
 "scartati": [
-"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
-"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
-"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
-"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
+"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-n-1-posto-per-cope",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-a-caponnetto-w-iozzelli-per-supplenza-breve",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-leonardo-da-vinci-pistoia-per-su"
 ],
-"provincia": "Piacenza",
+"provincia": "Pistoia",
+"avvisi": 61,
+"errore": null
+},
+"https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": null
 },
@@ -289,39 +301,15 @@
 "avvisi": 14,
 "errore": null
 },
-"https://www.istruzioneatprc.it/category/recl/int/": {
-"grezzi": 20,
+"https://pc.istruzioneer.gov.it/interpelli/": {
+"grezzi": 27,
 "scartati": [
-"https://www.istruzioneatprc.it/category/recl/int/",
-"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-ai56/",
-"https://www.istruzioneatprc.it/interpelloliceofermi-nuoro-a041/",
-"https://www.istruzioneatprc.it/interpelloicgiannone-oppidolucano-eeem/"
+"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
+"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
+"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
+"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
 ],
-"provincia": "Reggio Calabria",
-"avvisi": 0,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
-"grezzi": 948,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-bonaccorso-da-montemagno-n-1-posto-per-cope",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-a-caponnetto-w-iozzelli-per-supplenza-breve",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-leonardo-da-vinci-pistoia-per-su"
-],
-"provincia": "Pistoia",
-"avvisi": 61,
-"errore": null
-},
-"https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
-"grezzi": 22,
-"scartati": [
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
-],
-"provincia": "La Spezia",
+"provincia": "Piacenza",
 "avvisi": 0,
 "errore": null
 },
@@ -335,6 +323,18 @@
 ],
 "provincia": "Lecce",
 "avvisi": 15,
+"errore": null
+},
+"https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
+"grezzi": 22,
+"scartati": [
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
+],
+"provincia": "La Spezia",
+"avvisi": 0,
 "errore": null
 }
 }
