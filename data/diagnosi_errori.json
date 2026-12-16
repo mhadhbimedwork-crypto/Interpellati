@@ -2,15 +2,15 @@
 "esiti": [
 [
 "recuperata al riprovo",
-1135
+1124
 ],
 [
 "sempre in errore (509)",
-775
+791
 ],
 [
 "sempre in errore (ConnectionError)",
-345
+346
 ],
 [
 "sempre in errore (503)",
@@ -37,11 +37,11 @@
 31
 ],
 [
-"sempre in errore (500)",
-24
+"sempre in errore (SSLError)",
+25
 ],
 [
-"sempre in errore (SSLError)",
+"sempre in errore (500)",
 24
 ],
 [
@@ -79,7 +79,7 @@
 ],
 "ip_piu_comuni": [
 [
-1363,
+1364,
 "217.27.72.228"
 ],
 [
@@ -95,7 +95,7 @@
 "0.0.0.0"
 ],
 [
-21,
+23,
 "37.156.244.22"
 ],
 [
@@ -103,7 +103,7 @@
 "86.107.36.118"
 ],
 [
-15,
+13,
 "52.18.59.124"
 ],
 [
@@ -551,7 +551,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "APIS013002": {
 "url": "https://www.iismazzocchiumbertoprimo.edu.it/",
@@ -651,7 +651,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "RMIC8CM003": {
 "url": "https://www.icviagentile40.gov.it/",
@@ -1432,11 +1432,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 79797,
+"len": 0,
 "testo": ""
 }
 ],
@@ -2109,11 +2109,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 95978,
+"len": 0,
 "testo": ""
 }
 ],
@@ -2235,7 +2235,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "RMIS06100G": {
 "url": "https://www.domizialucilla.edu.it/",
@@ -2992,7 +2992,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "LTIC80100L": {
 "url": "https://www.icsonnino.gov.it/",
@@ -3256,23 +3256,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 92314,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "SVIC812001": {
 "url": "https://www.istitutocomprensivoalbisole.it/",
@@ -3620,26 +3612,42 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 96049,
+"len": 96058,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "PNIS00900P": {
 "url": "https://www.isiszanussi.edu.it/",
 "ip": "217.27.72.228",
 "t": [
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 93261,
+"len": 93392,
 "testo": ""
 }
 ],
@@ -3707,7 +3715,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "PDIC862001": {
 "url": "https://www.scuolecampodarsego.edu.it/",
@@ -3871,7 +3879,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "NAIC8E6001": {
 "url": "https://www.icgragnano3.edu.it/",
@@ -4220,11 +4228,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 91953,
+"len": 0,
 "testo": ""
 }
 ],
@@ -4733,15 +4741,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 94514,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "FEIC802005": {
 "url": "https://www.icbonatibondeno.edu.it/",
@@ -4779,11 +4795,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
+"st": "ConnectionError",
+"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+},
+{
 "st": 200,
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1387126,
+"len": 1388231,
 "testo": ""
 }
 ],
@@ -5947,7 +5967,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "MCIC804006": {
 "url": "https://www.icsarnano.edu.it/",
@@ -6093,15 +6113,23 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 128023,
+"len": 127257,
 "testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-16"
 },
 "BSIC858001": {
 "url": "https://www.icdarfo1.edu.it/",
@@ -6288,15 +6316,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 87012,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "MIRH010009": {
 "url": "https://www.ipsarvespucci.edu.it/",
@@ -6425,11 +6461,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 82559,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -6448,19 +6492,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 84846,
 "testo": ""
 }
 ],
@@ -6903,23 +6939,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 78738,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "TVIC84300N": {
 "url": "https://www.icfarra.gov.it/",
@@ -7200,19 +7228,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 100848,
 "testo": ""
 }
 ],
@@ -7405,15 +7425,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 121004,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "VEIS012006": {
 "url": "https://www.isisluzzatto.edu.it/",
@@ -7547,15 +7575,23 @@
 "ip": "217.27.72.228",
 "t": [
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 140452,
+"len": 141486,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "PGIC83100E": {
 "url": "https://www.icfoligno5.edu.it/",
@@ -7735,11 +7771,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 74120,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -7819,23 +7863,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 91811,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "NAIC8B800R": {
 "url": "https://www.icsangiovanniboscovolla.gov.it/",
@@ -8180,11 +8216,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 84081,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -8249,15 +8293,31 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 98557,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "BSIC89000R": {
 "url": "https://www.icazzanomella.edu.it/",
@@ -8613,23 +8673,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 87596,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "FIIC81500E": {
 "url": "https://www.icvicchio.edu.it/",
@@ -8652,11 +8704,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 94743,
+"len": 0,
 "testo": ""
 }
 ],
@@ -8959,11 +9011,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 77883,
+"len": 0,
 "testo": ""
 }
 ],
@@ -9231,19 +9283,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 80982,
 "testo": ""
 }
 ],
@@ -10055,6 +10099,14 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
@@ -10146,19 +10198,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='icmarzabottobologna.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icmarzabottobologna.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='icmarzabottobologna.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTim"
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
+"len": 1305973,
+"testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "MOIC846002": {
 "url": "https://www.ic7modena.edu.it/",
@@ -10262,30 +10310,26 @@
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 94063,
+"len": 94244,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "BOIC875004": {
 "url": "https://www.iccentro.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='iccentro.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
-"st": "ConnectionError",
-"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.iccentro.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
+"len": 1288588,
+"testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BRIC847003": {
 "url": "https://www.icgiovannixxiiimoro.edu.it/",
@@ -10587,19 +10631,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 72308,
 "testo": ""
 }
 ],
@@ -10976,7 +11012,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "KRIS013007": {
 "url": "https://pertinikr.edu.it/",
@@ -11044,11 +11080,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 96759,
 "testo": ""
 }
 ],
@@ -11136,7 +11172,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "CBRC05000A": {
 "url": "https://www.professionalevcuococb.it/",
@@ -11644,11 +11680,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 97814,
 "testo": ""
 }
 ],
@@ -12045,7 +12081,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BSIC851006": {
 "url": "https://www.icnuvolento.edu.it/",
@@ -12180,11 +12216,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 91697,
+"len": 0,
 "testo": ""
 }
 ],
@@ -12321,11 +12357,27 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 79826,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -12484,6 +12536,14 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
@@ -12492,7 +12552,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "MCIS00700T": {
 "url": "https://omnicomprensivosanginesio.edu.it/",
@@ -12603,7 +12663,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BIIC802005": {
 "url": "https://www.istitutocomprensivodipray.edu.it/",
@@ -12672,11 +12732,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 69039,
 "testo": ""
 }
 ],
@@ -13628,15 +13688,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 103452,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "RMIS027004": {
 "url": "https://www.iisviaasmara28.edu.it/",
@@ -13674,11 +13742,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 127025,
+"len": 0,
 "testo": ""
 }
 ],
@@ -13705,7 +13773,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "PDPS11000P": {
 "url": "https://www.liceogalileogalilei.edu.it/",
@@ -14214,23 +14282,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 77623,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "RAIC82100L": {
 "url": "https://www.icbattaglia.edu.it/",
@@ -14856,7 +14916,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "VEIS00200G": {
 "url": "https://www.veronese-marconi.edu.it/",
@@ -14871,11 +14931,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 116793,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -15001,7 +15069,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "RMIC84400N": {
 "url": "https://www.icviaboccea590.edu.it/",
@@ -15090,7 +15158,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "PNIS00800V": {
 "url": "https://www.istitutoflora.edu.it/",
@@ -15566,11 +15634,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 74071,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -15903,7 +15979,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "PCIC814001": {
 "url": "https://www.iccarpaneto.it/",
@@ -16362,15 +16438,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 79007,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "FRIC84600E": {
 "url": "https://www.istitutocomprensivofrosinonequarto.edu.it/",
@@ -16611,7 +16695,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "AVIS002002": {
 "url": "https://www.superioredesanctis.it/",
@@ -18022,6 +18106,14 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
@@ -18539,19 +18631,15 @@
 },
 "ARIS021006": {
 "url": "https://www.galileipoppi.edu.it/",
-"ip": "52.18.59.124",
+"ip": "217.27.72.228",
 "t": [
 {
-"st": "SSLError",
-"testo": "HTTPSConnectionPool(host='www.galileipoppi.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLC"
-},
-{
-"st": "SSLError",
-"testo": "HTTPSConnectionPool(host='www.galileipoppi.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLC"
-},
-{
-"st": "SSLError",
-"testo": "HTTPSConnectionPool(host='www.galileipoppi.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLC"
+"st": 200,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 88321,
+"testo": ""
 }
 ],
 "ts": "2026-12-16"
@@ -19101,15 +19189,15 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 105992,
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "TVIC81900R": {
 "url": "https://www.icresana.edu.it/",
@@ -19170,7 +19258,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "NAIC8DJ007": {
 "url": "https://www.ic5wojtyla.edu.it/",
@@ -20319,7 +20407,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "VAPS020004": {
 "url": "https://www.gbgrassi.edu.it/",
@@ -20406,14 +20494,6 @@
 "url": "https://www.iisgiordanobruno.edu.it/",
 "ip": "217.27.72.228",
 "t": [
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
 {
 "st": 509,
 "server": "nginx/1.30.7",
@@ -21776,7 +21856,7 @@
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 88355,
+"len": 87293,
 "testo": ""
 }
 ],
@@ -22021,7 +22101,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "TOPS22000X": {
 "url": "https://www.gbruno.edu.it/",
@@ -22125,11 +22205,11 @@
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 87799,
+"len": 87784,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "LEIS003006": {
 "url": "https://www.salveminialessano.edu.it/",
@@ -22144,20 +22224,44 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 235948,
+"len": 240341,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "TOIC88300Q": {
 "url": "https://www.icmontalcini-to.edu.it/",
 "ip": "217.27.72.228",
 "t": [
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
 {
 "st": 200,
 "server": "nginx/1.30.7",
@@ -22167,7 +22271,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "VIIC82200X": {
 "url": "https://comprensivodinove.edu.it/",
@@ -23601,7 +23705,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "UDIC81700D": {
 "url": "https://www.icpm.edu.it/",
@@ -23716,7 +23820,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "COIC837006": {
 "url": "https://www.icvertemate.edu.it/",
@@ -24036,7 +24140,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "AVIC87500G": {
 "url": "https://www.iccriscuoli.eu/",
@@ -24541,23 +24645,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 81503,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "BGIC818002": {
 "url": "https://www.icalbino.edu.it/",
@@ -24738,11 +24834,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 98245,
+"len": 0,
 "testo": ""
 }
 ],
@@ -24891,11 +24987,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 82000,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -25209,19 +25313,15 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='ic7imola.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
-"st": "ConnectionError",
-"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-},
-{
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.ic7imola.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErro"
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
+"len": 1129618,
+"testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "AOIP018000": {
 "url": "https://www.ereinotti.edu.it/",
@@ -25313,11 +25413,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 89077,
+"len": 0,
 "testo": ""
 }
 ],
@@ -25530,14 +25630,6 @@
 "url": "https://www.iccalenzano.edu.it/",
 "ip": "217.27.72.228",
 "t": [
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
 {
 "st": 200,
 "server": "nginx/1.30.7",
@@ -26609,11 +26701,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 96611,
+"len": 0,
 "testo": ""
 }
 ],
@@ -26777,15 +26869,31 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 92226,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-16"
 },
 "VITF03000E": {
 "url": "https://www.depretto.edu.it/",
@@ -26800,15 +26908,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 93523,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "MIIC8GE00R": {
 "url": "https://www.icbressoviadonsturzo.gov.it/",
@@ -27031,11 +27147,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 109625,
+"len": 0,
 "testo": ""
 }
 ],
@@ -27274,7 +27390,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "BOIS02800P": {
 "url": "https://www.luxemburgbo.edu.it/",
@@ -27662,7 +27778,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "TOIC8BX00B": {
 "url": "http://www.francamazzarello.it/",
@@ -27692,7 +27808,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1294133,
+"len": 1293883,
 "testo": ""
 }
 ],
@@ -27781,7 +27897,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "REIC813004": {
 "url": "https://icgalileicampagnola.edu.it/",
@@ -28444,7 +28560,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BAIS084004": {
 "url": "https://www.lcoriani-corato.it/",
@@ -28566,7 +28682,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "BOIC867005": {
 "url": "https://icmedicina.edu.it/",
@@ -28581,7 +28697,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "PGIC84300R": {
 "url": "https://www.icbastia1.edu.it/",
@@ -29665,7 +29781,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "CNIC813001": {
 "url": "https://www.icmomigliano.edu.it/",
@@ -29680,7 +29796,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "APIC811006": {
 "url": "https://www.icdeltrontoevalfluvione.edu.it/",
@@ -29968,11 +30084,27 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 93552,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -30098,15 +30230,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 90157,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "GEIS01400Q": {
 "url": "https://www.calvino.edu.it/",
@@ -30350,14 +30482,6 @@
 "testo": ""
 },
 {
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
@@ -30419,7 +30543,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "VRIC89600T": {
 "url": "https://www.icvigasio.edu.it/",
@@ -30713,11 +30837,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1287974,
+"len": 1287906,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BRIC84900P": {
 "url": "https://www.comprensivocentrobr.gov.it/",
@@ -30759,11 +30883,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 121823,
 "testo": ""
 }
 ],
@@ -30986,27 +31110,11 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 74098,
 "testo": ""
 }
 ],
@@ -31622,7 +31730,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "KRIS00900G": {
 "url": "https://www.pertinikr.edu.it/",
@@ -31953,11 +32061,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 100070,
 "testo": ""
 }
 ],
@@ -32057,7 +32165,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "TRIC810005": {
 "url": "https://istitutocomprensivoattigliano.edu.it/",
@@ -32087,7 +32195,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "RAIC823008": {
 "url": "https://www.icfaenzasanrocco.edu.it/",
@@ -32262,11 +32370,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 89178,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -32435,7 +32551,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1286411,
+"len": 1286635,
 "testo": ""
 }
 ],
@@ -32538,15 +32654,31 @@
 "ip": "217.27.72.228",
 "t": [
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 82130,
+"len": 82003,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "PGTD12000A": {
 "url": "https://www.omnicomprensivomagione.edu.it/",
@@ -33190,15 +33322,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 93496,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "PCTD07000P": {
 "url": "https://www.icbobbio.edu.it/",
@@ -33282,15 +33422,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 85680,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "CAIC82000T": {
 "url": "https://www.istitutoglobalecarloforte.edu.it/",
@@ -33305,19 +33453,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 75009,
 "testo": ""
 }
 ],
@@ -33382,10 +33522,6 @@
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='www.iccarru.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
 "st": 200,
 "server": "nginx",
 "ra": "",
@@ -33394,7 +33530,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "ARIC81600E": {
 "url": "https://www.icterranuova.edu.it/",
@@ -33552,7 +33688,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "MIIC8E7007": {
 "url": "https://www.icterzani.edu.it/",
@@ -33690,11 +33826,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 86284,
+"len": 0,
 "testo": ""
 }
 ],
@@ -33905,23 +34041,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 96082,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "FEIC81400B": {
 "url": "https://comprensivoostellato.edu.it/",
@@ -34050,15 +34178,15 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 75776,
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "FIIC87700T": {
 "url": "https://iccomprensivofucecchio.edu.it/",
@@ -35393,15 +35521,31 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 85608,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "PRIC82900G": {
 "url": "https://icsalvodacquistoparma.edu.it/",
@@ -35853,15 +35997,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 91916,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "CEPS110004": {
 "url": "https://www.liceogarofano.edu.it/",
@@ -36432,15 +36576,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 83187,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "TVIC867006": {
 "url": "https://www.icconegliano2cima.edu.it/",
@@ -36709,11 +36853,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1304288,
+"len": 1302645,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "RMIC8ET00C": {
 "url": "https://www.icvialeveneziagiulia.it/",
@@ -36896,7 +37040,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "ROIC808005": {
 "url": "https://www.icpolesella.edu.it/",
@@ -37224,27 +37368,11 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 88137,
 "testo": ""
 }
 ],
@@ -37344,7 +37472,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "LEPS07000A": {
 "url": "https://www.liceobanzi.edu.it/",
@@ -37478,19 +37606,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 89891,
 "testo": ""
 }
 ],
@@ -37920,19 +38040,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 97660,
 "testo": ""
 }
 ],
@@ -38081,7 +38193,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "BOPS02000D": {
 "url": "https://www.liceofermibo.edu.it/",
@@ -38326,11 +38438,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 93176,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -38372,15 +38492,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 77866,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "BRIS00900C": {
 "url": "https://www.salveminionline.edu.it/",
@@ -38433,15 +38561,23 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 117861,
+"len": 119476,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "PGIS00300E": {
 "url": "https://salvatorellimoneta.edu.it/",
@@ -39188,18 +39324,34 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "ROPM01000Q": {
 "url": "https://www.celioroccati.edu.it/",
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 94831,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -39357,27 +39509,11 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 136174,
 "testo": ""
 }
 ],
@@ -39402,14 +39538,6 @@
 "url": "https://www.icvilladose.edu.it/",
 "ip": "217.27.72.228",
 "t": [
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
 {
 "st": 509,
 "server": "nginx/1.30.7",
@@ -39448,14 +39576,6 @@
 "url": "https://www.isislorenzomossa.edu.it/",
 "ip": "217.27.72.228",
 "t": [
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
 {
 "st": 509,
 "server": "nginx/1.30.7",
@@ -40189,14 +40309,6 @@
 "testo": ""
 },
 {
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
@@ -40366,23 +40478,23 @@
 "ts": "2026-11-15"
 },
 "VIIC86100E": {
-"url": "https://www.ic6muttoni.gov.it/",
-"ip": "",
+"url": "https://www.cerca-manuali.it/",
+"ip": "37.156.244.11",
 "t": [
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.ic6muttoni.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+"st": "SSLError",
+"testo": "HTTPSConnectionPool(host='www.cerca-manuali.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCert"
 },
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.ic6muttoni.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+"st": "SSLError",
+"testo": "HTTPSConnectionPool(host='www.cerca-manuali.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCert"
 },
 {
-"st": "ConnectionError",
-"testo": "HTTPSConnectionPool(host='www.ic6muttoni.gov.it', port=443): Max retries exceeded with url: / (Caused by NameResolutionE"
+"st": "SSLError",
+"testo": "HTTPSConnectionPool(host='www.cerca-manuali.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCert"
 }
 ],
-"ts": "2026-11-15"
+"ts": "2026-12-16"
 },
 "SVIC82100Q": {
 "url": "https://www.icsv4.edu.it/",
@@ -40588,11 +40700,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 103861,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -40882,11 +41002,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1315629,
+"len": 1316700,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "PGIS034006": {
 "url": "https://www.iisgubbio.edu.it/",
@@ -40917,7 +41037,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "CTTF140008": {
 "url": "https//www.itisgferraris.edu.it/",
@@ -41202,20 +41322,36 @@
 "testo": ""
 },
 {
+"st": 200,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 316603,
+"testo": ""
+}
+],
+"ts": "2026-12-16"
+},
+"PDIC825002": {
+"url": "https://www.istitutocomprensivolegnaro.edu.it/",
+"ip": "217.27.72.228",
+"t": [
+{
 "st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
 "len": 0,
 "testo": ""
-}
-],
-"ts": "2026-12-15"
 },
-"PDIC825002": {
-"url": "https://www.istitutocomprensivolegnaro.edu.it/",
-"ip": "217.27.72.228",
-"t": [
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
 {
 "st": 200,
 "server": "nginx/1.30.7",
@@ -41248,11 +41384,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 77814,
 "testo": ""
 }
 ],
@@ -41287,7 +41423,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "TNPS09000Q": {
 "url": "https://www.scuolaladina.com/",
@@ -41502,19 +41638,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 99707,
 "testo": ""
 }
 ],
@@ -41703,7 +41831,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "CTIC80300R": {
 "url": "https//www.icscasteldiiudica.edu.it/",
@@ -41941,11 +42069,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1299652,
+"len": 1300377,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "ANIC84600E": {
 "url": "https://www.icmpolo.gov.it/",
@@ -42122,11 +42250,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 126633,
+"len": 0,
 "testo": ""
 }
 ],
@@ -42207,11 +42335,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 71455,
+"len": 0,
 "testo": ""
 }
 ],
@@ -42334,11 +42462,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 102287,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -42361,7 +42497,7 @@
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 100171,
+"len": 100229,
 "testo": ""
 }
 ],
@@ -42380,11 +42516,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 133826,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -42442,11 +42586,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 126061,
+"len": 0,
 "testo": ""
 }
 ],
@@ -42465,19 +42609,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 84580,
 "testo": ""
 }
 ],
@@ -42504,11 +42640,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 95616,
 "testo": ""
 }
 ],
@@ -42566,11 +42702,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 81175,
 "testo": ""
 }
 ],
@@ -42742,6 +42878,14 @@
 "url": "https://www.icsanfrancescodassisibiella.it/",
 "ip": "217.27.72.228",
 "t": [
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
 {
 "st": 509,
 "server": "nginx/1.30.7",
@@ -42951,21 +43095,6 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 97167,
-"testo": ""
-}
-],
-"ts": "2026-12-15"
-},
-"RMTF19000X": {
-"url": "https://www.itistrafelli.edu.it/",
-"ip": "217.27.72.228",
-"t": [
-{
 "st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
@@ -42992,16 +43121,55 @@
 ],
 "ts": "2026-12-16"
 },
-"FIIS01700A": {
-"url": "https://www.isisdavinci.edu.it/",
+"RMTF19000X": {
+"url": "https://www.itistrafelli.edu.it/",
 "ip": "217.27.72.228",
 "t": [
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
 {
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 111464,
+"len": 104733,
+"testo": ""
+}
+],
+"ts": "2026-12-16"
+},
+"FIIS01700A": {
+"url": "https://www.isisdavinci.edu.it/",
+"ip": "217.27.72.228",
+"t": [
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -43129,7 +43297,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "TRTF030002": {
 "url": "https://www.ittterni.edu.it/",
@@ -43160,7 +43328,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "VEIS02700X": {
 "url": "https://www.leviponti.edu.it/",
@@ -43183,15 +43351,15 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 85786,
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "VRIS00400V": {
 "url": "https://www.dalcero.edu.it/",
@@ -43206,15 +43374,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 100077,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "VITF06000A": {
 "url": "https://www.chilesotti.edu.it/",
@@ -43245,7 +43421,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "GEIS01900V": {
 "url": "https://www.itpchiavari.edu.it/",
@@ -43276,30 +43452,22 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "BGIS00700Q": {
 "url": "https://www.ispiana.edu.it/",
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
-{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 120501,
+"len": 120671,
 "testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-16"
 },
 "MITF11000E": {
 "url": "https://www.istitutomolinari.edu.it/",
@@ -43322,22 +43490,38 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "AOPS02000L": {
 "url": "https://www.isiltp.it/",
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 115260,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "TOTF14000A": {
 "url": "https://www.itisgrassi.edu.it/",
@@ -43391,11 +43575,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 96899,
 "testo": ""
 }
 ],
@@ -44117,19 +44301,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 81447,
 "testo": ""
 }
 ],
@@ -44179,19 +44355,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 98576,
 "testo": ""
 }
 ],
@@ -44210,19 +44378,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 105393,
 "testo": ""
 }
 ],
@@ -44272,19 +44432,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 98792,
 "testo": ""
 }
 ],
@@ -44303,19 +44455,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 109125,
 "testo": ""
 }
 ],
@@ -44342,11 +44486,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 96271,
+"len": 0,
 "testo": ""
 }
 ],
@@ -44427,19 +44571,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 88324,
 "testo": ""
 }
 ],
@@ -44481,11 +44617,27 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 84001,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -44520,7 +44672,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "PDIS00100N": {
 "url": "https://www.iismarchesi.edu.it/",
@@ -44535,11 +44687,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 108164,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -44558,19 +44718,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 104696,
 "testo": ""
 }
 ],
@@ -44589,15 +44741,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 88649,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-04"
+"ts": "2026-12-16"
 },
 "BGIS02300N": {
 "url": "https://www.istitutoriva.edu.it/",
@@ -44612,15 +44772,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 89590,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-16"
 },
 "MITF070009": {
 "url": "https://www.itisfeltrinelli.edu.it/",
@@ -44704,19 +44872,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 92289,
 "testo": ""
 }
 ],
@@ -44774,15 +44934,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 111728,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "FIIS02900L": {
 "url": "https://www.sassettiperuzzi.edu.it/",
@@ -44797,23 +44957,15 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 83728,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "PTIC824003": {
 "url": "https://www.icmontalcinipescia.edu.it/",
@@ -44881,6 +45033,14 @@
 "url": "https://www.icghibertifirenze.edu.it/",
 "ip": "217.27.72.228",
 "t": [
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
 {
 "st": 509,
 "server": "nginx/1.30.7",
@@ -44975,11 +45135,11 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 102928,
+"len": 0,
 "testo": ""
 }
 ],
@@ -45691,11 +45851,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 80692,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -45736,14 +45904,6 @@
 "url": "https://www.icsermonetanorma.edu.it/",
 "ip": "217.27.72.228",
 "t": [
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
-"testo": ""
-},
 {
 "st": 200,
 "server": "nginx/1.30.7",
@@ -47060,11 +47220,19 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 82561,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
@@ -48553,11 +48721,19 @@
 "testo": ""
 },
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 75246,
+"len": 74227,
 "testo": ""
 }
 ],
@@ -52630,7 +52806,7 @@
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 160764,
+"len": 160959,
 "testo": ""
 }
 ],
@@ -53725,11 +53901,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
+"len": 139823,
 "testo": ""
 }
 ],
@@ -54175,15 +54351,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 123270,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "FEIS01400G": {
 "url": "https://www.ipsia100.it/",
@@ -54385,15 +54569,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 74361,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-16"
 },
 "VAIS01200Q": {
 "url": "https://www.steingavirate.edu.it/",
@@ -54439,7 +54631,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BOIC85500V": {
 "url": "https://www.ic12bo.it/",
@@ -54465,30 +54657,26 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1278149,
+"len": 1278150,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BOIC86400N": {
 "url": "https://www.iczolabo.edu.it/",
 "ip": "13.37.102.167",
 "t": [
 {
-"st": "ReadTimeout",
-"testo": "HTTPSConnectionPool(host='iczolabo.edu.it', port=443): Read timed out. (read timeout=25)"
-},
-{
-"st": "ConnectionError",
-"testo": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.iczolabo.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
+"len": 1329413,
+"testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "MOIC84100V": {
 "url": "https://www.ic1modena.edu.it/",
@@ -55844,7 +56032,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1311662,
+"len": 1311657,
 "testo": ""
 }
 ],
@@ -56317,19 +56505,11 @@
 "testo": ""
 },
 {
-"st": 509,
+"st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 0,
-"testo": ""
-},
-{
-"st": 509,
-"server": "nginx/1.30.7",
-"ra": "",
-"via": "",
-"len": 0,
+"len": 118075,
 "testo": ""
 }
 ],
@@ -56340,6 +56520,14 @@
 "ip": "217.27.72.228",
 "t": [
 {
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
 "st": 200,
 "server": "nginx/1.30.7",
 "ra": "",
@@ -56348,7 +56536,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "FEIC82200A": {
 "url": "https://icgiorgiobassani.edu.it/",
@@ -56401,7 +56589,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "VRRI01000R": {
 "url": "https://www.giorgivr.edu.it/",
@@ -56489,11 +56677,11 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1322976,
+"len": 1322834,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "VEMM03600G": {
 "url": "https://www.convittofoscarini.edu.it/",
@@ -56739,7 +56927,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "REIS01800B": {
 "url": "https://www.pascal.edu.it/",
@@ -56942,15 +57130,23 @@
 "testo": ""
 },
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 85241,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-01"
+"ts": "2026-12-16"
 },
 "ARIC842003": {
 "url": "https://www.scuolemediecortona.it/",
@@ -57254,7 +57450,7 @@
 "server": "nginx",
 "ra": "",
 "via": "1.1 ip-172-31-35-253 (Varnish/7.6)",
-"len": 1321326,
+"len": 1321295,
 "testo": ""
 }
 ],
@@ -57762,7 +57958,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "SSEE027003": {
 "url": "https://www.olbiaterzocircolo.edu.it/",
@@ -58780,15 +58976,31 @@
 "ip": "217.27.72.228",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 113621,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "SOTA01000X": {
 "url": "https://www.cnpiazzisondrio.edu.it/",
@@ -58979,7 +59191,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "MIIC8EN00G": {
 "url": "https://www.ic25aprilecormano.it/",
@@ -59128,7 +59340,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "BSIC894004": {
 "url": "https://www.icpralboino.it/",
@@ -60044,15 +60256,31 @@
 "ip": "217.27.72.236",
 "t": [
 {
-"st": 200,
+"st": 509,
 "server": "nginx/1.30.7",
 "ra": "",
 "via": "",
-"len": 83776,
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
+"testo": ""
+},
+{
+"st": 509,
+"server": "nginx/1.30.7",
+"ra": "",
+"via": "",
+"len": 0,
 "testo": ""
 }
 ],
-"ts": "2026-12-14"
+"ts": "2026-12-16"
 },
 "REIC839008": {
 "url": "http://iccastelnovonemonti.edu.it./",
@@ -60124,7 +60352,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "PGIS018008": {
 "url": "https://www.iisbattaglia.it/",
@@ -61023,7 +61251,7 @@
 "testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "LEPS25000V": {
 "url": "https://www.liceogalileinardo.edu.it/",
@@ -64182,15 +64410,19 @@
 "ip": "213.171.187.16",
 "t": [
 {
-"st": 200,
-"server": "Apache",
-"ra": "",
-"via": "",
-"len": 419516,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icdonlorenzomilani.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icdonlorenzomilani.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.icdonlorenzomilani.edu.it', port=443): Max retries exceeded with url: / (Caused by Connect"
 }
 ],
-"ts": "2026-12-10"
+"ts": "2026-12-16"
 },
 "LTIC81900T": {
 "url": "https://www.icmontesanbiagio-lenola.edu.it/",
@@ -64336,15 +64568,19 @@
 "ip": "151.11.48.23",
 "t": [
 {
-"st": 200,
-"server": "Apache",
-"ra": "",
-"via": "",
-"len": 304237,
-"testo": ""
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.istitutocomprensivorufina.edu.it', port=443): Max retries exceeded with url: / (Caused by "
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.istitutocomprensivorufina.edu.it', port=443): Max retries exceeded with url: / (Caused by "
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.istitutocomprensivorufina.edu.it', port=443): Max retries exceeded with url: / (Caused by "
 }
 ],
-"ts": "2026-11-27"
+"ts": "2026-12-16"
 },
 "RMIC863003": {
 "url": "https://www.istitutobaccano.it/",
@@ -64945,7 +65181,7 @@
 "server": "BitNinja-WafPro",
 "ra": "",
 "via": "",
-"len": 422966,
+"len": 422971,
 "testo": ""
 }
 ],
@@ -64960,7 +65196,7 @@
 "server": "BitNinja-WafPro",
 "ra": "",
 "via": "",
-"len": 422966,
+"len": 422971,
 "testo": ""
 }
 ],
@@ -66052,15 +66288,19 @@
 "ip": "37.156.244.15",
 "t": [
 {
-"st": 200,
-"server": "LiteSpeed",
-"ra": "",
-"via": "",
-"len": 425205,
-"testo": ""
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='icarturopaoli.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='icarturopaoli.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr"
+},
+{
+"st": "SSLError",
+"testo": "HTTPSConnectionPool(host='icarturopaoli.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCert"
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "LTIC82900C": {
 "url": "https://www.icmontessoriterracina.it/",
@@ -67474,22 +67714,18 @@
 },
 "NAIC8GU00E": {
 "url": "https://www.icdassisinicolaamore.edu.it/",
-"ip": "52.18.59.124",
+"ip": "89.46.108.47",
 "t": [
 {
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdassisinicolaamore.edu.it', port=443): Max retries exceeded with url: / (Caused by Conne"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdassisinicolaamore.edu.it', port=443): Max retries exceeded with url: / (Caused by Conne"
-},
-{
-"st": "ConnectTimeout",
-"testo": "HTTPSConnectionPool(host='www.icdassisinicolaamore.edu.it', port=443): Max retries exceeded with url: / (Caused by Conne"
+"st": 200,
+"server": "aruba-proxy",
+"ra": "",
+"via": "",
+"len": 264669,
+"testo": ""
 }
 ],
-"ts": "2026-12-15"
+"ts": "2026-12-16"
 },
 "MIPM11000D": {
 "url": "https://www.liceotenca.edu.it/",
@@ -68226,6 +68462,131 @@
 }
 ],
 "ts": "2026-12-15"
+},
+"RMIC88000R": {
+"url": "https://www.espazia.edu.it/",
+"ip": "151.11.48.25",
+"t": [
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.espazia.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.espazia.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='www.espazia.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
+}
+],
+"ts": "2026-12-16"
+},
+"RMIC847005": {
+"url": "https://icborgoncini.edu.it/",
+"ip": "173.236.247.1",
+"t": [
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icborgoncini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icborgoncini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+},
+{
+"st": "ConnectTimeout",
+"testo": "HTTPSConnectionPool(host='icborgoncini.edu.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+}
+],
+"ts": "2026-12-16"
+},
+"BLIC823004": {
+"url": "https://www.icpontalpi.edu.it/",
+"ip": "185.116.60.9",
+"t": [
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icpontalpi.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionEr"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icpontalpi.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionEr"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icpontalpi.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionEr"
+}
+],
+"ts": "2026-12-16"
+},
+"PDIC86300R": {
+"url": "https://www.icpiombinodese.edu.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": "SSLError",
+"testo": "HTTPSConnectionPool(host='www.icpiombinodese.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SS"
+},
+{
+"st": "SSLError",
+"testo": "HTTPSConnectionPool(host='www.icpiombinodese.edu.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SS"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.icpiombinodese.edu.it', port=443): Max retries exceeded with url: / (Caused by NewConnecti"
+}
+],
+"ts": "2026-12-16"
+},
+"TVIC85000R": {
+"url": "https://www.icpederobba.edu.it/",
+"ip": "209.227.236.222",
+"t": [
+{
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "",
+"len": 368559,
+"testo": ""
+}
+],
+"ts": "2026-12-16"
+},
+"PDIC854002": {
+"url": "https://www.icsolesino-stanghella.edu.it/",
+"ip": "209.227.236.222",
+"t": [
+{
+"st": 200,
+"server": "nginx",
+"ra": "",
+"via": "",
+"len": 305618,
+"testo": ""
+}
+],
+"ts": "2026-12-16"
+},
+"BLIC822008": {
+"url": "https://www.comprensivopuos.it/",
+"ip": "37.156.244.22",
+"t": [
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.comprensivopuos.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionE"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.comprensivopuos.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionE"
+},
+{
+"st": "ConnectionError",
+"testo": "HTTPSConnectionPool(host='www.comprensivopuos.it', port=443): Max retries exceeded with url: / (Caused by NewConnectionE"
+}
+],
+"ts": "2026-12-16"
 }
 }
 }
