@@ -6,20 +6,6 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://monza.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Perugia",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "https://brescia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
@@ -31,6 +17,20 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Como",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Perugia",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
+"https://monza.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Monza e Brianza",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -76,13 +76,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://ra.istruzioneer.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Ravenna",
-"avvisi": 0,
-"errore": null
-},
 "https://fc.istruzioneer.gov.it/": {
 "grezzi": 14,
 "scartati": [
@@ -92,24 +85,41 @@
 "avvisi": 13,
 "errore": null
 },
+"https://ra.istruzioneer.gov.it/": {
+"grezzi": 10,
+"scartati": [
+"https://www.icbassi.edu.it/albo-online?categoria=10004&cerca=&storico=&aoo=",
+"https://www.icfaenzasanrocco.edu.it/albo-online",
+"https://www.portaleargo.it/albopretorio/online/",
+"https://www.icconselice.edu.it/albo-online"
+],
+"provincia": "Ravenna",
+"avvisi": 6,
+"errore": null
+},
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Catanzaro",
+"avvisi": 0,
+"errore": null
+},
+"https://sr.usr.sicilia.it/": {
+"grezzi": 22,
+"scartati": [
+"https://twitter.com/home?status=INTERPELLO NAZIONALE – I.C. LEONARDO SINISGALLI -POTENZA-INSEGNAMENTO SCUOLA P",
+"https://www.facebook.com/sharer/sharer.php?u=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpello-naz",
+"https://www.linkedin.com/sharing/share-offsite/?url=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpe",
+"https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/gps/"
+],
+"provincia": "Siracusa",
+"avvisi": 8,
+"errore": null
+},
 "https://www.istruzione.umbria.it/feed/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": null,
-"avvisi": 0,
-"errore": null
-},
-"http://www.istruzionevicenza.it/wordpress/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Biella",
 "avvisi": 0,
 "errore": null
 },
@@ -141,29 +151,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzione.calabria.it/": {
+"https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Catanzaro",
+"provincia": "Biella",
 "avvisi": 0,
 "errore": null
 },
-"https://sr.usr.sicilia.it/": {
-"grezzi": 22,
-"scartati": [
-"https://twitter.com/home?status=INTERPELLO NAZIONALE – I.C. LEONARDO SINISGALLI -POTENZA-INSEGNAMENTO SCUOLA P",
-"https://www.facebook.com/sharer/sharer.php?u=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpello-naz",
-"https://www.linkedin.com/sharing/share-offsite/?url=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpe",
-"https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/gps/"
-],
-"provincia": "Siracusa",
-"avvisi": 8,
-"errore": null
-},
-"http://www.uspss.it/": {
+"https://www.regione.vda.it/istruzione/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Sassari",
+"provincia": "Aosta",
 "avvisi": 0,
 "errore": null
 },
@@ -174,6 +172,20 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"http://www.uspss.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Sassari",
+"avvisi": 0,
+"errore": null
+},
+"https://belluno.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Belluno",
+"avvisi": 0,
+"errore": null
+},
 "https://verona.istruzioneveneto.gov.it/": {
 "grezzi": 1,
 "scartati": [
@@ -183,10 +195,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://belluno.istruzioneveneto.gov.it/": {
+"http://www.istruzionevicenza.it/wordpress/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Belluno",
+"provincia": "Vicenza",
 "avvisi": 0,
 "errore": null
 },
@@ -200,18 +212,16 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.usp-rieti.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 2,
-"errore": null
-},
-"https://www.mim.gov.it/web/bergamo/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli": {
+"grezzi": 23,
+"scartati": [
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2158-avviso-di-interpello-aric81100b-c-d-c-eeee",
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2156-avviso-di-interpello-aric81300e-c-d-c-adee",
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2155-avviso-di-interpello-aric842003-c-d-c-eeee",
+"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2154-avviso-di-interpello-aric81100b-cdc-eeee-a"
+],
+"provincia": "Arezzo",
+"avvisi": 6,
 "errore": null
 },
 "https://www.webinvest.it/domain/istruzionevenezia.it": {
@@ -219,6 +229,13 @@
 "scartati": [],
 "provincia": "Venezia",
 "avvisi": 0,
+"errore": null
+},
+"https://www.usp-rieti.it/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 2,
 "errore": null
 },
 "https://www.istruzionechietipescara.it/": {
@@ -233,16 +250,11 @@
 "avvisi": 7,
 "errore": null
 },
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli": {
-"grezzi": 23,
-"scartati": [
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2158-avviso-di-interpello-aric81100b-c-d-c-eeee",
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2156-avviso-di-interpello-aric81300e-c-d-c-adee",
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2155-avviso-di-interpello-aric842003-c-d-c-eeee",
-"https://www.arezzoistruzione.it/usparezzo/index.php/interpelli/2154-avviso-di-interpello-aric81100b-cdc-eeee-a"
-],
-"provincia": "Arezzo",
-"avvisi": 6,
+"https://www.mim.gov.it/web/bergamo/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
 "errore": null
 },
 "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni": {
@@ -276,13 +288,6 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.usptaranto.it/": {
-"grezzi": 15,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 15,
-"errore": null
-},
 "https://www.ustlecce.it/": {
 "grezzi": 6,
 "scartati": [
@@ -295,18 +300,18 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.regione.vda.it/istruzione/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Aosta",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.usrfvg.gov.it/feed/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": null,
 "avvisi": 0,
 "errore": "ConnectTimeout"
+},
+"https://www.usptaranto.it/": {
+"grezzi": 15,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 15,
+"errore": null
 }
 }
