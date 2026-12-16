@@ -1,11 +1,4 @@
 {
-"https://lnx.csaoristano.it/category/reclutamento/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Oristano",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -13,12 +6,19 @@
 "avvisi": 0,
 "errore": null
 },
-"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
+"https://lnx.csaoristano.it/category/reclutamento/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Monza e Brianza",
+"provincia": "Oristano",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "ConnectionError"
+},
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Terni",
+"avvisi": 0,
+"errore": "HTTP 404"
 },
 "https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -27,12 +27,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Terni",
+"provincia": "Monza e Brianza",
 "avvisi": 0,
-"errore": "HTTP 404"
+"errore": "SSLError"
 },
 "https://rn.istruzioneer.gov.it/feed/": {
 "grezzi": 9,
@@ -42,6 +42,13 @@
 ],
 "provincia": "Rimini",
 "avvisi": 7,
+"errore": null
+},
+"https://belluno.istruzioneveneto.gov.it/category/news/area-amministrativa/interpelli/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Belluno",
+"avvisi": 0,
 "errore": null
 },
 "https://atcampobasso.it/argomento/servizi/servizi-al-personale-scolastico/interpelli-nazionali/": {
@@ -57,20 +64,6 @@
 "provincia": "Salerno",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://belluno.istruzioneveneto.gov.it/category/news/area-amministrativa/interpelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Belluno",
-"avvisi": 0,
-"errore": null
-},
-"https://ustlucca.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lucca",
-"avvisi": 0,
-"errore": null
 },
 "https://pc.istruzioneer.gov.it/": {
 "grezzi": 0,
@@ -109,6 +102,13 @@
 "avvisi": 9,
 "errore": null
 },
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cosenza",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -144,10 +144,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzione.calabria.it/": {
+"https://www.istruzioneatprc.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Cosenza",
+"provincia": "Reggio Calabria",
 "avvisi": 0,
 "errore": null
 },
@@ -171,21 +171,14 @@
 "errore": null
 },
 "http://www.provveditoratostudiviterbo.it/": {
-"grezzi": 33,
+"grezzi": 34,
 "scartati": [
+"https://www.icnepistradella.edu.it/candidatura-interpello-art-13-o-m-88-2024/",
 "https://www.icpaoloterzo.edu.it/interpelli-personale-docente/",
 "https://www.portaleargo.it/albopretorio/online/",
-"https://madinterpello.portaleargo.it/index.html",
-"https://www.icmontaltodicastro.edu.it/interpelli/"
+"https://madinterpello.portaleargo.it/index.html"
 ],
 "provincia": "Viterbo",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzioneatprc.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Reggio Calabria",
 "avvisi": 0,
 "errore": null
 },
@@ -215,13 +208,6 @@
 "avvisi": 6,
 "errore": null
 },
-"https://www.usp-rieti.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 2,
-"errore": null
-},
 "https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
 "grezzi": 20,
 "scartati": [
@@ -234,11 +220,23 @@
 "avvisi": 4,
 "errore": null
 },
-"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
+"https://ustlucca.it/": {
+"grezzi": 32,
+"scartati": [
+"https://ustlucca.it/category/docenti/",
+"https://ustlucca.it/category/notizie/",
+"https://ustlucca.it/category/notizie-in-primo-piano/",
+"https://ustlucca.it/category/interpelli/"
+],
+"provincia": "Lucca",
+"avvisi": 23,
+"errore": null
+},
+"https://www.usp-rieti.it/": {
+"grezzi": 2,
 "scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
+"provincia": "Rieti",
+"avvisi": 2,
 "errore": null
 },
 "https://www.istruzionechietipescara.it/": {
@@ -253,16 +251,11 @@
 "avvisi": 7,
 "errore": null
 },
-"https://www.uspbari.it/": {
-"grezzi": 60,
-"scartati": [
-"https://www.uspbari.it/usp/author/mi20142",
-"https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
-"https://www.uspbari.it/usp/tag/interpello",
-"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
-],
-"provincia": "Bari",
-"avvisi": 16,
+"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
@@ -277,23 +270,16 @@
 "avvisi": 61,
 "errore": null
 },
-"https://www.istruzionelaspezia.gov.it/": {
-"grezzi": 22,
+"https://www.uspbari.it/": {
+"grezzi": 60,
 "scartati": [
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
+"https://www.uspbari.it/usp/author/mi20142",
+"https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
+"https://www.uspbari.it/usp/tag/interpello",
+"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
 ],
-"provincia": "La Spezia",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usptaranto.it/": {
-"grezzi": 15,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 15,
+"provincia": "Bari",
+"avvisi": 16,
 "errore": null
 },
 "https://www.ustlecce.it/": {
@@ -308,11 +294,30 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzionelaspezia.gov.it/": {
+"grezzi": 22,
+"scartati": [
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
+],
+"provincia": "La Spezia",
+"avvisi": 0,
+"errore": null
+},
 "https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Pordenone",
 "avvisi": 0,
 "errore": "ConnectTimeout"
+},
+"https://www.usptaranto.it/": {
+"grezzi": 14,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 14,
+"errore": null
 }
 }
