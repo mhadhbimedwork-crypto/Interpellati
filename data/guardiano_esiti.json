@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-03T00:33:58+01:00",
-    "stato": "allarme",
-    "problema": "Scansione interpelli ferma 7 h (soglia 6 h); completezza: 22 avvisi mancanti su 314 (attenzione)",
-    "azione": "Nessuna modifica al codice: la Sentinella ha già rilanciato il workflow e l'ultimo run (02/12 23:20 UTC) è success, causa transitoria. Issue #23 resta aperta alla Sentinella.",
-    "pr": null,
-    "serve_all_utente": "Nulla subito; verificare al prossimo ciclo che stato torni ok e i 22 mancanti calino."
-  },
-  {
     "quando": "2026-12-03T08:33:21+01:00",
     "stato": "allarme",
     "problema": "Completezza: 11 avvisi mancanti su 198 (soglia 10), stato attenzione non grave; nessuna issue Sentinella aperta",
@@ -316,6 +308,14 @@
     "stato": "ok",
     "problema": "Solo attenzione (non allarme): completezza 92,8%, 14 avvisi mancanti su 194, stabile 88-92% da giorni",
     "azione": "Nessuna modifica: nessun guasto di codice, nessuna issue aperta",
+    "pr": null,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-16T08:33:13+01:00",
+    "stato": "ok",
+    "problema": "Allarme transitorio: Scansione interpelli ferma da 6 h (issue #79)",
+    "azione": "Nessuna modifica al codice: la Sentinella ha rilanciato il workflow e la scansione è terminata con successo alle 07:00 UTC; la issue si chiude da sola",
     "pr": null,
     "serve_all_utente": ""
   }
