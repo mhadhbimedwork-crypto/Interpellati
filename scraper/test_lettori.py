@@ -52,3 +52,17 @@ def test_classi_b015_b017_varianti():
                  ("Laboratori di scienze e tecnologie meccaniche", "B017"),
                  ("laboratori di scienze e tecnologie elettriche ed elettroniche", "B015")):
         assert c in S.classes_in(t), t
+
+
+def test_tabella_tablepress_riga_lunga():
+    """UST Venezia 17/12: riga con 12 colonne (oltre 300 caratteri), classe in td.column-4, link Spaggiari in fondo."""
+    lungo = "IS L.Luzzatti Loc. Gazzera di VENEZIA " * 6
+    html = f"""<table class="tablepress"><tbody><tr class="row-2"><td class="column-1">VEIS004007 - {lungo}</td>
+    <td class="column-2">VENEZIA</td><td class="column-3">SECONDARIA II GRADO</td>
+    <td class="column-4">B017 - LABORATORI DI SCIENZE E TECNOLOGIE MECCANICHE</td><td>10/12/2026</td><td>18/12/2026</td>
+    <td>11/12/2026</td><td>30/06/2027</td><td>Cattedra intera</td><td>18 ore</td><td>0</td>
+    <td><a href="https://web.spaggiari.eu/sdg2/Interpelli/VEII0002/abc">https://web.spaggiari.eu/sdg2/Interpelli/VEII0002/abc</a></td>
+    </tr></tbody></table>"""
+    r = S.scan_html(None, {"nome": "UST Venezia", "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/",
+                           "provincia": "Venezia"}, DAL, html, undated=True)
+    assert [(x["classi"], x["pubblicato"]) for x in r] == [(["B017"], "2026-12-10")]

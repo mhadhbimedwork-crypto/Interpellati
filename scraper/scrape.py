@@ -704,8 +704,18 @@ def scan_html(f: Fetcher, src: dict, since: date, html: str, undated: bool = Fal
             t_art = " ".join(art.get_text(" ", strip=True).split())
             if len(t_art) < 500 and t_art not in ctx:
                 ctx = (ctx + " " + t_art).strip()
-        hay = txt + " " + href + " " + ctx
         cls = classes_in(txt + " " + href, True) or (classes_in(ctx, True) if len(ctx) < 500 else [])
+        if not cls:
+            # tabelle degli uffici (TablePress e simili): una riga per avviso con molte colonne; la classe e' in una
+            # cella e il link (spesso alla piattaforma Spaggiari/Argo) in un'altra della stessa riga
+            riga = a.find_parent("tr")
+            if riga is not None:
+                t_riga = " ".join(riga.get_text(" ", strip=True).split())
+                if len(t_riga) < 900:
+                    cls = classes_in(t_riga, True)
+                    if cls:
+                        ctx = t_riga
+        hay = txt + " " + href + " " + ctx
         if not cls or not INTERPELLO_RE.search(hay):
             continue
         if href in seen:
