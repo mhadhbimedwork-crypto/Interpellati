@@ -57,7 +57,13 @@ USR = [
     ("USR Sardegna (MIM)", "Sardegna", "https://www.mim.gov.it/web/usr-sardegna"),
     ("USR Friuli Venezia Giulia", "Friuli Venezia Giulia", "https://www.usrfvg.gov.it/"),
     ("Sovrintendenza Valle d'Aosta", "Valle d'Aosta", "https://www.scuole.vda.it/"),
+    ("USR Marche – interpelli nazionali (MIM)", "Marche", "https://www.mim.gov.it/web/miur-usr-marche/interpelli-nazionali"),
 ]
+# sedi degli USR sul portale del Ministero (alcune regioni sono gia' migrate)
+for _r in ("lombardia", "piemonte", "veneto", "liguria", "toscana", "umbria", "lazio", "abruzzo", "molise", "campania",
+           "puglia", "basilicata", "calabria", "sicilia", "sardegna", "emilia-romagna", "friuli-venezia-giulia", "marche"):
+    _reg = {"emilia-romagna": "Emilia-Romagna", "friuli-venezia-giulia": "Friuli Venezia Giulia"}.get(_r, _r.title())
+    USR.append((f"USR {_reg} (MIM)", _reg, f"https://www.mim.gov.it/web/usr-{_r}"))
 ESTERNI = [
     ("InterpelloWeb", "https://interpelloweb.it/interpelli-supplenze/"),
     ("Orizzonte Scuola – interpelli", "https://www.orizzontescuola.it/tag/interpelli/"),
@@ -253,7 +259,7 @@ def elenco_siti() -> list[dict]:
     # la classe e' nel sottotitolo o nel PDF. Indirizzi inesistenti costano una richiesta e restano nel rapporto.
     for prov, (sig, reg) in S.PROVINCE.items():
         b = f"https://www.mim.gov.it/web/{slug_prov(prov)}"
-        for suf in ("/interpelli-ricerca-supplenti", "/interpelli"):
+        for suf in ("/interpelli-ricerca-supplenti", "/interpelli", "/interpelli-docenti"):
             siti.append({"nome": f"UST {prov} (portale MIM)", "regione": reg, "provincia": prov, "url": b + suf, "tipo": "UST"})
     try:
         sc = json.loads((ROOT / "data" / "scuole" / "prioritaB_elenco.json").read_text("utf-8"))["scuole"]
