@@ -53,6 +53,9 @@ def main() -> int:
     def aperto(a):
         return not a.get("scadenza") or a["scadenza"] >= oggi.isoformat()
     importabili = [a for a in avvisi if vero(a) and (a.get("pubblicato") or "") >= limite]
+    # stesso avviso visto sull'ufficio e sull'aggregatore: si tiene la fonte ufficiale
+    uff = {(a.get("provincia"), tuple(a["classi"]), a.get("pubblicato")) for a in importabili if a.get("tipoFonte") != "esterno"}
+    importabili = [a for a in importabili if a.get("tipoFonte") != "esterno" or (a.get("provincia"), tuple(a["classi"]), a.get("pubblicato")) not in uff]
     imp = []
     for a in importabili:
         x = {k: v for k, v in a.items() if k in ("classi", "scuola", "pubblicato", "link", "fonte", "provincia", "regione",
