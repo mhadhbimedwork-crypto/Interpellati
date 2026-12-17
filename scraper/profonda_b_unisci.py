@@ -40,6 +40,12 @@ def main() -> int:
         t = f"{a.get('scuola', '')} {a.get('evidenza', '')}"
         if rumore.search(t) and not re.search(r"interpell", a.get("scuola", ""), re.I):
             a["nonInterpello"] = True
+        # pagine elenco (categorie, «Interpelli docenti», notizie) e bollettini di nomina non sono un avviso
+        lk = (a.get("allegato") or a["link"]).lower()
+        if (re.search(r"/(category|categoria|tag|argomento)/|/notizie/?$|/interpelli-docenti/?$", lk)
+                or re.fullmatch(r"\s*(\d+\s+)?(interpelli( docenti)?|notizie|sezione|reclutamento)\s*", a.get("scuola", ""), re.I)
+                or re.search(r"conferimento delle supplenze|bollettino", t, re.I)):
+            a["nonInterpello"] = True
     avvisi = [a for a in avvisi if (a.get("pubblicato") or "") >= dal]
     limite = (oggi - timedelta(days=30)).isoformat()
     def vero(a):
@@ -51,7 +57,7 @@ def main() -> int:
     for a in importabili:
         x = {k: v for k, v in a.items() if k in ("classi", "scuola", "pubblicato", "link", "fonte", "provincia", "regione",
                                                  "codiceScuola", "comune", "scadenza", "oraScadenza")}
-        x["note"] = "Trovato dalla scansione profonda B015/B017: " + (a.get("evidenza") or "")[:200]
+        x["note"] = "Trovato dalla scansione profonda B015/B017" + (f" · supplenza {a['periodo']}" if a.get("periodo") else "") + ": " + (a.get("evidenza") or "")[:200]
         x["_visto"] = datetime.now().isoformat(timespec="seconds")
         imp.append(x)
     (ROOT / "data" / "scuole" / "profondaB_trovati.json").write_text(json.dumps(imp, ensure_ascii=False, indent=0) + "\n", "utf-8")

@@ -304,7 +304,7 @@ def aggregatore(f: S.Fetcher, since: date) -> list[dict]:
                   "fonte": "scuolainterpelli.it", "tipoFonte": "esterno", "evidenza": r["testo"][:380]}
             sc = re.findall(r"20\d\d-\d\d-\d\d", r["testo"])
             if len(sc) >= 2:
-                it["scadenza"] = sc[-1]
+                it["periodo"] = f"{sc[-2]} – {sc[-1]}"  # durata della supplenza, non la scadenza della domanda
             if prov and prov in S.PROVINCE:
                 it["provincia"], it["regione"] = S.PROVINCE[prov]
             elif r["regione"]:
