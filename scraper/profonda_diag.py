@@ -10,7 +10,7 @@ import profonda_b as P  # noqa: E402
 
 URLS = sys.argv[1:] or [
     "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-    "https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti",
+    "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti?p_p_id=1_WAR_miurmulticategoriesnavigator100SNAPSHOT",
     "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti",
     "https://www.mim.gov.it/web/como/interpelli-ricerca-supplenti",
     "https://www.mim.gov.it/web/lodi/-/i-i-s-a-volta-lodi-12",
@@ -36,7 +36,15 @@ for u in URLS:
             ctx = S.block_of(a)
             if P.b_in(t + " " + a["href"] + " " + ctx) or "interpell" in (t + a["href"]).lower() or "/-/" in a["href"]:
                 L.append({"t": t[:90], "h": urljoin(u, a["href"])[:160], "ctx": ctx[:160]})
-        r["link"] = L[:60]
+        r["link"] = [l for l in L if "/-/" in l["h"] or "B01" in l["ctx"]][:60] or L[:60]
+        import re as _re
+        txt = sp.get_text(" ", strip=True)
+        r["intorno"] = [txt[max(0, m.start()-200): m.end()+200] for m in _re.finditer(r"B0?1[57]\b|Classe di concorso", txt)][:12]
+        r["tag_b"] = []
+        for el in sp.find_all(string=_re.compile(r"B01[57]")):
+            par = [p.name + ("." + ".".join(p.get("class", [])) if p.get("class") else "") for p in list(el.parents)[:5]]
+            r["tag_b"].append({"testo": str(el)[:120], "genitori": par})
+        r["tag_b"] = r["tag_b"][:10]
         r["testo"] = " ".join(sp.get_text(" ", strip=True).split())[:1500]
     out.append(r)
 Path(S.ROOT / "data" / "profonda_diag.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", "utf-8")
