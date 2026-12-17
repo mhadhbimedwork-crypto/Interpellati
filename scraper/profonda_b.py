@@ -65,6 +65,15 @@ ESTERNI = [
 ]
 
 
+def slug_prov(nome: str) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z]+", "-", t).strip("-")
+
+
+ARTICOLO = re.compile(r"/-/|/20\d\d/\d\d/|/circolar|/notizi|/news/|/avvis|/documenti/|/pagine/|/interpell", re.I)
+
+
 def b_in(text: str) -> list[str]:
     return [c for c in CLASSI if RX[c].search(text) or NOMI[c].search(text)]
 
@@ -168,7 +177,9 @@ class Lettore:
                 altre = S.classes_in(f"{txt} {href}", True)
                 if altre:
                     continue  # avviso di un'altra classe dichiarata nel titolo
-                if CANDIDATO.search(f"{txt} {href}") and (S.INTERPELLO_RE.search(hay) or e_doc(href)):
+                pagina_interpelli = bool(re.search(r"interpell|supplent|supplenz", url, re.I))
+                articolo = stesso_sito(href, url) and ARTICOLO.search(urlparse(href).path) and len(txt) >= 6 and not S.NAV_RX.search(txt)
+                if (CANDIDATO.search(f"{txt} {href}") and (S.INTERPELLO_RE.search(hay) or e_doc(href))) or (pagina_interpelli and articolo):
                     visti.add(href)
                     da_aprire.append({"classi": [], "scuola": (txt or ctx)[:160], "link": href, "pagina": url,
                                       "pubblicato": d.isoformat() if d else ""})
@@ -238,6 +249,12 @@ def elenco_siti() -> list[dict]:
         siti.append({"nome": u.get("nome") or u["url"], "regione": u.get("regione"), "provincia": u.get("provincia"),
                      "url": u["url"], "tipo": tipo})
     siti += [{"nome": n, "url": u, "tipo": "esterno"} for n, u in ESTERNI]
+    # uffici territoriali passati sul portale del Ministero (mim.gov.it/web/<provincia>): titoli = nome della scuola,
+    # la classe e' nel sottotitolo o nel PDF. Indirizzi inesistenti costano una richiesta e restano nel rapporto.
+    for prov, (sig, reg) in S.PROVINCE.items():
+        b = f"https://www.mim.gov.it/web/{slug_prov(prov)}"
+        for suf in ("/interpelli-ricerca-supplenti", "/interpelli"):
+            siti.append({"nome": f"UST {prov} (portale MIM)", "regione": reg, "provincia": prov, "url": b + suf, "tipo": "UST"})
     try:
         sc = json.loads((ROOT / "data" / "scuole" / "prioritaB_elenco.json").read_text("utf-8"))["scuole"]
     except (OSError, ValueError):
@@ -295,7 +312,7 @@ def main() -> int:
     threading.Timer(BUDGET + 300, emergenza).start()
 
     with ThreadPoolExecutor(THREADS) as ex:
-        fut = {ex.submit(L.sito, s, 14 if s["tipo"] != "scuola" else 8, 25 if s["tipo"] != "scuola" else 10, t_fine): s for s in mie}
+        fut = {ex.submit(L.sito, s, 14 if s["tipo"] != "scuola" else 8, 40 if s["tipo"] != "scuola" else 12, t_fine): s for s in mie}
         for i, fu in enumerate(as_completed(fut)):
             s = fut[fu]
             try:
