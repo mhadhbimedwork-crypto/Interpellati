@@ -1,11 +1,4 @@
 {
-"http://www.ustcremona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": null
-},
 "https://lnx.uspistruzione.fr.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -13,17 +6,24 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://bergamo.istruzionelombardia.gov.it/": {
+"http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Bergamo",
+"provincia": "Cremona",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": null
 },
 "https://cremona.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cremona",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://bergamo.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -72,13 +72,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pa.usr.sicilia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Palermo",
-"avvisi": 0,
-"errore": null
-},
 "https://t.me/s/usr_sicilia": {
 "grezzi": 16,
 "scartati": [
@@ -95,6 +88,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Nuoro",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://pa.usr.sicilia.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Palermo",
 "avvisi": 0,
 "errore": null
 },
@@ -122,35 +122,35 @@
 "scartati": [],
 "provincia": "Novara",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionepiemonte.it/cuneo/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cuneo",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionepiemonte.it/le-nostre-scuole/verbano-cusio-ossola/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Verbano-Cusio-Ossola",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionepiemonte.it/riminiwellness-per-la-scuola-ingresso-gratuito-e-incontro-con-massimiliano-rosolino/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Rimini",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionepiemonte.it/vercelli/tag/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Vercelli",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://cl-en.usr.sicilia.it/": {
 "grezzi": 18,
@@ -165,7 +165,7 @@
 "errore": null
 },
 "https://fe.istruzioneer.gov.it/": {
-"grezzi": 48,
+"grezzi": 57,
 "scartati": [
 "https://fe.istruzioneer.gov.it/tag/a041/",
 "https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
@@ -173,7 +173,7 @@
 "https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
 ],
 "provincia": "Ferrara",
-"avvisi": 24,
+"avvisi": 29,
 "errore": null
 },
 "https://rovigo.istruzioneveneto.gov.it/": {
@@ -225,18 +225,6 @@
 "avvisi": 18,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/interpelli/": {
-"grezzi": 21,
-"scartati": [
-"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
-"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
-"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
-"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
-],
-"provincia": "Piacenza",
-"avvisi": 1,
-"errore": null
-},
 "https://www.istruzioneatprc.it/category/recl/int/": {
 "grezzi": 35,
 "scartati": [
@@ -256,6 +244,18 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
+"https://pc.istruzioneer.gov.it/interpelli/": {
+"grezzi": 18,
+"scartati": [
+"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
+"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
+"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
+"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
+],
+"provincia": "Piacenza",
+"avvisi": 1,
+"errore": null
+},
 "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
 "grezzi": 6,
 "scartati": [],
@@ -264,27 +264,15 @@
 "errore": null
 },
 "https://www.uat-napoli.it/": {
-"grezzi": 18,
+"grezzi": 21,
 "scartati": [
 "https://www.uat-napoli.it/category/docenti/",
-"https://www.uat-napoli.it/tag/avvisi/",
 "https://www.uat-napoli.it/tag/interpelli-personale-docente/",
+"https://www.uat-napoli.it/tag/avvisi/",
 "https://www.uat-napoli.it/category/docenti/"
 ],
 "provincia": "Napoli",
-"avvisi": 12,
-"errore": null
-},
-"https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
-"grezzi": 22,
-"scartati": [
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
-"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
-"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
-],
-"provincia": "La Spezia",
-"avvisi": 0,
+"avvisi": 15,
 "errore": null
 },
 "https://www.uspascolipiceno.it/": {
@@ -311,6 +299,18 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
+"grezzi": 22,
+"scartati": [
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-",
+"https://www.istruzionelaspezia.gov.it/pagine/rettifica-nomina-per-supplenza-da-gps---cdc-aj56-",
+"https://www.istruzionelaspezia.gov.it/pagine/individuazione-destinatari-nomine-per-supplenza-da-gps---i-turno-"
+],
+"provincia": "La Spezia",
+"avvisi": 0,
+"errore": null
+},
 "https://www.uspsi.it/": {
 "grezzi": 53,
 "scartati": [
@@ -321,17 +321,6 @@
 ],
 "provincia": "Siena",
 "avvisi": 48,
-"errore": null
-},
-"https://www.ustfoggia.it/": {
-"grezzi": 26,
-"scartati": [
-"https://www.ustfoggia.it/category/albo-pretorio/",
-"https://www.ustfoggia.it/category/news/",
-"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
-],
-"provincia": "Foggia",
-"avvisi": 23,
 "errore": null
 },
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
@@ -346,6 +335,24 @@
 "avvisi": 15,
 "errore": null
 },
+"https://www.ustfoggia.it/": {
+"grezzi": 26,
+"scartati": [
+"https://www.ustfoggia.it/category/albo-pretorio/",
+"https://www.ustfoggia.it/category/news/",
+"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
+],
+"provincia": "Foggia",
+"avvisi": 23,
+"errore": null
+},
+"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
+"errore": null
+},
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
 "grezzi": 11,
 "scartati": [
@@ -355,13 +362,6 @@
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3132-procedura-di-interpello-per-selezione-perso"
 ],
 "provincia": "Livorno",
-"avvisi": 0,
-"errore": null
-},
-"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
 "avvisi": 0,
 "errore": null
 },
