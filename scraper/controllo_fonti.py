@@ -59,6 +59,20 @@ def struttura(html: str) -> dict:
             "parole_interpello": len(re.findall(r"interpell", testo, re.I))}
 
 
+def pagina_ferma(html: str) -> str | None:
+    """Data di «aggiornamento» dichiarata nella pagina, se piu' vecchia di 30 giorni (l'ufficio ha smesso di usarla)."""
+    testo = " ".join(BeautifulSoup(html, "html.parser").get_text(" ", strip=True).split())
+    date_agg = []
+    for m in re.finditer(r"aggiornament\w*[^0-9]{0,40}(\d{1,2})[./-](\d{1,2})[./-](20\d\d)", testo, re.I):
+        try:
+            date_agg.append(date(int(m[3]), int(m[2]), int(m[1])))
+        except ValueError:
+            pass
+    if date_agg and max(date_agg) < OGGI - timedelta(days=30):
+        return max(date_agg).isoformat()
+    return None
+
+
 def canarini(f: S.Fetcher) -> list[dict]:
     out = []
     for c in json.loads((Path(__file__).parent / "canarini.json").read_text("utf-8")):
@@ -96,6 +110,8 @@ def canarini(f: S.Fetcher) -> list[dict]:
             if not html:
                 err = f.errs.get(url or "", "nessuna risposta")
                 r["esito"], r["motivo"] = ("bloccato" if BLOCCO_RX.search(err) else "irraggiungibile"), err
+            elif n < c["min"] and pagina_ferma(html):
+                r["esito"], r["motivo"] = "pagina non aggiornata dall'ufficio", f"ultimo aggiornamento dichiarato {pagina_ferma(html)}: l'ufficio pubblica altrove"
             elif n < c["min"]:
                 r["esito"], r["motivo"] = "formato cambiato?", f"pagina letta ({len(html)} byte) ma solo {n} avvisi (minimo {c['min']})"
                 DIAG.mkdir(parents=True, exist_ok=True)
