@@ -279,16 +279,44 @@ def elenco_siti() -> list[dict]:
 
 
 def aggregatore(f: S.Fetcher, since: date) -> list[dict]:
-    """scuolainterpelli.it: una pagina al giorno con tutti gli interpelli segnalati; si tiene solo B015/B017."""
+    """scuolainterpelli.it: una pagina al giorno con tutti gli interpelli segnalati; si tiene solo B015/B017.
+    Diversamente dalla scansione normale, si tengono anche le righe senza link proprio: il link diventa il pulsante
+    «Visualizza interpelli» della stessa provincia oppure la pagina del giorno."""
     out = []
     d = date.today()
     while d >= since:
-        for it in S.scan_aggregator_day(f, d):
-            if set(it["classi"]) & set(CLASSI):
-                it.pop("_prov", None)
-                it["fonte"], it["tipoFonte"] = it["fonte"], "esterno"
-                out.append(it)
+        url = f"https://www.scuolainterpelli.it/interpelli-scuola-{d.day}-{S.MESI[d.month - 1]}-{d.year}/"
+        html = f.get(url)
         d -= timedelta(days=1)
+        if not html:
+            continue
+        main = BeautifulSoup(html, "html.parser")
+        main = main.find("article") or main.find("main") or main
+        for blk in main.find_all(["li", "tr", "p"]):
+            testo = " ".join(blk.get_text(" ", strip=True).split())
+            b = b_in(testo)
+            if not b:
+                continue
+            testa = blk.find_previous(["h3", "h4"])
+            reg = blk.find_previous("h2")
+            prov = S.find_province(testo) or (S.find_province(testa.get_text(" ", strip=True)) if testa else None)
+            links = [urljoin(url, a["href"]) for a in blk.find_all("a", href=True) if "scuolainterpelli.it" not in a["href"]]
+            if not links:
+                nx = blk.find_next("a", href=True, string=re.compile("visualizza", re.I))
+                if nx and "scuolainterpelli.it" not in nx["href"]:
+                    links = [urljoin(url, nx["href"])]
+            it = {"classi": b, "scuola": testo[:180], "pubblicato": (d + timedelta(days=1)).isoformat(),
+                  "link": links[0] if links else url, "fonte": "scuolainterpelli.it", "tipoFonte": "esterno",
+                  "evidenza": testo[:380]}
+            sc = re.findall(r"20\d\d-\d\d-\d\d", testo)
+            if len(sc) >= 2:
+                it["scadenza"] = sc[-1]
+            if prov and prov in S.PROVINCE:
+                it["provincia"], it["regione"] = S.PROVINCE[prov]
+            elif reg:
+                it["regione"] = reg.get_text(" ", strip=True).replace("Interpelli", "").strip().title()
+            it["interno"] = bool(re.search(r"\binterna\b", testo, re.I)) and "esterna" not in testo.lower()
+            out.append(it)
     return out
 
 
