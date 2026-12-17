@@ -36,6 +36,13 @@ for u in URLS:
             ctx = S.block_of(a)
             if P.b_in(t + " " + a["href"] + " " + ctx) or "interpell" in (t + a["href"]).lower() or "/-/" in a["href"]:
                 L.append({"t": t[:90], "h": urljoin(u, a["href"])[:160], "ctx": ctx[:160]})
+        from datetime import date, timedelta
+        try:
+            trovati = S.scan_html(f, {"nome": "diagnosi", "url": u}, date.today() - timedelta(days=60), h, undated=True)
+            r["lettore_trovati"] = len(trovati)
+            r["lettore_esempi"] = [{"classi": t["classi"], "pubblicato": t["pubblicato"], "scuola": t["scuola"][:80], "link": t["link"][:120]} for t in trovati[:8]]
+        except Exception as e:  # noqa: BLE001
+            r["lettore_errore"] = f"{type(e).__name__}: {e}"[:200]
         r["link"] = [l for l in L if "/-/" in l["h"] or "B01" in l["ctx"]][:60] or L[:60]
         import re as _re
         txt = sp.get_text(" ", strip=True)
@@ -48,4 +55,4 @@ for u in URLS:
         r["testo"] = " ".join(sp.get_text(" ", strip=True).split())[:1500]
     out.append(r)
 Path(S.ROOT / "data" / "profonda_diag.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", "utf-8")
-print("\n".join(f"{r['url']} robots={r['robots_ok']} err={r['errore']} len={r['lunghezza']}" for r in out))
+print("\n".join(f"{r['url']} robots={r['robots_ok']} err={r['errore']} len={r['lunghezza']} lettore={r.get('lettore_trovati')}" for r in out))
