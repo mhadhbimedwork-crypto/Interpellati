@@ -236,15 +236,29 @@ def main() -> int:
     allarmi = []
     for c in can:
         if c.get("esito") != "ok":
-            allarmi.append({"gravita": "allarme" if c["esito"] in ("formato cambiato?", "errore del lettore") else "attenzione",
+            allarmi.append({"gravita": "allarme" if c["esito"] in ("formato cambiato?", "errore del lettore") else
+                            ("info" if c["esito"].startswith("pagina non aggiornata") else "attenzione"),
                             "tipo": f"canarino: {c['esito']}", "fonte": c["nome"], "motivo": c.get("motivo"), "url": c.get("url")})
+    # province i cui uffici vietano il bot nel robots.txt: tacere e' atteso, si rispetta (non e' un guasto da riparare)
+    vietate = set()
+    for p in (D / "scuole").glob("uffici*_stato.json"):
+        try:
+            for v in json.loads(p.read_text("utf-8")).values():
+                if "robots" in (v.get("errore") or "") and v.get("provincia"):
+                    vietate.add(v["provincia"].lower())
+        except (OSError, ValueError):
+            pass
     for m in mute:
+        if any(pr in m["fonte"].lower() for pr in vietate):
+            allarmi.append({"gravita": "info", "tipo": "fonte muta per robots.txt", **m,
+                            "motivo": m["motivo"] + " · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"})
+            continue
         allarmi.append({"gravita": "allarme" if m["fonte"] in ("TUTTE", "scuolainterpelli.it", "Siti delle scuole") else "attenzione",
                         "tipo": "fonte muta", **m})
     for a in uff:
         allarmi.append({"gravita": "attenzione", **a})
     rap = {"aggiornato": datetime.now(S.TZ).isoformat(timespec="seconds"),
-           "stato": "allarme" if any(a["gravita"] == "allarme" for a in allarmi) else ("attenzione" if allarmi else "ok"),
+           "stato": "allarme" if any(a["gravita"] == "allarme" for a in allarmi) else ("attenzione" if any(a["gravita"] == "attenzione" for a in allarmi) else "ok"),
            "canarini": can, "allarmi": allarmi, "blocchi_uffici_oggi": blocchi,
            "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere "
                             "il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow "

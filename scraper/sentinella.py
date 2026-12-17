@@ -174,7 +174,7 @@ def main() -> int:
     try:
         cf = json.loads((ROOT / "data" / "controllo_fonti.json").read_text("utf-8"))
         gravi = [a for a in cf.get("allarmi", []) if a.get("gravita") == "allarme"]
-        lievi = [a for a in cf.get("allarmi", []) if a.get("gravita") != "allarme"]
+        lievi = [a for a in cf.get("allarmi", []) if a.get("gravita") == "attenzione"]
         testo = "; ".join(f"{a['tipo']}: {a.get('fonte') or a.get('url') or a.get('area')} ({a.get('motivo')})" for a in (gravi + lievi)[:6])
         c("fonti (canarini, fonti mute, blocchi)", not gravi, testo or "tutte le fonti campione leggono avvisi", grave=bool(gravi))
     except (OSError, ValueError):
