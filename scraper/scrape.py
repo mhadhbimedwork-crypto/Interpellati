@@ -1066,6 +1066,8 @@ def main() -> int:
 
     def lavora(it: dict) -> list[dict]:
         """Lettura dell'avviso (ore, durata, scuola): rete in parallelo, 12 avvisi alla volta."""
+        if "scuolainterpelli.it" in (it.get("link") or ""):
+            return [it]  # pagina del giorno con tutte le province: leggerla darebbe scuola e ore di altre righe
         try:
             res = dettaglia(f, it)
             if len(res) == 1 and res[0] is it and not it["link"].startswith("https://www.mim.gov.it/web/") and "ambito" not in it.get("scuola", ""):
