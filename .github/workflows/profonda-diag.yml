@@ -1,6 +1,10 @@
 name: Diagnosi scansione profonda
 on:
   workflow_dispatch:
+    inputs:
+      urls:
+        description: "Indirizzi da diagnosticare, separati da spazio (vuoto = pagine chiave)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -13,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scraper/requirements.txt
-      - run: python scraper/profonda_diag.py
+      - run: python scraper/profonda_diag.py ${{ github.event.inputs.urls }}
       - run: |
           git config user.name "interpellati-bot"; git config user.email "bot@users.noreply.github.com"
           git add data/profonda_diag.json; git diff --cached --quiet && exit 0

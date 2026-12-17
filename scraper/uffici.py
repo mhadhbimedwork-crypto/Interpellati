@@ -299,7 +299,8 @@ def main() -> int:
     with ThreadPoolExecutor(10) as ex:
         for o, r, err in ex.map(lavoro, uff):
             trovati += r
-            stato.setdefault(o["url"], {}).update({"provincia": o.get("provincia"), "avvisi": len(r), "errore": err or f.errs.get(o["url"])})
+            errore = err or f.errs.get(o["url"]) or (None if f.allowed(o["url"]) else "robots.txt vieta il bot")
+            stato.setdefault(o["url"], {}).update({"provincia": o.get("provincia"), "avvisi": len(r), "errore": errore})
     visti_prima = dict(list(visti_prima.items())[-40000:])
     visti_prima["__uffici__"] = "\n".join(sorted(uffici_noti))
     vp.write_text(json.dumps(visti_prima, ensure_ascii=False, indent=0) + "\n", "utf-8")
