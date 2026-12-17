@@ -1035,6 +1035,17 @@ def main() -> int:
     except Exception as e:  # la Sicilia non deve mai bloccare il resto della scansione
         log("  Sicilia: errore", type(e).__name__, str(e)[:120])
     # avvisi trovati dalla scansione nazionale scuola per scuola (workflow "Scuole d'Italia")
+    # la scansione profonda B015/B017 riscrive ogni volta il suo elenco: cio' che non c'e' piu' (scartato da filtri
+    # migliori) si toglie anche dall'app
+    try:
+        prof = {i["link"] for i in json.loads((ROOT / "data" / "scuole" / "profondaB_trovati.json").read_text("utf-8"))}
+        via = [k for k, v in items.items() if (v.get("note") or "").startswith("Trovato dalla scansione profonda") and v.get("link") not in prof]
+        for k in via:
+            items.pop(k)
+        if via:
+            log(f"  scansione profonda: {len(via)} avvisi non piu' confermati tolti")
+    except (OSError, ValueError):
+        pass
     for tp in sorted((ROOT / "data" / "scuole").glob("*_trovati.json")):
         try:
             extra = [i for i in json.loads(tp.read_text("utf-8")) if i.get("link") and i.get("classi")]
