@@ -32,6 +32,15 @@ def main() -> int:
             per[k] = a
     avvisi = sorted(per.values(), key=lambda a: a.get("pubblicato") or "", reverse=True)
     oggi = date.today()
+    dal = parti[0]["dal"] if parti else (oggi - timedelta(days=60)).isoformat()
+    import re
+    rumore = re.compile(r"graduatori|esclusion|bollettin|\bnomin|turno|movimenti|decreto|concorso ordinario|prova (?:orale|pratica|scritta)|"
+                        r"\bDD\s*\d|esito|rettifica punteggi|disponibilit\w+\s+(?:sc\.|posti|scuola sec)|calendario", re.I)
+    for a in avvisi:
+        t = f"{a.get('scuola', '')} {a.get('evidenza', '')}"
+        if rumore.search(t) and not re.search(r"interpell", a.get("scuola", ""), re.I):
+            a["nonInterpello"] = True
+    avvisi = [a for a in avvisi if (a.get("pubblicato") or "") >= dal]
     limite = (oggi - timedelta(days=30)).isoformat()
     def vero(a):
         return not a.get("interno") and not a.get("nonInterpello")
@@ -57,6 +66,9 @@ def main() -> int:
            for s in siti if s.get("tipo") == "USR"]
     rap = {"aggiornato": datetime.now(S.TZ).isoformat(timespec="seconds"), "dal": parti[0]["dal"] if parti else None,
            "tipi": tipi, "usr": usr, "avvisi": avvisi, "importati_nell_app": len(imp)}
+    (ROOT / "data" / "profonda_b_siti.json").write_text(json.dumps(
+        [{k: s.get(k) for k in ("nome", "url", "tipo", "ok", "errore", "pagine", "documenti_aperti")} | {"avvisi": len(s.get("avvisi", []))}
+         for s in siti], ensure_ascii=False, indent=0) + "\n", "utf-8")
     (ROOT / "data" / "profonda_b015_b017.json").write_text(json.dumps(rap, ensure_ascii=False, indent=1) + "\n", "utf-8")
     righe = [f"# Scansione profonda B015/B017 — {rap['aggiornato'][:16].replace('T', ' ')}", "",
              f"Periodo: dal {rap['dal']} a oggi.", ""]

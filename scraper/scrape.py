@@ -537,35 +537,64 @@ def block_of(a) -> str:
 
 # ---------------------------------------------------------------- sorgenti
 
+AGG_PROV_RX = re.compile(r"Interpelli pubblicati da:\s*([A-ZÀ-Ü][A-ZÀ-Ü' .\-]+?)\s+(?=[A-Z0-9]{4}\b|\(?[A-Z]{2}\b)")
+AGG_REG_RX = re.compile(r"Interpelli\s+(ABRUZZO|BASILICATA|CALABRIA|CAMPANIA|EMILIA-ROMAGNA|FRIULI-VENEZIA GIULIA|LAZIO|LIGURIA|"
+                        r"LOMBARDIA|MARCHE|MOLISE|PIEMONTE|PUGLIA|SARDEGNA|SICILIA|TOSCANA|TRENTINO-ALTO ADIGE|UMBRIA|"
+                        r"VALLE D'AOSTA|VENETO)\b")
+
+
+def righe_aggregatore(html: str, url: str) -> list[dict]:
+    """Pagina del giorno di scuolainterpelli.it. Dal 2026 le voci non sono piu' in <li>/<p> ma in <div> senza link
+    propri: si legge il testo dell'articolo, diviso per ';', con provincia e regione dalle intestazioni precedenti.
+    Restituisce {testo, prov, regione, link} (link = primo link esterno nella voce, se c'e')."""
+    soup = BeautifulSoup(html, "html.parser")
+    main = soup.find(class_="entry-content") or soup.find("article") or soup.find("main") or soup
+    testo = " ".join(main.get_text(" ", strip=True).split())
+    # link esterni nell'ordine in cui compaiono, con la posizione approssimativa del loro testo
+    esterni = []
+    for a in main.find_all("a", href=True):
+        h = urljoin(url, a["href"])
+        if "scuolainterpelli.it" in h or not h.startswith("http"):
+            continue
+        t = " ".join(a.get_text(" ", strip=True).split())
+        pos = testo.find(t) if t else -1
+        esterni.append((pos, h))
+    provs = [(m.start(), m.group(1).strip()) for m in AGG_PROV_RX.finditer(testo)]
+    regs = [(m.start(), m.group(1)) for m in AGG_REG_RX.finditer(testo)]
+    out, pos = [], 0
+    for seg in re.split(r";\s*|VISUALIZZA INTERPELLI", testo):
+        inizio = testo.find(seg, pos)
+        pos = max(pos, inizio + len(seg)) if inizio >= 0 else pos
+        fine = inizio + len(seg)
+        seg = AGG_REG_RX.sub("", AGG_PROV_RX.sub("", seg)).strip(" –-")
+        if len(seg) < 6:
+            continue
+        p = next((n for i, n in reversed(provs) if i <= fine), None)
+        r = next((n for i, n in reversed(regs) if i <= fine), None)
+        link = next((h for i, h in esterni if inizio <= i <= inizio + len(seg) + 5), None)
+        out.append({"testo": seg[-400:], "prov": p, "regione": r, "link": link})
+    return out
+
+
 def scan_aggregator_day(f: Fetcher, d: date) -> list[dict]:
     url = f"https://www.scuolainterpelli.it/interpelli-scuola-{d.day}-{MESI[d.month - 1]}-{d.year}/"
     html = f.get(url)
     if not html:
         return []
-    soup = BeautifulSoup(html, "html.parser")
-    main = soup.find("article") or soup.find("main") or soup
     out = []
-    for blk in main.find_all(["li", "tr", "p"]):
-        text = " ".join(blk.get_text(" ", strip=True).split())
+    for r in righe_aggregatore(html, url):
+        text = r["testo"]
         cls = classes_in(text, True)
         if not cls:
             continue
-        links = [urljoin(url, a["href"]) for a in blk.find_all("a", href=True)
-                 if "scuolainterpelli.it" not in a["href"]]
-        prov = find_province(text)
+        prov = find_province(text) or (find_province(r["prov"]) if r["prov"] else None)
+        log(f"  [aggregatore {d}] {cls} {prov} :: {text[:140]} :: {r['link']}")
         if not prov:
-            head = blk.find_previous(["h2", "h3", "h4", "h5", "strong", "b"])
-            prov = find_province(head.get_text(" ", strip=True)) if head else None
-        if not prov and links:
-            prov = find_province(links[0].replace("_", " ").replace("/", " ").replace("-", " "))
-        log(f"  [aggregatore {d}] {cls} {prov} :: {text[:140]} :: {links[:2]}")
-        if not prov or not links:
             continue
         for c in cls:
-            title = f"Interpello {c} – " + (f"ambito di {prov}" if prov not in ("Verbano-Cusio-Ossola",) else "ambito Verbano-Cusio-Ossola")
             out.append({
-                "classi": [c], "scuola": title, "provincia": PROVINCE[prov][0], "regione": PROVINCE[prov][1],
-                "pubblicato": d.isoformat(), "link": links[0],
+                "classi": [c], "scuola": text[:140], "provincia": PROVINCE[prov][0], "regione": PROVINCE[prov][1],
+                "pubblicato": d.isoformat(), "link": r["link"] or url,
                 "fonte": f"UST {prov} (segnalato da scuolainterpelli.it)",
                 "note": "Scuola, ore e scadenza sono nell'avviso ufficiale: apri il link e cerca " + c + ".",
                 "_prov": prov,
@@ -668,8 +697,15 @@ def scan_html(f: Fetcher, src: dict, since: date, html: str, undated: bool = Fal
         if not href.startswith(("http://", "https://")) or re.search(r"[?&](tmpl|print|format)=|/wp-(admin|login)|/feed/?$|/comments?/", href, re.I):
             continue
         ctx = block_of(a)
+        # portale MIM (uffici della Lombardia e altri): il titolo e' il nome della scuola, la classe e' nel
+        # paragrafo sotto, dentro lo stesso <article>; si usa quel riquadro se e' breve
+        art = a.find_parent(["article"])
+        if art is not None and len(ctx) < 300:
+            t_art = " ".join(art.get_text(" ", strip=True).split())
+            if len(t_art) < 500 and t_art not in ctx:
+                ctx = (ctx + " " + t_art).strip()
         hay = txt + " " + href + " " + ctx
-        cls = classes_in(txt + " " + href, True) or (classes_in(ctx, True) if len(ctx) < 300 else [])
+        cls = classes_in(txt + " " + href, True) or (classes_in(ctx, True) if len(ctx) < 500 else [])
         if not cls or not INTERPELLO_RE.search(hay):
             continue
         if href in seen:
