@@ -63,7 +63,7 @@ def pagina_ferma(html: str) -> str | None:
     """Data di «aggiornamento» dichiarata nella pagina, se piu' vecchia di 30 giorni (l'ufficio ha smesso di usarla)."""
     testo = " ".join(BeautifulSoup(html, "html.parser").get_text(" ", strip=True).split())
     date_agg = []
-    for m in re.finditer(r"aggiornament\w*[^0-9]{0,40}(\d{1,2})[./-](\d{1,2})[./-](20\d\d)", testo, re.I):
+    for m in re.finditer(r"aggiornament\w*.{0,60}?(\d{1,2})[./-](\d{1,2})[./-](20\d\d)", testo, re.I):
         try:
             date_agg.append(date(int(m[3]), int(m[2]), int(m[1])))
         except ValueError:
