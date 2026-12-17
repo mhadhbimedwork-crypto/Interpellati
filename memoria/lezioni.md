@@ -9,3 +9,5 @@
 - **Prove 26/10**: il modello di priorità con prior per gruppo e pavimento di esplorazione batte il round robin per tempestività; senza pavimento un gruppo senza scoperte veniva abbandonato (bug trovato dalla prova: 87 avvisi invece di 1.700).
 - **Classi di concorso**: lista ufficiale = DPR 19/2016 + DM 259/2017 (Tabelle A e B); le sigle L-/LM- sono classi di laurea (titoli di accesso), non posti.
 - **Interpelli senza classe nel titolo** (17/12): molti avvisi sono «Interpello prot. N» o «Avviso ITP»; la classe B015/B017 è solo nel PDF. La scansione profonda (`profonda_b.py`) apre questi documenti; la normale li scartava.
+- **scuolainterpelli.it cambiato** (17/12): le voci del giorno sono in `<div>` senza link propri; il vecchio parser (li/tr/p) non trovava più nulla. Ora `righe_aggregatore()` legge il testo per voce con provincia/regione dalle intestazioni.
+- **Uffici sul portale MIM** (Lombardia e altri, `mim.gov.it/web/<provincia>/interpelli-ricerca-supplenti`): titolo = nome scuola, classe nel paragrafo dentro `<article>`; i link `?p_p_id=` sono filtri per mese, da non seguire.
