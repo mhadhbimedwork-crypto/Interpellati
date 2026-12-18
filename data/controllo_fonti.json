@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-18T10:58:51+01:00",
+ "aggiornato": "2026-12-18T11:39:40+01:00",
  "stato": "attenzione",
  "canarini": [
   {
    "nome": "scuolainterpelli.it (aggregatore nazionale)",
    "min": 10,
-   "url": "https://www.scuolainterpelli.it/interpelli-scuola-17-dicembre-2026/",
-   "trovati": 96,
+   "url": "https://www.scuolainterpelli.it/interpelli-scuola-18-dicembre-2026/",
+   "trovati": 17,
    "esito": "ok"
   },
   {
@@ -42,7 +42,7 @@
    "nome": "UST Foggia (feed RSS)",
    "min": 1,
    "url": "https://www.ustfoggia.it/feed/",
-   "trovati": 7,
+   "trovati": 6,
    "esito": "ok"
   },
   {
@@ -146,20 +146,14 @@
    "tipo": "siti scuole in calo",
    "area": "nordest_report",
    "motivo": "letti 56.5% (prima fino a 65.3%)"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "siti scuole in calo",
-   "area": "prioritaB_report",
-   "motivo": "letti 71.1% (prima fino a 76.7%)"
   }
  ],
  "blocchi_uffici_oggi": {
-  "non risponde": 15,
-  "pagina sparita 404": 11,
+  "non risponde": 14,
   "certificato": 26,
   "robots": 38,
-  "vietato 403": 6
+  "vietato 403": 6,
+  "pagina sparita 404": 11
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
