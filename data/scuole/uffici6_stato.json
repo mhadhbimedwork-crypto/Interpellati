@@ -6,12 +6,12 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"https://brescia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Perugia",
+"provincia": "Brescia",
 "avvisi": 0,
-"errore": "HTTP 404"
+"errore": "SSLError"
 },
 "https://como.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -20,17 +20,17 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Perugia",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
 "https://monza.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://brescia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Brescia",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -48,18 +48,18 @@
 "avvisi": 0,
 "errore": null
 },
-"http://www.usppesarourbino.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pesaro e Urbino",
-"avvisi": 0,
-"errore": null
-},
 "https://pc.istruzioneer.gov.it/": {
 "grezzi": 1,
 "scartati": [],
 "provincia": "Piacenza",
 "avvisi": 1,
+"errore": null
+},
+"http://www.usppesarourbino.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pesaro e Urbino",
+"avvisi": 0,
 "errore": null
 },
 "https://www.csanuoro.it/wp2019/": {
@@ -79,13 +79,6 @@
 "avvisi": 10,
 "errore": null
 },
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cosenza",
-"avvisi": 0,
-"errore": null
-},
 "https://sr.usr.sicilia.it/": {
 "grezzi": 18,
 "scartati": [
@@ -96,6 +89,13 @@
 ],
 "provincia": "Siracusa",
 "avvisi": 5,
+"errore": null
+},
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cosenza",
+"avvisi": 0,
 "errore": null
 },
 "https://ra.istruzioneer.gov.it/": {
@@ -147,6 +147,15 @@
 "avvisi": 12,
 "errore": null
 },
+"https://verona.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://verona.istruzioneveneto.gov.it/index.php/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titol"
+],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": null
+},
 "https://belluno.istruzioneveneto.gov.it/": {
 "grezzi": 7,
 "scartati": [
@@ -167,15 +176,6 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bolzano",
-"avvisi": 0,
-"errore": null
-},
-"https://verona.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://verona.istruzioneveneto.gov.it/index.php/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titol"
-],
-"provincia": "Verona",
 "avvisi": 0,
 "errore": null
 },
@@ -240,13 +240,6 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Udine",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.uat-napoli.it/": {
 "grezzi": 20,
 "scartati": [
@@ -258,6 +251,13 @@
 "provincia": "Napoli",
 "avvisi": 14,
 "errore": null
+},
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Udine",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.uspascolipiceno.it/": {
 "grezzi": 8,
