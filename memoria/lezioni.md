@@ -16,3 +16,4 @@
 - **UST Venezia (TablePress)** (17/12): righe di tabella con 12 colonne superano i 300 caratteri, la classe sta in una cella e il link Spaggiari in un'altra: ora `scan_html` usa la riga `<tr>` fino a 900 caratteri. Trovato dal canarino al primo giro.
 - **robots.txt che vieta il bot**: istruzionepiemonte.it (tutto il Piemonte) e csanuoro.it. Si rispetta; copertura da scuolainterpelli.it e dagli altri uffici.
 - **UST Venezia ha smesso di aggiornare la tabella interpelli** (ultimo aggiornamento 06/10/2026): ora pubblica in una cartella SharePoint non leggibile dal bot. Il canarino lo distingue («pagina non aggiornata dall'ufficio») da un formato cambiato; Venezia è coperta da scuolainterpelli.it e dai siti delle scuole.
+- **UST Rieti muta dal 14/12** (18/12): la home non elenca più gli interpelli (lettore: 0), la pagina `/interpelli/` sì (10 trovati, ultimo 14/12): aggiunta come fonte. UST Frosinone invece legge bene (11 trovati): l'ufficio non pubblica dal 14/12.
