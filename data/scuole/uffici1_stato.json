@@ -1,11 +1,4 @@
 {
-"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -13,12 +6,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
+"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Lecco",
+"provincia": "Frosinone",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "ConnectionError"
 },
 "https://milano.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -31,6 +24,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cremona",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -65,13 +65,6 @@
 "avvisi": 15,
 "errore": null
 },
-"https://uspistruzione.fr.it/wp2/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 3,
-"errore": null
-},
 "http://www.provveditoratostudiviterbo.it/": {
 "grezzi": 34,
 "scartati": [
@@ -85,49 +78,61 @@
 "errore": null
 },
 "https://pr.istruzioneer.gov.it/": {
-"grezzi": 6,
+"grezzi": 7,
 "scartati": [
+"https://nuvola.madisoft.it/interpelli/PRIC80600V/docenti",
 "https://nuvola.madisoft.it/interpelli/PRIC833007/docenti/fda631b7-d4d5-4a5b-8e7b-72191b6d79b3/candidatura",
 "https://nuvola.madisoft.it/interpelli/PRIC82400C/docenti/ef2b4365-cb11-4f61-b52f-c5a8d76b330b/candidatura",
-"https://nuvola.madisoft.it/interpelli/PRIC83800A/docenti",
-"https://nuvola.madisoft.it/interpelli/PRIC82400C/docenti"
+"https://nuvola.madisoft.it/interpelli/PRIC83800A/docenti"
 ],
 "provincia": "Parma",
 "avvisi": 1,
 "errore": null
 },
-"https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 37,
-"scartati": [],
-"provincia": "Padova",
-"avvisi": 37,
-"errore": null
-},
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 31,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/"
-],
-"provincia": "Rovigo",
-"avvisi": 27,
-"errore": null
-},
 "https://tp.usr.sicilia.it/": {
-"grezzi": 7,
+"grezzi": 6,
 "scartati": [],
 "provincia": "Trapani",
-"avvisi": 7,
+"avvisi": 6,
 "errore": null
 },
-"https://www.istruzionepiemonte.it/biella/": {
+"https://uspistruzione.fr.it/wp2/": {
+"grezzi": 15,
+"scartati": [
+"https://www.uspistruzione.fr.it/wp2/category/albo",
+"https://www.uspistruzione.fr.it/wp2/category/comunicazioni",
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie",
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale"
+],
+"provincia": "Frosinone",
+"avvisi": 10,
+"errore": null
+},
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
+"grezzi": 26,
+"scartati": [
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-nazionali/",
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
+"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/"
+],
+"provincia": "Caltanissetta",
+"avvisi": 11,
+"errore": null
+},
+"https://padova.istruzioneveneto.gov.it/": {
+"grezzi": 41,
+"scartati": [],
+"provincia": "Padova",
+"avvisi": 41,
+"errore": null
+},
+"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Biella",
+"provincia": "Catanzaro",
 "avvisi": 0,
-"errore": "robots.txt vieta il bot"
+"errore": null
 },
 "https://www.istruzionepiemonte.it/cuneo/tag/interpelli-supplenze/": {
 "grezzi": 0,
@@ -150,36 +155,12 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
-"grezzi": 26,
-"scartati": [
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-nazionali/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
-"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/"
-],
-"provincia": "Caltanissetta",
-"avvisi": 11,
-"errore": null
-},
-"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
+"https://www.istruzionepiemonte.it/biella/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Catanzaro",
+"provincia": "Biella",
 "avvisi": 0,
-"errore": null
-},
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 59,
-"scartati": [
-"https://fe.istruzioneer.gov.it/tag/a041/",
-"https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
-],
-"provincia": "Ferrara",
-"avvisi": 29,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://vicenza.istruzioneveneto.gov.it/": {
 "grezzi": 1,
@@ -188,6 +169,30 @@
 ],
 "provincia": "Vicenza",
 "avvisi": 0,
+"errore": null
+},
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 31,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/"
+],
+"provincia": "Rovigo",
+"avvisi": 27,
+"errore": null
+},
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 65,
+"scartati": [
+"https://fe.istruzioneer.gov.it/tag/a041/",
+"https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
+],
+"provincia": "Ferrara",
+"avvisi": 32,
 "errore": null
 },
 "https://www.csateramo.it/wpusp/archive/category/news": {
@@ -221,23 +226,23 @@
 "avvisi": 1,
 "errore": null
 },
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
+"grezzi": 86,
+"scartati": [
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/tag/aaaa/",
+"https://www.atpromaistruzione.it/atp/tag/adaa/",
+"https://www.atpromaistruzione.it/atp/tag/adee/"
+],
+"provincia": "Roma",
+"avvisi": 19,
+"errore": null
+},
 "https://www.mim.gov.it/web/campobasso/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Campobasso",
 "avvisi": 0,
-"errore": null
-},
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
-"grezzi": 86,
-"scartati": [
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/tag/adee/",
-"https://www.atpromaistruzione.it/atp/tag/eeee/",
-"https://www.atpromaistruzione.it/atp/tag/a027/"
-],
-"provincia": "Roma",
-"avvisi": 17,
 "errore": null
 },
 "https://www.usr.sicilia.it/index.php/category/interpelli-nazionali/": {
@@ -247,25 +252,18 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://www.istruzionegenova.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Genova",
+"avvisi": 0,
+"errore": null
+},
 "https://www.ustfoggia.it/feed/": {
 "grezzi": 6,
 "scartati": [],
 "provincia": "Foggia",
 "avvisi": 6,
-"errore": null
-},
-"https://www.uspcampobasso.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usp-rieti.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 2,
 "errore": null
 },
 "https://www.istruzionebat.it/category/interpello/": {
@@ -280,29 +278,24 @@
 "avvisi": 12,
 "errore": null
 },
-"https://www.istruzionegenova.gov.it/": {
-"grezzi": 0,
+"https://www.usp-rieti.it/": {
+"grezzi": 2,
 "scartati": [],
-"provincia": "Genova",
-"avvisi": 0,
-"errore": null
-},
-"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni": {
-"grezzi": 20,
-"scartati": [
-"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
-"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
-"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
-"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni"
-],
-"provincia": "Grosseto",
-"avvisi": 12,
+"provincia": "Rieti",
+"avvisi": 2,
 "errore": null
 },
 "https://www.vivoscuola.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Trento",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uspcampobasso.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Campobasso",
 "avvisi": 0,
 "errore": null
 },
@@ -316,6 +309,18 @@
 ],
 "provincia": "Matera",
 "avvisi": 0,
+"errore": null
+},
+"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni": {
+"grezzi": 18,
+"scartati": [
+"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
+"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
+"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
+"https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni"
+],
+"provincia": "Grosseto",
+"avvisi": 12,
 "errore": null
 },
 "https://www.uspss.it/": {
