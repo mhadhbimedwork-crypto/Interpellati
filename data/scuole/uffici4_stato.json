@@ -34,13 +34,6 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://lnx.csalatina.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 0,
-"errore": null
-},
 "https://istruzione.umbria.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -59,12 +52,31 @@
 "avvisi": 1,
 "errore": null
 },
+"https://lnx.csalatina.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
+"avvisi": 0,
+"errore": null
+},
 "https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Verona",
 "avvisi": 0,
 "errore": "ConnectionError"
+},
+"https://mo.istruzioneer.gov.it/": {
+"grezzi": 28,
+"scartati": [
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/",
+"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/",
+"https://mo.istruzioneer.gov.it/category/interpelli-personale-docente-2026-27/"
+],
+"provincia": "Modena",
+"avvisi": 18,
+"errore": null
 },
 "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
 "grezzi": 2,
@@ -74,18 +86,6 @@
 ],
 "provincia": "Venezia",
 "avvisi": 0,
-"errore": null
-},
-"https://mo.istruzioneer.gov.it/": {
-"grezzi": 40,
-"scartati": [
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/",
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/"
-],
-"provincia": "Modena",
-"avvisi": 21,
 "errore": null
 },
 "https://ag.usr.sicilia.it/": {
@@ -116,22 +116,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://bo.istruzioneer.gov.it/tag/interpello/": {
-"grezzi": 21,
-"scartati": [
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/category/infanzia/",
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/category/contratti-a-tempo-determinato/"
-],
-"provincia": "Bologna",
-"avvisi": 3,
-"errore": null
-},
 "https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cuneo",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/biella/tag/interpelli-supplenze/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Biella",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -156,13 +151,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/biella/tag/interpelli-supplenze/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
 "https://cl-en.usr.sicilia.it/interpelli-provinciali/": {
 "grezzi": 30,
 "scartati": [
@@ -175,12 +163,17 @@
 "avvisi": 4,
 "errore": null
 },
-"https://www.istruzioneimperia.gov.it/pagine/interpelli---imperia": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Imperia",
-"avvisi": 0,
-"errore": "HTTP 404"
+"https://bo.istruzioneer.gov.it/tag/interpello/": {
+"grezzi": 19,
+"scartati": [
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/category/infanzia/",
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/category/contratti-a-tempo-determinato/"
+],
+"provincia": "Bologna",
+"avvisi": 3,
+"errore": null
 },
 "https://www.istruzione.calabria.it/vibovalentia/": {
 "grezzi": 20,
@@ -194,12 +187,12 @@
 "avvisi": 7,
 "errore": null
 },
-"http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
+"https://www.istruzioneimperia.gov.it/pagine/interpelli---imperia": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Macerata",
+"provincia": "Imperia",
 "avvisi": 0,
-"errore": "ConnectTimeout"
+"errore": "HTTP 404"
 },
 "https://www.istruzionebrindisi.it/category/interpelli/": {
 "grezzi": 38,
@@ -213,10 +206,10 @@
 "avvisi": 14,
 "errore": null
 },
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-gorizia/index.html": {
+"http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Gorizia",
+"provincia": "Macerata",
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
@@ -227,16 +220,12 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
-"grezzi": 45,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/generale/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/"
-],
-"provincia": "Pistoia",
-"avvisi": 42,
-"errore": null
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-gorizia/index.html": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Gorizia",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.csa.fi.it/": {
 "grezzi": 0,
@@ -252,6 +241,17 @@
 "avvisi": 5,
 "errore": null
 },
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
+"grezzi": 45,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/generale/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/"
+],
+"provincia": "Pistoia",
+"avvisi": 42,
+"errore": null
+},
 "https://www.usppesarourbino.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -260,8 +260,9 @@
 "errore": null
 },
 "https://www.usr.sicilia.it/": {
-"grezzi": 8,
+"grezzi": 9,
 "scartati": [
+"https://www.usr.sicilia.it/avviso-progetti-di-educazione-al-rispetto-alle-relazioni-e-al-contrasto-a-ogni-form",
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
 "https://www.usr.sicilia.it/category/news/",
 "https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin"
@@ -282,13 +283,6 @@
 "avvisi": 22,
 "errore": null
 },
-"https://www.usp-rieti.it/interpelli/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 2,
-"errore": null
-},
 "https://www.uspbari.it/": {
 "grezzi": 63,
 "scartati": [
@@ -299,6 +293,13 @@
 ],
 "provincia": "Bari",
 "avvisi": 12,
+"errore": null
+},
+"https://www.usp-rieti.it/interpelli/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 2,
 "errore": null
 },
 "https://www.ustlecce.it/index.php/interpelli": {
