@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-05T00:33:09+01:00",
-    "stato": "allarme",
-    "problema": "Completezza: 19 mancanti su 254 di riferimento (era 12 su 182 il 04/12); nessun errore di script/workflow; nessuna issue Sentinella aperta",
-    "azione": "Nessuna modifica al codice: buco di copertura dati, non un guasto; non toccato nulla",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se i mancanti continuano a crescere valutare nuove fonti"
-  },
-  {
     "quando": "2026-12-05T08:33:04+01:00",
     "stato": "allarme",
     "problema": "Completezza: 19 mancanti su 254 di riferimento, invariato dall'ultimo controllo; nessun errore di script/workflow; nessuna issue Sentinella aperta (via API REST)",
@@ -318,6 +310,15 @@
     "azione": "Nessuna modifica: nessun guasto di codice, nessuna issue Sentinella né PR guardiano aperte",
     "pr": null,
     "merge": false,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-18T09:05:00+01:00",
+    "stato": "allarme",
+    "problema": "Fonti mute dal 14/12: UST Frosinone (lettore ok, l'ufficio non pubblica) e UST Rieti (la home non elenca più gli interpelli)",
+    "azione": "PR #87 unita: aggiunta pagina /interpelli/ di Rieti (diagnosi: 10 avvisi, test verdi); rilanciati scansione e Sentinella. Controllo_fonti ancora non aggiornato: verificare al prossimo giro",
+    "pr": 87,
+    "merge": true,
     "serve_all_utente": ""
   }
 ]
