@@ -6,12 +6,12 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Monza e Brianza",
+"provincia": "Terni",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "HTTP 404"
 },
 "https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -20,12 +20,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Terni",
+"provincia": "Monza e Brianza",
 "avvisi": 0,
-"errore": "HTTP 404"
+"errore": "SSLError"
 },
 "https://rn.istruzioneer.gov.it/feed/": {
 "grezzi": 4,
@@ -64,6 +64,27 @@
 "avvisi": 1,
 "errore": null
 },
+"https://pc.istruzioneer.gov.it/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Piacenza",
+"avvisi": 1,
+"errore": null
+},
+"https://www.atpnuoro.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Nuoro",
+"avvisi": 0,
+"errore": null
+},
+"https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Nuoro",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
 "https://me.usr.sicilia.it/": {
 "grezzi": 12,
 "scartati": [
@@ -74,24 +95,10 @@
 "avvisi": 10,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Piacenza",
-"avvisi": 1,
-"errore": null
-},
-"https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
+"https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Nuoro",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.atpnuoro.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Nuoro",
+"provincia": "Crotone",
 "avvisi": 0,
 "errore": null
 },
@@ -99,13 +106,6 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Avellino",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Crotone",
 "avvisi": 0,
 "errore": null
 },
@@ -149,6 +149,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzionerovigo.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rovigo",
+"avvisi": 0,
+"errore": null
+},
 "https://cl-en.usr.sicilia.it/": {
 "grezzi": 18,
 "scartati": [
@@ -159,13 +166,6 @@
 ],
 "provincia": "Caltanissetta",
 "avvisi": 12,
-"errore": null
-},
-"https://www.istruzionerovigo.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rovigo",
-"avvisi": 0,
 "errore": null
 },
 "https://www.provincia.bz.it/formazione-lingue/scuola-italiana/": {
@@ -189,18 +189,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://ustlucca.it/": {
-"grezzi": 35,
-"scartati": [
-"https://ustlucca.it/category/docenti/",
-"https://ustlucca.it/category/interpelli/",
-"https://ustlucca.it/category/notizie/",
-"https://ustlucca.it/category/notizie-in-primo-piano/"
-],
-"provincia": "Lucca",
-"avvisi": 26,
-"errore": null
-},
 "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/": {
 "grezzi": 22,
 "scartati": [
@@ -220,13 +208,16 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://www.ufficioscolasticoprovinciale.prato.it/": {
-"grezzi": 12,
+"https://ustlucca.it/": {
+"grezzi": 35,
 "scartati": [
-"https://www.ufficioscolasticoprovinciale.prato.it/Mese/novita/"
+"https://ustlucca.it/category/docenti/",
+"https://ustlucca.it/category/interpelli/",
+"https://ustlucca.it/category/notizie/",
+"https://ustlucca.it/category/notizie-in-primo-piano/"
 ],
-"provincia": "Prato",
-"avvisi": 11,
+"provincia": "Lucca",
+"avvisi": 26,
 "errore": null
 },
 "https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
@@ -241,11 +232,13 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Chieti",
-"avvisi": 0,
+"https://www.ufficioscolasticoprovinciale.prato.it/": {
+"grezzi": 12,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.prato.it/Mese/novita/"
+],
+"provincia": "Prato",
+"avvisi": 11,
 "errore": null
 },
 "https://www.istruzioneatprc.it/category/recl/int/": {
@@ -258,6 +251,13 @@
 ],
 "provincia": "Reggio Calabria",
 "avvisi": 1,
+"errore": null
+},
+"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Chieti",
+"avvisi": 0,
 "errore": null
 },
 "https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
@@ -331,6 +331,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti/": {
+"grezzi": 72,
+"scartati": [],
+"provincia": "Brescia",
+"avvisi": 72,
+"errore": null
+},
 "https://www.mim.gov.it/web/milano/interpelli-ricerca-supplenti": {
 "grezzi": 102,
 "scartati": [
@@ -341,13 +348,6 @@
 ],
 "provincia": "Milano",
 "avvisi": 2,
-"errore": null
-},
-"https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti/": {
-"grezzi": 72,
-"scartati": [],
-"provincia": "Brescia",
-"avvisi": 72,
 "errore": null
 }
 }
