@@ -6,19 +6,19 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://interpelloweb.it/interpelli-supplenze/": {
-"grezzi": 4,
-"scartati": [],
-"provincia": null,
-"avvisi": 4,
-"errore": null
-},
 "https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lodi",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://interpelloweb.it/interpelli-supplenze/": {
+"grezzi": 4,
+"scartati": [],
+"provincia": null,
+"avvisi": 4,
+"errore": null
 },
 "https://pr.istruzioneer.gov.it/feed/": {
 "grezzi": 0,
@@ -32,7 +32,7 @@
 "scartati": [],
 "provincia": "Lucca",
 "avvisi": 0,
-"errore": "HTTP 404"
+"errore": null
 },
 "https://sondrio.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -41,18 +41,18 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://uspistruzione.fr.it/wp2/feed/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "Frosinone",
+"avvisi": 3,
+"errore": null
+},
 "https://bo.istruzioneer.gov.it/": {
 "grezzi": 4,
 "scartati": [],
 "provincia": "Bologna",
 "avvisi": 4,
-"errore": null
-},
-"https://rg.usr.sicilia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Ragusa",
-"avvisi": 0,
 "errore": null
 },
 "https://win.istruzioneverona.it/": {
@@ -62,29 +62,41 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://mo.istruzioneer.gov.it/": {
-"grezzi": 40,
-"scartati": [
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/",
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/"
-],
-"provincia": "Modena",
-"avvisi": 21,
-"errore": null
-},
-"https://uspistruzione.fr.it/wp2/feed/": {
-"grezzi": 3,
+"https://rg.usr.sicilia.it/": {
+"grezzi": 0,
 "scartati": [],
-"provincia": "Frosinone",
-"avvisi": 3,
+"provincia": "Ragusa",
+"avvisi": 0,
 "errore": null
 },
 "https://www.atpsassari.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Sassari",
+"avvisi": 0,
+"errore": null
+},
+"https://mo.istruzioneer.gov.it/": {
+"grezzi": 28,
+"scartati": [
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/",
+"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/",
+"https://mo.istruzioneer.gov.it/category/interpelli-personale-docente-2026-27/"
+],
+"provincia": "Modena",
+"avvisi": 18,
+"errore": null
+},
+"https://venezia.istruzioneveneto.gov.it/": {
+"grezzi": 4,
+"scartati": [
+"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
+"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
+"https://venezia.istruzioneveneto.gov.it/20261210_34724/",
+"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
+],
+"provincia": "Venezia",
 "avvisi": 0,
 "errore": null
 },
@@ -97,18 +109,6 @@
 "https://ct.usr.sicilia.it/wp-content/uploads/Interpello-per-la-copertura-di-N.-1-posto-Sostegno-Scuola-Primari"
 ],
 "provincia": "Catania",
-"avvisi": 0,
-"errore": null
-},
-"https://venezia.istruzioneveneto.gov.it/": {
-"grezzi": 4,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
-"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-"https://venezia.istruzioneveneto.gov.it/20261210_34724/",
-"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
-],
-"provincia": "Venezia",
 "avvisi": 0,
 "errore": null
 },
@@ -147,6 +147,13 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 6,
+"errore": null
+},
 "https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
 "grezzi": 22,
 "scartati": [
@@ -159,32 +166,6 @@
 "avvisi": 6,
 "errore": null
 },
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 6,
-"errore": null
-},
-"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
-"grezzi": 96,
-"scartati": [
-"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
-"https://padova.istruzioneveneto.gov.it",
-"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
-"https://padova.istruzioneveneto.gov.it"
-],
-"provincia": "Padova",
-"avvisi": 78,
-"errore": null
-},
-"https://www.toscana-istruzione.it/atpisa/category/news/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pisa",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
 "grezzi": 45,
 "scartati": [
@@ -196,6 +177,13 @@
 "provincia": "Trapani",
 "avvisi": 15,
 "errore": null
+},
+"https://www.toscana-istruzione.it/atpisa/category/news/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pisa",
+"avvisi": 0,
+"errore": "HTTP 404"
 },
 "https://www.istruzioneimperia.gov.it/": {
 "grezzi": 0,
@@ -230,13 +218,6 @@
 "avvisi": 0,
 "errore": null
 },
-"http://www.uspmc.sinp.net/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Macerata",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.istruzionebrindisi.it/": {
 "grezzi": 35,
 "scartati": [
@@ -247,6 +228,25 @@
 ],
 "provincia": "Brindisi",
 "avvisi": 13,
+"errore": null
+},
+"http://www.uspmc.sinp.net/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Macerata",
+"avvisi": 0,
+"errore": "ConnectTimeout"
+},
+"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
+"grezzi": 96,
+"scartati": [
+"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
+"https://padova.istruzioneveneto.gov.it",
+"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/",
+"https://padova.istruzioneveneto.gov.it"
+],
+"provincia": "Padova",
+"avvisi": 78,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
@@ -261,18 +261,6 @@
 "avvisi": 53,
 "errore": null
 },
-"https://www.uspbari.it/": {
-"grezzi": 63,
-"scartati": [
-"https://www.uspbari.it/usp/author/mi20142",
-"https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
-"https://www.uspbari.it/usp/tag/interpello",
-"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
-],
-"provincia": "Bari",
-"avvisi": 12,
-"errore": null
-},
 "https://www.istruzione-ancona.it/": {
 "grezzi": 68,
 "scartati": [
@@ -283,6 +271,18 @@
 ],
 "provincia": "Ancona",
 "avvisi": 15,
+"errore": null
+},
+"https://www.uspbari.it/": {
+"grezzi": 63,
+"scartati": [
+"https://www.uspbari.it/usp/author/mi20142",
+"https://www.uspbari.it/usp/category/interpelli-della-provincia-di-bari",
+"https://www.uspbari.it/usp/tag/interpello",
+"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
+],
+"provincia": "Bari",
+"avvisi": 12,
 "errore": null
 },
 "https://www.ustlecce.it/": {
@@ -297,11 +297,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 14,
+"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti": {
+"grezzi": 0,
 "scartati": [],
-"provincia": "Taranto",
-"avvisi": 14,
+"provincia": "Bergamo",
+"avvisi": 0,
 "errore": null
 },
 "https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
@@ -311,11 +311,11 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti": {
-"grezzi": 0,
+"https://www.usptaranto.it/": {
+"grezzi": 16,
 "scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
+"provincia": "Taranto",
+"avvisi": 16,
 "errore": null
 },
 "https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti": {
