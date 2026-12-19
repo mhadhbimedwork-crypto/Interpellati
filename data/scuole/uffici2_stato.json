@@ -6,19 +6,19 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://lnx.csalaquila.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 0,
-"errore": null
-},
 "https://lodi.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lodi",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://lnx.csalaquila.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 0,
+"errore": null
 },
 "https://milano.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -41,12 +41,31 @@
 "avvisi": 4,
 "errore": null
 },
+"https://pr.istruzioneer.gov.it/": {
+"grezzi": 7,
+"scartati": [
+"https://nuvola.madisoft.it/interpelli/PRIC80600V/docenti",
+"https://nuvola.madisoft.it/interpelli/PRIC833007/docenti/fda631b7-d4d5-4a5b-8e7b-72191b6d79b3/candidatura",
+"https://nuvola.madisoft.it/interpelli/PRIC82400C/docenti/ef2b4365-cb11-4f61-b52f-c5a8d76b330b/candidatura",
+"https://nuvola.madisoft.it/interpelli/PRIC83800A/docenti"
+],
+"provincia": "Parma",
+"avvisi": 1,
+"errore": null
+},
 "https://uspistruzione.fr.it/wp2/feed/": {
 "grezzi": 3,
 "scartati": [],
 "provincia": "Frosinone",
 "avvisi": 3,
 "errore": null
+},
+"https://win.istruzioneverona.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": "ConnectionError"
 },
 "https://ct.usr.sicilia.it/": {
 "grezzi": 6,
@@ -60,25 +79,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pr.istruzioneer.gov.it/": {
-"grezzi": 7,
-"scartati": [
-"https://nuvola.madisoft.it/interpelli/PRIC80600V/docenti",
-"https://nuvola.madisoft.it/interpelli/PRIC833007/docenti/fda631b7-d4d5-4a5b-8e7b-72191b6d79b3/candidatura",
-"https://nuvola.madisoft.it/interpelli/PRIC82400C/docenti/ef2b4365-cb11-4f61-b52f-c5a8d76b330b/candidatura",
-"https://nuvola.madisoft.it/interpelli/PRIC83800A/docenti"
-],
-"provincia": "Parma",
-"avvisi": 1,
-"errore": null
-},
-"https://win.istruzioneverona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "https://www.csaimperia.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -86,16 +86,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
-"grezzi": 26,
+"https://venezia.istruzioneveneto.gov.it/": {
+"grezzi": 4,
 "scartati": [
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-nazionali/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
-"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/"
+"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
+"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
+"https://venezia.istruzioneveneto.gov.it/20261210_34724/",
+"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
 ],
-"provincia": "Enna",
-"avvisi": 11,
+"provincia": "Venezia",
+"avvisi": 0,
 "errore": null
 },
 "http://www.ustlucca.it/": {
@@ -110,11 +110,16 @@
 "avvisi": 26,
 "errore": null
 },
-"https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 41,
-"scartati": [],
-"provincia": "Padova",
-"avvisi": 41,
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
+"grezzi": 26,
+"scartati": [
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-nazionali/",
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
+"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/"
+],
+"provincia": "Enna",
+"avvisi": 11,
 "errore": null
 },
 "https://www.istruzionepiacenza.it/": {
@@ -124,16 +129,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://venezia.istruzioneveneto.gov.it/": {
-"grezzi": 4,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
-"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-"https://venezia.istruzioneveneto.gov.it/20261210_34724/",
-"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
-],
-"provincia": "Venezia",
-"avvisi": 0,
+"https://padova.istruzioneveneto.gov.it/": {
+"grezzi": 41,
+"scartati": [],
+"provincia": "Padova",
+"avvisi": 41,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
@@ -171,6 +171,30 @@
 "avvisi": 0,
 "errore": null
 },
+"https://fe.istruzioneer.gov.it/category/assunzioni-e-concorsi/interpelli_docenti/": {
+"grezzi": 73,
+"scartati": [
+"https://fe.istruzioneer.gov.it/category/interpelli_docenti/",
+"https://fe.istruzioneer.gov.it/category/notizie-in-evidenza/",
+"https://fe.istruzioneer.gov.it/tag/interpello-postocomune-infanzia/",
+"https://fe.istruzioneer.gov.it/tag/interpello-a021-secondariadisecondogrado/"
+],
+"provincia": "Ferrara",
+"avvisi": 26,
+"errore": null
+},
+"https://re.istruzioneer.gov.it/category/docenti/": {
+"grezzi": 66,
+"scartati": [
+"https://re.istruzioneer.gov.it/category/docenti/",
+"https://re.istruzioneer.gov.it/category/docenti/interpello/",
+"https://re.istruzioneer.gov.it/",
+"https://re.istruzioneer.gov.it/category/docenti/"
+],
+"provincia": "Reggio Emilia",
+"avvisi": 40,
+"errore": null
+},
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
 "grezzi": 45,
 "scartati": [
@@ -202,17 +226,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://re.istruzioneer.gov.it/category/docenti/": {
-"grezzi": 73,
-"scartati": [
-"https://re.istruzioneer.gov.it/category/docenti/",
-"https://re.istruzioneer.gov.it/category/docenti/interpello/",
-"https://re.istruzioneer.gov.it/",
-"https://re.istruzioneer.gov.it/category/docenti/"
-],
-"provincia": "Reggio Emilia",
-"avvisi": 42,
-"errore": null
+"https://www.uspbenevento.it/uat/category/interpelli-e-varie/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Benevento",
+"avvisi": 0,
+"errore": "HTTP 403"
 },
 "http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm": {
 "grezzi": 47,
@@ -232,25 +251,6 @@
 "provincia": "Campobasso",
 "avvisi": 0,
 "errore": null
-},
-"https://fe.istruzioneer.gov.it/category/assunzioni-e-concorsi/interpelli_docenti/": {
-"grezzi": 73,
-"scartati": [
-"https://fe.istruzioneer.gov.it/category/interpelli_docenti/",
-"https://fe.istruzioneer.gov.it/category/notizie-in-evidenza/",
-"https://fe.istruzioneer.gov.it/tag/interpello-postocomune-infanzia/",
-"https://fe.istruzioneer.gov.it/tag/interpello-a021-secondariadisecondogrado/"
-],
-"provincia": "Ferrara",
-"avvisi": 26,
-"errore": null
-},
-"https://www.uspbenevento.it/uat/category/interpelli-e-varie/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Benevento",
-"avvisi": 0,
-"errore": "HTTP 403"
 },
 "https://www.istruzioneimperia.gov.it/": {
 "grezzi": 0,
@@ -316,25 +316,6 @@
 "avvisi": 10,
 "errore": null
 },
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
-"grezzi": 39,
-"scartati": [
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/news/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin"
-],
-"provincia": "Ragusa",
-"avvisi": 15,
-"errore": null
-},
-"https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lecco",
-"avvisi": 0,
-"errore": null
-},
 "https://www.ustfoggia.it/": {
 "grezzi": 25,
 "scartati": [
@@ -346,15 +327,10 @@
 "avvisi": 22,
 "errore": null
 },
-"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
-"grezzi": 11,
-"scartati": [
-"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3136-interpello-classe-di-concorso-a026-matemati",
-"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3135-interpello-su-classi-di-concorso-a040-a020-",
-"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3134-interpello-cdc-a042-scienze-e-tecnologie-me",
-"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3132-procedura-di-interpello-per-selezione-perso"
-],
-"provincia": "Livorno",
+"https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": null
 },
@@ -368,6 +344,30 @@
 ],
 "provincia": "Fermo",
 "avvisi": 4,
+"errore": null
+},
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
+"grezzi": 39,
+"scartati": [
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/news/",
+"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin"
+],
+"provincia": "Ragusa",
+"avvisi": 15,
+"errore": null
+},
+"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
+"grezzi": 11,
+"scartati": [
+"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3136-interpello-classe-di-concorso-a026-matemati",
+"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3135-interpello-su-classi-di-concorso-a040-a020-",
+"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3134-interpello-cdc-a042-scienze-e-tecnologie-me",
+"https://www.ustli.it/usp_livorno/index.php/docenti/interpelli/3132-procedura-di-interpello-per-selezione-perso"
+],
+"provincia": "Livorno",
+"avvisi": 0,
 "errore": null
 }
 }
