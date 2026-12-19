@@ -6,13 +6,6 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://cremona.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://bergamo.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -24,6 +17,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecco",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://cremona.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cremona",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -51,19 +51,19 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pa.usr.sicilia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Palermo",
-"avvisi": 0,
-"errore": null
-},
 "https://varese.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti-2/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Varese",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://pa.usr.sicilia.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Palermo",
+"avvisi": 0,
+"errore": null
 },
 "https://cl-en.usr.sicilia.it/": {
 "grezzi": 18,
@@ -77,6 +77,13 @@
 "avvisi": 12,
 "errore": null
 },
+"https://www.hotels-ferrara.com/it/b19703/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Ferrara",
+"avvisi": 0,
+"errore": null
+},
 "http://www.uspss.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -84,11 +91,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.hotels-ferrara.com/it/b19703/": {
-"grezzi": 0,
+"https://tp.usr.sicilia.it/": {
+"grezzi": 6,
 "scartati": [],
-"provincia": "Ferrara",
-"avvisi": 0,
+"provincia": "Trapani",
+"avvisi": 6,
 "errore": null
 },
 "https://uspistruzione.fr.it/wp2/": {
@@ -103,13 +110,6 @@
 "avvisi": 10,
 "errore": null
 },
-"https://tp.usr.sicilia.it/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Trapani",
-"avvisi": 6,
-"errore": null
-},
 "https://me.usr.sicilia.it/personale-scuola/interpelli/": {
 "grezzi": 31,
 "scartati": [
@@ -122,17 +122,22 @@
 "avvisi": 8,
 "errore": null
 },
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 31,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/"
+],
+"provincia": "Rovigo",
+"avvisi": 27,
+"errore": null
+},
 "https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Arezzo",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -150,17 +155,12 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 31,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/"
-],
-"provincia": "Rovigo",
-"avvisi": 27,
-"errore": null
+"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://fe.istruzioneer.gov.it/": {
 "grezzi": 67,
@@ -188,6 +188,15 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
+],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
 "https://www.atpromaistruzione.it/atp/tag/interpelli/": {
 "grezzi": 89,
 "scartati": [
@@ -199,22 +208,6 @@
 "provincia": "Roma",
 "avvisi": 15,
 "errore": null
-},
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
-],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 0,
-"errore": "HTTP 404"
 },
 "https://www.istruzionebrindisi.it/": {
 "grezzi": 35,
@@ -228,17 +221,24 @@
 "avvisi": 11,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/interpelli/": {
-"grezzi": 21,
+"https://www.istruzione.calabria.it/cosenza/category/interdoc/": {
+"grezzi": 10,
 "scartati": [
-"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
-"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
-"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
-"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
+"https://www.istruzione.calabria.it/cosenza/category/interdoc/",
+"https://www.istruzione.calabria.it/cosenza/ic-francavilla-interpello-posto-di-sostegno-scuola-primaria-24-ore-",
+"https://www.istruzione.calabria.it/cosenza/ic-castrolibero-interpello-posto-di-sostegno-scuola-primaria-24-ore",
+"https://www.istruzione.calabria.it/cosenza/ic-francavilla-interpello-posto-di-sostegno-scuola-primaria-24-ore-"
 ],
-"provincia": "Piacenza",
-"avvisi": 1,
+"provincia": "Cosenza",
+"avvisi": 5,
 "errore": null
+},
+"https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 0,
+"errore": "HTTP 404"
 },
 "https://www.usppotenza.it/": {
 "grezzi": 0,
@@ -269,6 +269,18 @@
 ],
 "provincia": "Ragusa",
 "avvisi": 5,
+"errore": null
+},
+"https://pc.istruzioneer.gov.it/interpelli/": {
+"grezzi": 21,
+"scartati": [
+"http://twitter.com/share?text=INTERPELLO+PER+SUPPLENZA+BREVE+SC.+SECONDARIA+DI+1%C2%B0+GRADO+%26%238211%3B+CLA",
+"https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F11%2F16%2Fi",
+"https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ficcastellarquato.edu.it%2F2026%2F10%2F24%2Finterpel",
+"http://twitter.com/share?text=Interpello+posto+di+sostegno+scuola+primaria&url=https%3A%2F%2Ficcastellarquato."
+],
+"provincia": "Piacenza",
+"avvisi": 1,
 "errore": null
 },
 "https://www.istruzionesavona.gov.it/": {
@@ -308,13 +320,6 @@
 "provincia": "Pistoia",
 "avvisi": 66,
 "errore": null
-},
-"https://www.istruzione.calabria.it/cosenza/category/interdoc/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cosenza",
-"avvisi": 0,
-"errore": "ConnectTimeout"
 },
 "https://www.ust.fi.it/mese/interpelli/": {
 "grezzi": 34,
