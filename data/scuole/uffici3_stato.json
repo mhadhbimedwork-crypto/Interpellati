@@ -6,13 +6,6 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lodi",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://interpelloweb.it/interpelli-supplenze/": {
 "grezzi": 2,
 "scartati": [],
@@ -20,12 +13,12 @@
 "avvisi": 2,
 "errore": null
 },
-"https://pr.istruzioneer.gov.it/feed/": {
+"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Parma",
+"provincia": "Lodi",
 "avvisi": 0,
-"errore": null
+"errore": "SSLError"
 },
 "http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
 "grezzi": 0,
@@ -33,6 +26,13 @@
 "provincia": "Lucca",
 "avvisi": 0,
 "errore": "HTTP 404"
+},
+"https://pr.istruzioneer.gov.it/feed/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Parma",
+"avvisi": 0,
+"errore": null
 },
 "https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -74,13 +74,6 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://www.csanuoro.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Nuoro",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
 "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
 "grezzi": 2,
 "scartati": [
@@ -90,6 +83,13 @@
 "provincia": "Venezia",
 "avvisi": 0,
 "errore": null
+},
+"https://www.csanuoro.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Nuoro",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzione.umbria.it/feed/": {
 "grezzi": 0,
@@ -173,20 +173,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.ufficioscolasticogrosseto.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Grosseto",
-"avvisi": 0,
-"errore": null
-},
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 0,
-"errore": "ReadTimeout"
-},
 "https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
 "grezzi": 22,
 "scartati": [
@@ -199,12 +185,12 @@
 "avvisi": 6,
 "errore": null
 },
-"https://www.uspcagliari.it/": {
+"https://www.ufficioscolasticogrosseto.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Cagliari",
+"provincia": "Grosseto",
 "avvisi": 0,
-"errore": "HTTP 403"
+"errore": null
 },
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
 "grezzi": 96,
@@ -217,6 +203,20 @@
 "provincia": "Padova",
 "avvisi": 78,
 "errore": null
+},
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 6,
+"errore": null
+},
+"https://www.uspcagliari.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cagliari",
+"avvisi": 0,
+"errore": "HTTP 403"
 },
 "https://www.usr.sicilia.it/feed/": {
 "grezzi": 1,
@@ -270,25 +270,6 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.mim.gov.it/web/campobasso/interpelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
-"https://www.uspascolipiceno.it/wordpress/": {
-"grezzi": 8,
-"scartati": [
-"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
-"https://www.uspascolipiceno.it/wordpress/tag/interpelli-dsga/",
-"https://www.uspascolipiceno.it/wordpress/category/disponibilita/",
-"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/"
-],
-"provincia": "Ascoli Piceno",
-"avvisi": 3,
-"errore": null
-},
 "https://www.ustfoggia.it/": {
 "grezzi": 25,
 "scartati": [
@@ -310,6 +291,25 @@
 ],
 "provincia": "Massa-Carrara",
 "avvisi": 3,
+"errore": null
+},
+"https://www.mim.gov.it/web/campobasso/interpelli/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Campobasso",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uspascolipiceno.it/wordpress/": {
+"grezzi": 8,
+"scartati": [
+"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
+"https://www.uspascolipiceno.it/wordpress/tag/interpelli-dsga/",
+"https://www.uspascolipiceno.it/wordpress/category/disponibilita/",
+"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/"
+],
+"provincia": "Ascoli Piceno",
+"avvisi": 4,
 "errore": null
 },
 "https://www.mim.gov.it/web/bergamo/": {
