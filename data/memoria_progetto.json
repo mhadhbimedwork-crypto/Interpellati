@@ -4509,15 +4509,119 @@
 "rosso": 32
 }
 }
+},
+{
+"data": "2026-12-19",
+"scuole": 7780,
+"verdi": 7216,
+"arancioni": 44,
+"rossi": 520,
+"percentuale_verdi": 92.8,
+"per_regione": {
+"Abruzzo": {
+"verde": 196,
+"arancione": 1,
+"rosso": 13
+},
+"Basilicata": {
+"verde": 83,
+"arancione": 4,
+"rosso": 7
+},
+"Calabria": {
+"verde": 278,
+"arancione": 3,
+"rosso": 38
+},
+"Campania": {
+"verde": 816,
+"arancione": 8,
+"rosso": 47
+},
+"Emilia-Romagna": {
+"verde": 418,
+"arancione": 1,
+"rosso": 53
+},
+"Friuli Venezia Giulia": {
+"verde": 153,
+"arancione": 0,
+"rosso": 9
+},
+"Lazio": {
+"verde": 665,
+"arancione": 3,
+"rosso": 46
+},
+"Liguria": {
+"verde": 168,
+"arancione": 0,
+"rosso": 10
+},
+"Lombardia": {
+"verde": 1057,
+"arancione": 6,
+"rosso": 67
+},
+"Marche": {
+"verde": 150,
+"arancione": 0,
+"rosso": 25
+},
+"Molise": {
+"verde": 58,
+"arancione": 0,
+"rosso": 2
+},
+"Piemonte": {
+"verde": 506,
+"arancione": 0,
+"rosso": 22
+},
+"Puglia": {
+"verde": 539,
+"arancione": 13,
+"rosso": 33
+},
+"Sardegna": {
+"verde": 228,
+"arancione": 0,
+"rosso": 13
+},
+"Sicilia": {
+"verde": 684,
+"arancione": 2,
+"rosso": 47
+},
+"Toscana": {
+"verde": 439,
+"arancione": 1,
+"rosso": 31
+},
+"Trentino-Alto Adige": {
+"verde": 74,
+"arancione": 2,
+"rosso": 1
+},
+"Umbria": {
+"verde": 132,
+"arancione": 0,
+"rosso": 19
+},
+"Valle d'Aosta": {
+"verde": 26,
+"arancione": 0,
+"rosso": 5
+},
+"Veneto": {
+"verde": 546,
+"arancione": 0,
+"rosso": 32
+}
+}
 }
 ],
 "lezioni": [
-{
-"data": "2026-10-26",
-"tipo": "causa",
-"causa": "server condiviso che limita le richieste: lettura lenta in corso",
-"scuole": 881
-},
 {
 "data": "2026-10-26",
 "tipo": "causa",
@@ -10179,6 +10283,156 @@
 "nome": "EDOLO CAP.",
 "ora": "arancione",
 "motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+}
+]
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "dominio inesistente",
+"scuole": 305
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "nessun sito indicato nell'anagrafica del Ministero",
+"scuole": 108
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "irraggiungibile da 30 giorni",
+"scuole": 92
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "errore recente",
+"scuole": 44
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "il robots.txt del sito non consente il bot",
+"scuole": 9
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "irraggiungibile da 17 giorni",
+"scuole": 1
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "irraggiungibile da 24 giorni",
+"scuole": 1
+},
+{
+"data": "2026-12-19",
+"tipo": "causa",
+"causa": "irraggiungibile da 10 giorni",
+"scuole": 1
+},
+{
+"data": "2026-12-19",
+"tipo": "recuperate",
+"scuole": 25,
+"esempi": [
+{
+"codice": "TPIC83700X",
+"nome": "I. C. \"D.ALIGHIERI\" VALDERICE",
+"prima": "arancione"
+},
+{
+"codice": "CTIC8BA00A",
+"nome": "I.C. GIOVANNI PAOLO II",
+"prima": "arancione"
+},
+{
+"codice": "CTIC83400C",
+"nome": "IC FEDERICO II DI SVEVIA",
+"prima": "arancione"
+},
+{
+"codice": "PGEE041007",
+"nome": "D.D.1 CIRC MARSCIANO IVNOVEMBRE",
+"prima": "rosso"
+},
+{
+"codice": "RMIC8EA00R",
+"nome": "LUIGI SETTEMBRINI",
+"prima": "arancione"
+},
+{
+"codice": "BSIC81900A",
+"nome": "IC F.TONOLINI BRENO",
+"prima": "arancione"
+},
+{
+"codice": "BSIC87100B",
+"nome": "L.EINAUDI - SALE MARASINO",
+"prima": "arancione"
+},
+{
+"codice": "ALIS01300R",
+"nome": "LEARDI",
+"prima": "arancione"
+}
+]
+},
+{
+"data": "2026-12-19",
+"tipo": "peggiorate",
+"scuole": 35,
+"esempi": [
+{
+"codice": "MEIC876009",
+"nome": "I.C. DI TORREGROTTA",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 403): si riprova ogni giorno"
+},
+{
+"codice": "MEIS03300G",
+"nome": "I.I.S.S. \"PUGLIATTI \" TAORMINA",
+"ora": "arancione",
+"motivo": "errore recente (ReadTimeout): si riprova ogni giorno"
+},
+{
+"codice": "RMIC8BX00R",
+"nome": "IC M.CALDERINI-G.TUCCIMEI",
+"ora": "arancione",
+"motivo": "errore recente (SSLError): si riprova ogni giorno"
+},
+{
+"codice": "CRIC80100E",
+"nome": "IC CASALMAGGIORE \"DIOTTI\"",
+"ora": "arancione",
+"motivo": "errore recente (SSLError): si riprova ogni giorno"
+},
+{
+"codice": "COIS00200B",
+"nome": "I.I.S. JEAN MONNET",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 500): si riprova ogni giorno"
+},
+{
+"codice": "MIIC88800V",
+"nome": "IC BUONARROTI",
+"ora": "arancione",
+"motivo": "errore recente (SSLError): si riprova ogni giorno"
+},
+{
+"codice": "CZIC87400G",
+"nome": "IC L.T PERRI-PITAGORA-D MILANI",
+"ora": "arancione",
+"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+},
+{
+"codice": "BATD13000T",
+"nome": "I.T.E.T. \"LENOCI - EUCLIDE\"",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 403): si riprova ogni giorno"
 }
 ]
 }
