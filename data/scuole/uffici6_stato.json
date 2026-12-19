@@ -1,17 +1,17 @@
 {
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Perugia",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "https://lnx.csaoristano.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Oristano",
 "avvisi": 0,
 "errore": "ConnectionError"
+},
+"https://monza.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Monza e Brianza",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://como.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -27,12 +27,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://monza.istruzionelombardia.gov.it/": {
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Monza e Brianza",
+"provincia": "Perugia",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "HTTP 404"
 },
 "https://rn.istruzioneer.gov.it/category/personale-docente/interpelli_docenti/": {
 "grezzi": 0,
@@ -48,18 +48,11 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"http://www.usppesarourbino.it/": {
-"grezzi": 0,
+"https://pc.istruzioneer.gov.it/": {
+"grezzi": 1,
 "scartati": [],
-"provincia": "Pesaro e Urbino",
-"avvisi": 0,
-"errore": null
-},
-"https://www.atpromaistruzione.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Roma",
-"avvisi": 0,
+"provincia": "Piacenza",
+"avvisi": 1,
 "errore": null
 },
 "https://sr.usr.sicilia.it/tag/interpelli/": {
@@ -71,10 +64,24 @@
 "avvisi": 1,
 "errore": null
 },
+"http://www.usppesarourbino.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pesaro e Urbino",
+"avvisi": 0,
+"errore": null
+},
 "https://www.csateramo.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Teramo",
+"avvisi": 0,
+"errore": null
+},
+"https://www.atpromaistruzione.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Roma",
 "avvisi": 0,
 "errore": null
 },
@@ -86,13 +93,6 @@
 ],
 "provincia": "Messina",
 "avvisi": 10,
-"errore": null
-},
-"https://pc.istruzioneer.gov.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Piacenza",
-"avvisi": 1,
 "errore": null
 },
 "https://www.istruzione.calabria.it/": {
@@ -158,15 +158,6 @@
 "avvisi": 12,
 "errore": null
 },
-"https://belluno.istruzioneveneto.gov.it/": {
-"grezzi": 7,
-"scartati": [
-"https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/interpelli/avvisi-finalizzati-al-reclutamento"
-],
-"provincia": "Belluno",
-"avvisi": 6,
-"errore": null
-},
 "https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
 "grezzi": 0,
 "scartati": [],
@@ -181,23 +172,20 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://belluno.istruzioneveneto.gov.it/": {
+"grezzi": 7,
+"scartati": [
+"https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/interpelli/avvisi-finalizzati-al-reclutamento"
+],
+"provincia": "Belluno",
+"avvisi": 6,
+"errore": null
+},
 "https://www.usp-rieti.it/feed/": {
 "grezzi": 1,
 "scartati": [],
 "provincia": "Rieti",
 "avvisi": 1,
-"errore": null
-},
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
-"grezzi": 48,
-"scartati": [
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/",
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/nazionale/",
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/",
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/nazionale/"
-],
-"provincia": "Agrigento",
-"avvisi": 14,
 "errore": null
 },
 "https://ustlucca.it/": {
@@ -212,18 +200,23 @@
 "avvisi": 26,
 "errore": null
 },
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
+"grezzi": 48,
+"scartati": [
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/",
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/nazionale/",
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/",
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/nazionale/"
+],
+"provincia": "Agrigento",
+"avvisi": 14,
+"errore": null
+},
 "https://www.usplecce.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecce",
 "avvisi": 0,
-"errore": null
-},
-"https://www.mim.gov.it/web/brescia/": {
-"grezzi": 36,
-"scartati": [],
-"provincia": "Brescia",
-"avvisi": 36,
 "errore": null
 },
 "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
@@ -243,6 +236,13 @@
 ],
 "provincia": "Barletta-Andria-Trani",
 "avvisi": 12,
+"errore": null
+},
+"https://www.mim.gov.it/web/brescia/": {
+"grezzi": 36,
+"scartati": [],
+"provincia": "Brescia",
+"avvisi": 36,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
@@ -294,10 +294,10 @@
 "errore": null
 },
 "https://www.mim.gov.it/web/como/interpelli-ricerca-supplenti/": {
-"grezzi": 24,
+"grezzi": 30,
 "scartati": [],
 "provincia": "Como",
-"avvisi": 24,
+"avvisi": 30,
 "errore": null
 },
 "https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
@@ -320,10 +320,10 @@
 "errore": null
 },
 "https://www.usptaranto.it/": {
-"grezzi": 16,
+"grezzi": 15,
 "scartati": [],
 "provincia": "Taranto",
-"avvisi": 16,
+"avvisi": 15,
 "errore": null
 }
 }
