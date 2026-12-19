@@ -13,17 +13,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://milano.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Milano",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://lodi.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lodi",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://milano.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Milano",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -48,6 +48,18 @@
 "avvisi": 3,
 "errore": null
 },
+"https://ct.usr.sicilia.it/": {
+"grezzi": 6,
+"scartati": [
+"https://ct.usr.sicilia.it/wp-content/uploads/Interpello-posto-ADAA-presso-VESPUCCI-–-CAPUANA-–-PIRANDELLO.zip",
+"https://ct.usr.sicilia.it/wp-content/uploads/timbro_ERRATA-CORRIGE-Interpello-ADEE-primaria-sostegno-n.-2-post",
+"https://ct.usr.sicilia.it/wp-content/uploads/Interpello-copertura-posto-ADAA-IC-A.-MALERBA.zip",
+"https://ct.usr.sicilia.it/wp-content/uploads/Interpello-per-la-copertura-di-N.-1-posto-Sostegno-Scuola-Primari"
+],
+"provincia": "Catania",
+"avvisi": 0,
+"errore": null
+},
 "https://pr.istruzioneer.gov.it/": {
 "grezzi": 7,
 "scartati": [
@@ -67,47 +79,11 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://ct.usr.sicilia.it/": {
-"grezzi": 6,
-"scartati": [
-"https://ct.usr.sicilia.it/wp-content/uploads/Interpello-posto-ADAA-presso-VESPUCCI-–-CAPUANA-–-PIRANDELLO.zip",
-"https://ct.usr.sicilia.it/wp-content/uploads/timbro_ERRATA-CORRIGE-Interpello-ADEE-primaria-sostegno-n.-2-post",
-"https://ct.usr.sicilia.it/wp-content/uploads/Interpello-copertura-posto-ADAA-IC-A.-MALERBA.zip",
-"https://ct.usr.sicilia.it/wp-content/uploads/Interpello-per-la-copertura-di-N.-1-posto-Sostegno-Scuola-Primari"
-],
-"provincia": "Catania",
-"avvisi": 0,
-"errore": null
-},
 "https://www.csaimperia.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Imperia",
 "avvisi": 0,
-"errore": null
-},
-"https://venezia.istruzioneveneto.gov.it/": {
-"grezzi": 4,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
-"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-"https://venezia.istruzioneveneto.gov.it/20261210_34724/",
-"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
-],
-"provincia": "Venezia",
-"avvisi": 0,
-"errore": null
-},
-"http://www.ustlucca.it/": {
-"grezzi": 35,
-"scartati": [
-"https://ustlucca.it/category/docenti/",
-"https://ustlucca.it/category/interpelli/",
-"https://ustlucca.it/category/notizie/",
-"https://ustlucca.it/category/notizie-in-primo-piano/"
-],
-"provincia": "Lucca",
-"avvisi": 26,
 "errore": null
 },
 "https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
@@ -122,6 +98,18 @@
 "avvisi": 11,
 "errore": null
 },
+"http://www.ustlucca.it/": {
+"grezzi": 35,
+"scartati": [
+"https://ustlucca.it/category/docenti/",
+"https://ustlucca.it/category/interpelli/",
+"https://ustlucca.it/category/notizie/",
+"https://ustlucca.it/category/notizie-in-primo-piano/"
+],
+"provincia": "Lucca",
+"avvisi": 26,
+"errore": null
+},
 "https://padova.istruzioneveneto.gov.it/": {
 "grezzi": 41,
 "scartati": [],
@@ -133,6 +121,18 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Piacenza",
+"avvisi": 0,
+"errore": null
+},
+"https://venezia.istruzioneveneto.gov.it/": {
+"grezzi": 4,
+"scartati": [
+"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
+"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
+"https://venezia.istruzioneveneto.gov.it/20261210_34724/",
+"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
+],
+"provincia": "Venezia",
 "avvisi": 0,
 "errore": null
 },
@@ -164,29 +164,10 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzione.calabria.it/vibovalentia/": {
-"grezzi": 20,
-"scartati": [
-"https://www.istruzione.calabria.it/vibovalentia/category/ccn/",
-"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
-"https://www.istruzione.calabria.it/vibovalentia/category/atti-di-notifica/",
-"https://www.istruzione.calabria.it/vibovalentia/category/ccn/"
-],
-"provincia": "Vibo Valentia",
-"avvisi": 7,
-"errore": null
-},
 "https://www.istruzionesavona.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Savona",
-"avvisi": 0,
-"errore": null
-},
-"https://www.provincia.bz.it/formazione-lingue/scuola-italiana/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bolzano",
 "avvisi": 0,
 "errore": null
 },
@@ -202,20 +183,27 @@
 "avvisi": 15,
 "errore": null
 },
-"https://fe.istruzioneer.gov.it/category/assunzioni-e-concorsi/interpelli_docenti/": {
-"grezzi": 67,
+"https://www.istruzione.calabria.it/vibovalentia/": {
+"grezzi": 20,
 "scartati": [
-"https://fe.istruzioneer.gov.it/category/interpelli_docenti/",
-"https://fe.istruzioneer.gov.it/category/notizie-in-evidenza/",
-"https://fe.istruzioneer.gov.it/tag/interpello-postocomune-infanzia/",
-"https://fe.istruzioneer.gov.it/tag/interpello-a021-secondariadisecondogrado/"
+"https://www.istruzione.calabria.it/vibovalentia/category/ccn/",
+"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
+"https://www.istruzione.calabria.it/vibovalentia/category/atti-di-notifica/",
+"https://www.istruzione.calabria.it/vibovalentia/category/ccn/"
 ],
-"provincia": "Ferrara",
-"avvisi": 24,
+"provincia": "Vibo Valentia",
+"avvisi": 7,
+"errore": null
+},
+"https://www.provincia.bz.it/formazione-lingue/scuola-italiana/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bolzano",
+"avvisi": 0,
 "errore": null
 },
 "https://re.istruzioneer.gov.it/category/docenti/": {
-"grezzi": 80,
+"grezzi": 73,
 "scartati": [
 "https://re.istruzioneer.gov.it/category/docenti/",
 "https://re.istruzioneer.gov.it/category/docenti/interpello/",
@@ -223,7 +211,7 @@
 "https://re.istruzioneer.gov.it/category/docenti/"
 ],
 "provincia": "Reggio Emilia",
-"avvisi": 45,
+"avvisi": 42,
 "errore": null
 },
 "http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm": {
@@ -243,6 +231,18 @@
 "scartati": [],
 "provincia": "Campobasso",
 "avvisi": 0,
+"errore": null
+},
+"https://fe.istruzioneer.gov.it/category/assunzioni-e-concorsi/interpelli_docenti/": {
+"grezzi": 73,
+"scartati": [
+"https://fe.istruzioneer.gov.it/category/interpelli_docenti/",
+"https://fe.istruzioneer.gov.it/category/notizie-in-evidenza/",
+"https://fe.istruzioneer.gov.it/tag/interpello-postocomune-infanzia/",
+"https://fe.istruzioneer.gov.it/tag/interpello-a021-secondariadisecondogrado/"
+],
+"provincia": "Ferrara",
+"avvisi": 26,
 "errore": null
 },
 "https://www.uspbenevento.it/uat/category/interpelli-e-varie/": {
@@ -292,18 +292,6 @@
 "avvisi": 23,
 "errore": null
 },
-"https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
-"grezzi": 20,
-"scartati": [
-"https://www.uat-napoli.it/category/docenti/",
-"https://www.uat-napoli.it/tag/interpelli-personale-docente/",
-"https://www.uat-napoli.it/tag/avvisi/",
-"https://www.uat-napoli.it/interpello-finalizzato-al-reclutamento-di-n-1-docente-specializzato-sul-sostegno-pri"
-],
-"provincia": "Napoli",
-"avvisi": 10,
-"errore": null
-},
 "https://www.uspsi.it/": {
 "grezzi": 128,
 "scartati": [
@@ -316,15 +304,16 @@
 "avvisi": 64,
 "errore": null
 },
-"https://www.ustfoggia.it/": {
-"grezzi": 25,
+"https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
+"grezzi": 20,
 "scartati": [
-"https://www.ustfoggia.it/category/albo-pretorio/",
-"https://www.ustfoggia.it/category/news/",
-"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
+"https://www.uat-napoli.it/category/docenti/",
+"https://www.uat-napoli.it/tag/interpelli-personale-docente/",
+"https://www.uat-napoli.it/tag/avvisi/",
+"https://www.uat-napoli.it/interpello-finalizzato-al-reclutamento-di-n-1-docente-specializzato-sul-sostegno-pri"
 ],
-"provincia": "Foggia",
-"avvisi": 22,
+"provincia": "Napoli",
+"avvisi": 10,
 "errore": null
 },
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
@@ -339,23 +328,22 @@
 "avvisi": 15,
 "errore": null
 },
-"https://www.uspascolipiceno.it/": {
-"grezzi": 8,
-"scartati": [
-"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
-"https://www.uspascolipiceno.it/wordpress/tag/interpelli-dsga/",
-"https://www.uspascolipiceno.it/wordpress/category/disponibilita/",
-"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/"
-],
-"provincia": "Fermo",
-"avvisi": 4,
-"errore": null
-},
 "https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecco",
 "avvisi": 0,
+"errore": null
+},
+"https://www.ustfoggia.it/": {
+"grezzi": 25,
+"scartati": [
+"https://www.ustfoggia.it/category/albo-pretorio/",
+"https://www.ustfoggia.it/category/news/",
+"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
+],
+"provincia": "Foggia",
+"avvisi": 22,
 "errore": null
 },
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
@@ -368,6 +356,18 @@
 ],
 "provincia": "Livorno",
 "avvisi": 0,
+"errore": null
+},
+"https://www.uspascolipiceno.it/": {
+"grezzi": 9,
+"scartati": [
+"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
+"https://www.uspascolipiceno.it/wordpress/tag/interpelli-dsga/",
+"https://www.uspascolipiceno.it/wordpress/category/disponibilita/",
+"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/"
+],
+"provincia": "Fermo",
+"avvisi": 4,
 "errore": null
 }
 }
