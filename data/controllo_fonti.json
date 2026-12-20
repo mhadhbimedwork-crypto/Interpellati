@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T20:07:32+01:00",
+ "aggiornato": "2026-12-20T20:48:48+01:00",
  "stato": "attenzione",
  "canarini": [
   {
@@ -259,21 +259,16 @@
    "gravita": "attenzione",
    "tipo": "siti scuole in calo",
    "area": "nordest_report",
-   "motivo": "letti 48.4% (prima fino a 65.3%)"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "siti scuole in calo",
-   "area": "prioritaB_report",
-   "motivo": "letti 70.6% (prima fino a 76.7%)"
+   "motivo": "letti 50.0% (prima fino a 65.3%)"
   }
  ],
  "blocchi_uffici_oggi": {
-  "non risponde": 14,
+  "non risponde": 16,
   "certificato": 26,
   "robots": 38,
   "vietato 403": 6,
-  "pagina sparita 404": 11
+  "pagina sparita 404": 11,
+  "troppe richieste": 1
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
