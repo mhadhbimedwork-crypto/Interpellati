@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T10:54:18+01:00",
+ "aggiornato": "2026-12-20T11:35:32+01:00",
  "stato": "attenzione",
  "canarini": [
   {
@@ -216,8 +216,8 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
-   "url": "https://www.istruzionechietipescara.it/",
-   "provincia": "Chieti",
+   "url": "https://www.usplatina.it/wp/",
+   "provincia": "Latina",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   },
   {
@@ -231,6 +231,13 @@
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
    "url": "https://www.istruzionechietipescara.it/",
+   "provincia": "Chieti",
+   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "formato cambiato?",
+   "url": "https://www.istruzionechietipescara.it/",
    "provincia": "Pescara",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   },
@@ -244,24 +251,18 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
-   "url": "https://www.usplatina.it/wp/",
-   "provincia": "Latina",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "formato cambiato?",
    "url": "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/",
    "provincia": "Pescara",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   }
  ],
  "blocchi_uffici_oggi": {
+  "non risponde": 15,
   "certificato": 26,
-  "non risponde": 14,
   "robots": 38,
   "vietato 403": 6,
-  "pagina sparita 404": 11
+  "pagina sparita 404": 11,
+  "troppe richieste": 1
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
