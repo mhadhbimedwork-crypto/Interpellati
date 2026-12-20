@@ -1,4 +1,11 @@
 {
+"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Frosinone",
+"avvisi": 0,
+"errore": "ConnectionError"
+},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -6,10 +13,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
+"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Bergamo",
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -20,24 +27,17 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
+"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Frosinone",
+"provincia": "Bergamo",
 "avvisi": 0,
-"errore": "ConnectionError"
+"errore": "SSLError"
 },
 "https://milano.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Milano",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lecco",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -63,6 +63,18 @@
 ],
 "provincia": "Reggio Emilia",
 "avvisi": 12,
+"errore": null
+},
+"https://uspistruzione.fr.it/wp2/": {
+"grezzi": 15,
+"scartati": [
+"https://www.uspistruzione.fr.it/wp2/category/albo",
+"https://www.uspistruzione.fr.it/wp2/category/comunicazioni",
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie",
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale"
+],
+"provincia": "Frosinone",
+"avvisi": 10,
 "errore": null
 },
 "https://pr.istruzioneer.gov.it/": {
@@ -96,24 +108,57 @@
 "avvisi": 0,
 "errore": null
 },
-"https://uspistruzione.fr.it/wp2/": {
-"grezzi": 15,
-"scartati": [
-"https://www.uspistruzione.fr.it/wp2/category/albo",
-"https://www.uspistruzione.fr.it/wp2/category/comunicazioni",
-"https://www.uspistruzione.fr.it/wp2/category/graduatorie",
-"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale"
-],
-"provincia": "Frosinone",
-"avvisi": 10,
-"errore": null
-},
 "https://tp.usr.sicilia.it/": {
 "grezzi": 5,
 "scartati": [],
 "provincia": "Trapani",
 "avvisi": 5,
 "errore": null
+},
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
+"grezzi": 16,
+"scartati": [
+"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
+"https://cl-en.usr.sicilia.it/category/news/",
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/"
+],
+"provincia": "Caltanissetta",
+"avvisi": 7,
+"errore": null
+},
+"https://padova.istruzioneveneto.gov.it/": {
+"grezzi": 37,
+"scartati": [],
+"provincia": "Padova",
+"avvisi": 37,
+"errore": null
+},
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 67,
+"scartati": [
+"https://fe.istruzioneer.gov.it/tag/a041/",
+"https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
+],
+"provincia": "Ferrara",
+"avvisi": 32,
+"errore": null
+},
+"https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Arezzo",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/torino/interpelli-supplenze/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Torino",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://rovigo.istruzioneveneto.gov.it/": {
 "grezzi": 31,
@@ -126,13 +171,6 @@
 "provincia": "Rovigo",
 "avvisi": 27,
 "errore": null
-},
-"https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Arezzo",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
 "grezzi": 0,
@@ -148,44 +186,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/torino/interpelli-supplenze/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Torino",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 37,
-"scartati": [],
-"provincia": "Padova",
-"avvisi": 37,
-"errore": null
-},
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
-"grezzi": 16,
-"scartati": [
-"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
-"https://cl-en.usr.sicilia.it/category/news/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/"
-],
-"provincia": "Caltanissetta",
-"avvisi": 7,
-"errore": null
-},
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 53,
-"scartati": [
-"https://fe.istruzioneer.gov.it/tag/a041/",
-"https://fe.istruzioneer.gov.it/tag/personale-docente-scuola-infanzia-e-primaria/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/category/interpelli_docenti/"
-],
-"provincia": "Ferrara",
-"avvisi": 22,
-"errore": null
-},
 "https://www.toscana-istruzione.it/atpisa/category/news/": {
 "grezzi": 0,
 "scartati": [],
@@ -193,16 +193,13 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://www.atpromaistruzione.it/atp/tag/interpelli/": {
-"grezzi": 86,
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 1,
 "scartati": [
-"https://www.atpromaistruzione.it/atp/tag/interpelli/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/tag/aaaa/",
-"https://www.atpromaistruzione.it/atp/tag/adaa/"
+"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
 ],
-"provincia": "Roma",
-"avvisi": 13,
+"provincia": "Vicenza",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionematera.it/": {
@@ -219,24 +216,15 @@
 "avvisi": 1,
 "errore": null
 },
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 1,
+"https://www.atpromaistruzione.it/atp/tag/interpelli/": {
+"grezzi": 86,
 "scartati": [
-"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
+"https://www.atpromaistruzione.it/atp/tag/interpelli/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/tag/aaaa/",
+"https://www.atpromaistruzione.it/atp/tag/adaa/"
 ],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionebrindisi.it/": {
-"grezzi": 35,
-"scartati": [
-"https://www.istruzionebrindisi.it/category/pubblicazioni-allalbo-ufficio-viii/",
-"https://www.istruzionebrindisi.it/category/avvisi/",
-"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
-"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa"
-],
-"provincia": "Brindisi",
+"provincia": "Roma",
 "avvisi": 13,
 "errore": null
 },
@@ -280,6 +268,18 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzionebrindisi.it/": {
+"grezzi": 35,
+"scartati": [
+"https://www.istruzionebrindisi.it/category/pubblicazioni-allalbo-ufficio-viii/",
+"https://www.istruzionebrindisi.it/category/avvisi/",
+"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
+"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa"
+],
+"provincia": "Brindisi",
+"avvisi": 13,
+"errore": null
+},
 "https://www.uspbari.it/": {
 "grezzi": 63,
 "scartati": [
@@ -304,19 +304,19 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pordenone",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti/": {
 "grezzi": 58,
 "scartati": [],
 "provincia": "Brescia",
 "avvisi": 58,
 "errore": null
+},
+"https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pordenone",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti": {
 "grezzi": 16,
