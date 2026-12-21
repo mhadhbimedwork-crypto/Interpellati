@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-08T16:33:10+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
     "quando": "2026-12-09T00:33:00+01:00",
     "stato": "ok",
     "problema": "",
@@ -329,6 +321,15 @@
     "azione": "Filtro in scan_html e pulisci_link con prova; scansione rilanciata: 0 elenchi in archivio. Canarini col codice nuovo (17:23): ok, solo Venezia nota (ufficio non aggiorna)",
     "pr": 97,
     "merge": true,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-22T00:45:00+01:00",
+    "stato": "ok",
+    "problema": "UST Milano (MIM), UST Lucca, USR Sicilia 'mute' dal 17/12; Venezia canarino info; molti uffici con robots.txt (rispettato)",
+    "azione": "Diagnosi profonda su Milano: lettore estrae 198 avvisi, ultimi del 17/12 = nessuna nuova pubblicazione (pausa pre-festivita'), formato invariato. Lucca/Sicilia stesso quadro (ultimo trovato 17/12; calo anche per rimozione falsi avvisi di categoria PR 97). Nessuna modifica al codice. Nota minore: in diagnosi Milano un link di categoria 'Interpelli ricerca supplenti' (con p_p_id=...navigator) risulta ancora letto come avviso",
+    "pr": null,
+    "merge": false,
     "serve_all_utente": ""
   }
 ]
