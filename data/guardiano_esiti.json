@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-08T08:33:06+01:00",
-    "stato": "ok",
-    "problema": "",
-    "azione": "Tutto ok, nessuna azione",
-    "pr": null,
-    "serve_all_utente": ""
-  },
-  {
     "quando": "2026-12-08T16:33:10+01:00",
     "stato": "ok",
     "problema": "",
@@ -327,6 +319,15 @@
     "problema": "Canarino scuolainterpelli.it 'irraggiungibile' di lunedi' mattina (falso allarme)",
     "azione": "Il canarino risaliva solo 3 giorni (oggi/sab/dom = 404): ora risale fino a 10. Dopo il rilancio: ok, 68 avvisi",
     "pr": 95,
+    "merge": true,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-21T17:21:58+01:00",
+    "stato": "risolto",
+    "problema": "Falsi avvisi: pagine di categoria/tag salvate come interpelli (411 su 7921: ATP Roma, UST Foggia, Frosinone, Lucca). Foggia 'muta' non guasta (pausa; avviso di oggi preso col giro rilanciato)",
+    "azione": "Filtro in scan_html e pulisci_link con prova; scansione rilanciata: 0 elenchi in archivio. Canarini col codice nuovo: Sentinella rilanciata, esito ancora in attesa",
+    "pr": 97,
     "merge": true,
     "serve_all_utente": ""
   }
