@@ -27,6 +27,13 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://istruzione.umbria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Perugia",
+"avvisi": 0,
+"errore": null
+},
 "https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
@@ -35,37 +42,16 @@
 "errore": "SSLError"
 },
 "https://rn.istruzioneer.gov.it/": {
-"grezzi": 10,
+"grezzi": 11,
 "scartati": [
+"https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-person",
 "https://rn.istruzioneer.gov.it/category/personale-docente/interpelli-docenti-2026-2027/",
-"https://rn.istruzioneer.gov.it/category/personale-docente/",
 "https://rn.istruzioneer.gov.it/category/personale-docente/secondaria-secondo-grado/",
 "https://rn.istruzioneer.gov.it/category/personale-docente/primaria/"
 ],
 "provincia": "Rimini",
-"avvisi": 6,
+"avvisi": 7,
 "errore": null
-},
-"https://istruzione.umbria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Perugia",
-"avvisi": 0,
-"errore": null
-},
-"https://lnx.csalatina.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 0,
-"errore": null
-},
-"https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": "ConnectionError"
 },
 "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
 "grezzi": 1,
@@ -76,23 +62,22 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzione.calabria.it/": {
+"https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Catanzaro",
+"provincia": "Verona",
 "avvisi": 0,
-"errore": null
+"errore": "ConnectionError"
 },
 "https://mo.istruzioneer.gov.it/": {
-"grezzi": 44,
+"grezzi": 26,
 "scartati": [
 "https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/",
 "https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/category/docenti-infanzia-e-primaria/"
+"https://mo.istruzioneer.gov.it/"
 ],
 "provincia": "Modena",
-"avvisi": 22,
+"avvisi": 23,
 "errore": null
 },
 "https://ag.usr.sicilia.it/": {
@@ -111,6 +96,20 @@
 "scartati": [],
 "provincia": null,
 "avvisi": 0,
+"errore": null
+},
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Catanzaro",
+"avvisi": 0,
+"errore": null
+},
+"https://treviso.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Treviso",
+"avvisi": 1,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/": {
@@ -148,25 +147,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://treviso.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Treviso",
-"avvisi": 1,
-"errore": null
-},
-"https://cl-en.usr.sicilia.it/interpelli-provinciali/": {
-"grezzi": 34,
-"scartati": [
-"https://twitter.com/home?status=Interpello per il conferimento di una supplenza su posto di Assistente Tecnico",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
-"https://cl-en.usr.sicilia.it/category/news/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-ata/reclutamento-ata/"
-],
-"provincia": null,
-"avvisi": 6,
-"errore": null
-},
 "https://ct.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
 "grezzi": 1,
 "scartati": [
@@ -176,16 +156,28 @@
 "avvisi": 0,
 "errore": null
 },
+"https://cl-en.usr.sicilia.it/interpelli-provinciali/": {
+"grezzi": 32,
+"scartati": [
+"https://twitter.com/home?status=Interpello per il conferimento di una supplenza su posto di Assistente Tecnico",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-ata/reclutamento-ata/",
+"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
+],
+"provincia": null,
+"avvisi": 6,
+"errore": null
+},
 "https://bo.istruzioneer.gov.it/tag/interpello/": {
-"grezzi": 22,
+"grezzi": 13,
 "scartati": [
 "https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/category/infanzia/",
 "https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/category/contratti-a-tempo-determinato/"
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/"
 ],
 "provincia": "Bologna",
-"avvisi": 2,
+"avvisi": 3,
 "errore": null
 },
 "https://www.regione.vda.it/istruzione/": {
@@ -194,6 +186,13 @@
 "provincia": "Aosta",
 "avvisi": 0,
 "errore": null
+},
+"https://lnx.csalatina.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
+"avvisi": 0,
+"errore": "ReadTimeout"
 },
 "https://www.mim.gov.it/web/sondrio/": {
 "grezzi": 7,
@@ -207,22 +206,15 @@
 "avvisi": 1,
 "errore": null
 },
-"http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
+"https://www.usplatina.it/wp/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Macerata",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
-"https://www.istruzionechietipescara.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Chieti",
+"provincia": "Latina",
 "avvisi": 0,
 "errore": null
 },
 "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni": {
-"grezzi": 18,
+"grezzi": 11,
 "scartati": [
 "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
 "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni",
@@ -230,8 +222,15 @@
 "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni"
 ],
 "provincia": "Grosseto",
-"avvisi": 12,
+"avvisi": 6,
 "errore": null
+},
+"http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Macerata",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.usp-rieti.it/": {
 "grezzi": 2,
@@ -247,10 +246,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usplatina.it/wp/": {
+"https://www.istruzionechietipescara.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Latina",
+"provincia": "Chieti",
 "avvisi": 0,
 "errore": null
 },
@@ -268,15 +267,8 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti": {
-"grezzi": 48,
-"scartati": [],
-"provincia": "Brescia",
-"avvisi": 48,
-"errore": null
-},
 "https://www.uspascolipiceno.it/wordpress/interpelli/": {
-"grezzi": 15,
+"grezzi": 16,
 "scartati": [
 "https://www.uspascolipiceno.it/wordpress/interpelli/",
 "https://www.uspascolipiceno.it/wordpress/interpello-scuola-secondaria-i-grado-sostegno-eh-9-ore-istituto-scola",
@@ -284,7 +276,14 @@
 "https://www.uspascolipiceno.it/wordpress/avviso-di-interpello-per-n-1-incarico-a-t-d-docente-scuola-primaria-p"
 ],
 "provincia": "Ascoli Piceno",
-"avvisi": 0,
+"avvisi": 1,
+"errore": null
+},
+"https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti": {
+"grezzi": 48,
+"scartati": [],
+"provincia": "Brescia",
+"avvisi": 48,
 "errore": null
 },
 "https://www.istruzionelaspezia.gov.it/": {
@@ -311,18 +310,18 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 16,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 16,
-"errore": null
-},
 "https://www.usrfvg.gov.it/feed/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": null,
 "avvisi": 0,
 "errore": "ConnectTimeout"
+},
+"https://www.usptaranto.it/": {
+"grezzi": 16,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 16,
+"errore": null
 }
 }
