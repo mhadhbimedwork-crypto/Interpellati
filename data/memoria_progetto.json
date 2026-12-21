@@ -4729,208 +4729,119 @@
 "rosso": 80
 }
 }
+},
+{
+"data": "2026-12-21",
+"scuole": 7780,
+"verdi": 7209,
+"arancioni": 52,
+"rossi": 519,
+"percentuale_verdi": 92.7,
+"per_regione": {
+"Abruzzo": {
+"verde": 197,
+"arancione": 0,
+"rosso": 13
+},
+"Basilicata": {
+"verde": 87,
+"arancione": 0,
+"rosso": 7
+},
+"Calabria": {
+"verde": 280,
+"arancione": 1,
+"rosso": 38
+},
+"Campania": {
+"verde": 815,
+"arancione": 9,
+"rosso": 47
+},
+"Emilia-Romagna": {
+"verde": 418,
+"arancione": 1,
+"rosso": 53
+},
+"Friuli Venezia Giulia": {
+"verde": 153,
+"arancione": 0,
+"rosso": 9
+},
+"Lazio": {
+"verde": 663,
+"arancione": 4,
+"rosso": 47
+},
+"Liguria": {
+"verde": 168,
+"arancione": 0,
+"rosso": 10
+},
+"Lombardia": {
+"verde": 1055,
+"arancione": 8,
+"rosso": 67
+},
+"Marche": {
+"verde": 150,
+"arancione": 0,
+"rosso": 25
+},
+"Molise": {
+"verde": 58,
+"arancione": 0,
+"rosso": 2
+},
+"Piemonte": {
+"verde": 505,
+"arancione": 2,
+"rosso": 21
+},
+"Puglia": {
+"verde": 537,
+"arancione": 15,
+"rosso": 33
+},
+"Sardegna": {
+"verde": 220,
+"arancione": 8,
+"rosso": 13
+},
+"Sicilia": {
+"verde": 684,
+"arancione": 2,
+"rosso": 47
+},
+"Toscana": {
+"verde": 439,
+"arancione": 1,
+"rosso": 31
+},
+"Trentino-Alto Adige": {
+"verde": 75,
+"arancione": 1,
+"rosso": 1
+},
+"Umbria": {
+"verde": 132,
+"arancione": 0,
+"rosso": 19
+},
+"Valle d'Aosta": {
+"verde": 26,
+"arancione": 0,
+"rosso": 5
+},
+"Veneto": {
+"verde": 547,
+"arancione": 0,
+"rosso": 31
+}
+}
 }
 ],
 "lezioni": [
-{
-"data": "2026-11-09",
-"tipo": "peggiorate",
-"scuole": 33,
-"esempi": [
-{
-"codice": "FRIS02600D",
-"nome": "I.I.S. \"NICOLUCCI-REGGIO\" ISOLA DEL LIRI",
-"ora": "rosso",
-"motivo": "dominio inesistente (sito dismesso o cambiato)"
-},
-{
-"codice": "PGIS013005",
-"nome": "I.O. \"ROSSELLI-RASETTI\"",
-"ora": "arancione",
-"motivo": "server condiviso che limita le richieste: lettura lenta in c"
-},
-{
-"codice": "RMIS08900B",
-"nome": "CINE TV \"ROBERTO ROSSELLINI\"",
-"ora": "arancione",
-"motivo": "errore recente (HTTP 403): si riprova ogni giorno"
-},
-{
-"codice": "SIIS00400L",
-"nome": "IS \"CASELLI\"",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "PGPC07000G",
-"nome": "LICEO \"PROPERZIO\"",
-"ora": "arancione",
-"motivo": "errore recente (HTTP 403): si riprova ogni giorno"
-},
-{
-"codice": "VRIC814009",
-"nome": "IC SONA",
-"ora": "arancione",
-"motivo": "errore recente (non raggiungibile): si riprova ogni giorno"
-},
-{
-"codice": "PRIS00800P",
-"nome": "\"CARLO EMILIO GADDA\" SEDE FORNOVO TARO",
-"ora": "rosso",
-"motivo": "il robots.txt del sito non consente il bot (rispettato)"
-},
-{
-"codice": "TOIC816001",
-"nome": "I.C. KING/MILA - TO",
-"ora": "arancione",
-"motivo": "errore recente (HTTP 500): si riprova ogni giorno"
-}
-]
-},
-{
-"data": "2026-11-10",
-"tipo": "causa",
-"causa": "server condiviso che limita le richieste: lettura lenta in corso",
-"scuole": 606
-},
-{
-"data": "2026-11-10",
-"tipo": "causa",
-"causa": "il robots.txt del sito non consente il bot",
-"scuole": 518
-},
-{
-"data": "2026-11-10",
-"tipo": "causa",
-"causa": "dominio inesistente",
-"scuole": 402
-},
-{
-"data": "2026-11-10",
-"tipo": "causa",
-"causa": "errore recente",
-"scuole": 118
-},
-{
-"data": "2026-11-10",
-"tipo": "causa",
-"causa": "nessun sito indicato nell'anagrafica del Ministero",
-"scuole": 108
-},
-{
-"data": "2026-11-10",
-"tipo": "recuperate",
-"scuole": 13,
-"esempi": [
-{
-"codice": "PAIC86000D",
-"nome": "I.C. CARINI-VILLAGRAZIA GUTTUSO",
-"prima": "arancione"
-},
-{
-"codice": "LTTF05000D",
-"nome": "LICEO-IST.TECNICO I.O.\"G.CESARE\"SABAUDIA",
-"prima": "rosso"
-},
-{
-"codice": "SIIS00400L",
-"nome": "IS \"CASELLI\"",
-"prima": "arancione"
-},
-{
-"codice": "MOIS01900T",
-"nome": "A. VOLTA",
-"prima": "arancione"
-},
-{
-"codice": "GEIS01900V",
-"nome": "IISS AMADEO PETER GIANNINI",
-"prima": "arancione"
-},
-{
-"codice": "BGIS01600E",
-"nome": "\"VALLE SERIANA\"",
-"prima": "arancione"
-},
-{
-"codice": "MNIS00200Q",
-"nome": "G. GALILEI",
-"prima": "arancione"
-},
-{
-"codice": "MITF070009",
-"nome": "ISTITUTO TECNICO E LICEO -G. FELTRINELLI",
-"prima": "arancione"
-}
-]
-},
-{
-"data": "2026-11-10",
-"tipo": "peggiorate",
-"scuole": 20,
-"esempi": [
-{
-"codice": "SRIS02200E",
-"nome": "I.I.S.S. LICEO ARTISTICO \"A GAGINI\"",
-"ora": "arancione",
-"motivo": "server condiviso che limita le richieste: lettura lenta in c"
-},
-{
-"codice": "PGMM23500L",
-"nome": "CPIA 1 PERUGIA",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "MCIS00400A",
-"nome": "\"ENRICO MATTEI\"",
-"ora": "arancione",
-"motivo": "server condiviso che limita le richieste: lettura lenta in c"
-},
-{
-"codice": "PGIC86400T",
-"nome": "I.C. PERUGIA 7",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "GRIS01100X",
-"nome": "POLO TECNOLOGICO MANETTI-PORCIATTI",
-"ora": "arancione",
-"motivo": "server condiviso che limita le richieste: lettura lenta in c"
-},
-{
-"codice": "RMIS00900E",
-"nome": "IISS ITC DI VITTORIO-ITI LATTANZIO",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "PGIC85900A",
-"nome": "I.C. PERUGIA 11",
-"ora": "arancione",
-"motivo": "errore recente (HTTP 403): si riprova ogni giorno"
-},
-{
-"codice": "PNTF01000A",
-"nome": "ITST KENNEDY",
-"ora": "rosso",
-"motivo": "il robots.txt del sito non consente il bot (rispettato)"
-}
-]
-},
-{
-"data": "2026-11-11",
-"tipo": "causa",
-"causa": "il robots.txt del sito non consente il bot",
-"scuole": 584
-},
-{
-"data": "2026-11-11",
-"tipo": "causa",
-"causa": "server condiviso che limita le richieste: lettura lenta in corso",
-"scuole": 543
-},
 {
 "data": "2026-11-11",
 "tipo": "causa",
@@ -10592,6 +10503,156 @@
 "nome": "III - UDINE",
 "ora": "arancione",
 "motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+}
+]
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "dominio inesistente",
+"scuole": 305
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "nessun sito indicato nell'anagrafica del Ministero",
+"scuole": 108
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "irraggiungibile da 30 giorni",
+"scuole": 90
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "errore recente",
+"scuole": 52
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "il robots.txt del sito non consente il bot",
+"scuole": 9
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "irraggiungibile da 19 giorni",
+"scuole": 1
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "irraggiungibile da 7 giorni",
+"scuole": 1
+},
+{
+"data": "2026-12-21",
+"tipo": "causa",
+"causa": "irraggiungibile da 26 giorni",
+"scuole": 1
+},
+{
+"data": "2026-12-21",
+"tipo": "recuperate",
+"scuole": 215,
+"esempi": [
+{
+"codice": "PGPC07000G",
+"nome": "LICEO \"PROPERZIO\"",
+"prima": "arancione"
+},
+{
+"codice": "PDIC883002",
+"nome": "VI IC DI PADOVA \"BRUNO CIARI\"",
+"prima": "arancione"
+},
+{
+"codice": "MOIC83900V",
+"nome": "CARPI 3",
+"prima": "arancione"
+},
+{
+"codice": "VIIC86100E",
+"nome": "IC VICENZA 6 - 7",
+"prima": "arancione"
+},
+{
+"codice": "MOIC83400Q",
+"nome": "IC MARANELLO",
+"prima": "arancione"
+},
+{
+"codice": "UDIC849001",
+"nome": "CODROIPO",
+"prima": "arancione"
+},
+{
+"codice": "UDIC84500N",
+"nome": "TRASAGHIS",
+"prima": "arancione"
+},
+{
+"codice": "REIC850003",
+"nome": "SANDRO PERTINI",
+"prima": "arancione"
+}
+]
+},
+{
+"data": "2026-12-21",
+"tipo": "peggiorate",
+"scuole": 43,
+"esempi": [
+{
+"codice": "MEIC83800E",
+"nome": "CASTELL'UMBERTO",
+"ora": "arancione",
+"motivo": "errore recente (ReadTimeout): si riprova ogni giorno"
+},
+{
+"codice": "MEIC83200G",
+"nome": "I.C. \"GIUDICE ROSARIO LIVATINO\"",
+"ora": "arancione",
+"motivo": "errore recente (ReadTimeout): si riprova ogni giorno"
+},
+{
+"codice": "LTIC80800B",
+"nome": "IST. COMPR. ROCCAGORGA-MAENZA",
+"ora": "arancione",
+"motivo": "errore recente (ReadTimeout): si riprova ogni giorno"
+},
+{
+"codice": "LTIC82300D",
+"nome": "I.C. PRINCIPE AMEDEO",
+"ora": "arancione",
+"motivo": "errore recente (ConnectionError): si riprova ogni giorno"
+},
+{
+"codice": "SIIS00400L",
+"nome": "IS \"CASELLI\"",
+"ora": "arancione",
+"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+},
+{
+"codice": "RMIS12800R",
+"nome": "POLO LICEALE \"ALIGHIERI - CARAVILLANI\"",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 403): si riprova ogni giorno"
+},
+{
+"codice": "TNSD02000X",
+"nome": "LICEO ARTI \"VITTORIA BONPORTI DEPERO\"",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 404): si riprova ogni giorno"
+},
+{
+"codice": "LCIC823002",
+"nome": "I.C. CALOLZIOCORTE",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 502): si riprova ogni giorno"
 }
 ]
 }
