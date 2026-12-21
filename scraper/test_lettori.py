@@ -93,3 +93,15 @@ def _SoloAggregatore(f):
     """Fa leggere al canarino solo l'aggregatore: ogni altra pagina risulta vietata (nessuna rete)."""
     f.allowed = lambda url: "scuolainterpelli" in url
     return f
+
+
+def test_pagine_categoria_e_tag_non_sono_avvisi():
+    html = """<ul><li><a href="https://www.ustfoggia.it/category/news/">Comunicazioni</a> Interpello ADEE 21/12/2026</li>
+    <li><a href="https://www.atpromaistruzione.it/atp/tag/eeee/">EEEE</a> interpello 21/12/2026</li>
+    <li><a href="https://www.ustfoggia.it/2026/12/21/interpello-adee/">Interpello ADEE</a> 21/12/2026</li></ul>"""
+    r = S.scan_html(None, {"nome": "UST Foggia", "url": "https://www.ustfoggia.it/", "provincia": "Foggia"}, DAL, html)
+    assert [x["link"] for x in r] == ["https://www.ustfoggia.it/2026/12/21/interpello-adee/"]
+    # gli avvisi falsi gia' in archivio escono alla scansione successiva
+    a = [{"link": "https://x.it/wp2/category/albo", "classi": ["ADEE"], "scuola": "Albo Pretorio"},
+         {"link": "https://x.it/category/interpelli/page/2/", "classi": ["ADEE"], "scuola": "Pagina interpelli"}]
+    assert S.pulisci_link(a) == []

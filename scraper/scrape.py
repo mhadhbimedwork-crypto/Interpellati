@@ -641,13 +641,17 @@ def vecchio(it: dict, oggi: date | None = None) -> bool:
     return False
 
 
+# elenchi per categoria o etichetta (voci di menu, archivi): non sono mai un singolo avviso
+ELENCO_RX = re.compile(r"/(?:category|categoria|tag)/[^/?#]+/?(?:page/\d+/?)?$", re.I)
+
+
 def pulisci_link(lista: list[dict]) -> list[dict]:
     """Un solo avviso per indirizzo e classi: via ancore (#...) e versioni di stampa; come titolo il testo
     piu' descrittivo, mai voci di menu ('Vai ai contenuti', 'Pagina successiva')."""
     gruppi: dict = {}
     for i in lista:
         l = (i.get("link") or "").split("#")[0]
-        if not l or re.search(r"[?&](tmpl|print|format)=", l, re.I):
+        if not l or re.search(r"[?&](tmpl|print|format)=", l, re.I) or ELENCO_RX.search(l):
             continue
         i["link"] = l
         gruppi.setdefault((l, tuple(i.get("classi", [])), i.get("pubblicato")), []).append(i)
@@ -694,7 +698,7 @@ def scan_html(f: Fetcher, src: dict, since: date, html: str, undated: bool = Fal
     for a in soup.find_all("a", href=True):
         txt = " ".join(a.get_text(" ", strip=True).split())
         href = urljoin(src["url"], a["href"]).split("#")[0]
-        if not href.startswith(("http://", "https://")) or re.search(r"[?&](tmpl|print|format)=|/wp-(admin|login)|/feed/?$|/comments?/", href, re.I):
+        if not href.startswith(("http://", "https://")) or re.search(r"[?&](tmpl|print|format)=|/wp-(admin|login)|/feed/?$|/comments?/", href, re.I) or ELENCO_RX.search(href):
             continue
         ctx = block_of(a)
         # portale MIM (uffici della Lombardia e altri): il titolo e' il nome della scuola, la classe e' nel
