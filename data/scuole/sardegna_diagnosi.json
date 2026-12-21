@@ -42,13 +42,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.deleddapascolicarbonia.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.deleddapascolicarbonia.edu.it/",
   "tentativi": [
    [
     "https://www.deleddapascolicarbonia.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.deleddapascolicarbonia.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://deleddapascolicarbonia.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://deleddapascolicarbonia.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -70,24 +81,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icsestu.edu.it/",
   "sito": "https://www.icsestu.edu.it/",
   "tentativi": [
    [
     "https://www.icsestu.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.icsestu.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://icsestu.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://icsestu.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -188,6 +188,34 @@
    ]
   ]
  },
+ "CAMM202003": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.cpia1karalis.edu.it/",
+  "sito": "https://www.cpia1karalis.edu.it/",
+  "tentativi": [
+   [
+    "https://www.cpia1karalis.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "CAMM20300V": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.cpia2serramanna.it/",
+  "sito": "https://cpia1karalis.edu.it/",
+  "tentativi": [
+   [
+    "https://www.cpia2serramanna.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "NUIC830001": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -217,24 +245,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icsbitti.it/",
   "sito": "https://www.icsbitti.it/",
   "tentativi": [
    [
     "https://www.icsbitti.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.icsbitti.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://icsbitti.it/",
-    "ConnectTimeout"
-   ],
-   [
-    "http://icsbitti.it/",
-    "ConnectTimeout"
+    "OK"
    ]
   ]
  },
@@ -314,13 +331,40 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.ciusa.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.ciusa.edu.it/",
   "tentativi": [
    [
     "https://www.ciusa.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.ciusa.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://ciusa.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://ciusa.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://www.ciusa.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://www.ciusa.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "https://ciusa.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://ciusa.it/",
+    "pagina non scolastica"
    ]
   ]
  },
@@ -328,13 +372,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.ititortoli.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.ititortoli.edu.it/",
   "tentativi": [
    [
     "https://www.ititortoli.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.ititortoli.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://ititortoli.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://ititortoli.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -403,20 +458,6 @@
    ]
   ]
  },
- "NUTD110002": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 502",
-  "motivo": "recuperato",
-  "nuovo": "https://www.chironisatta.edu.it/",
-  "sito": "https://www.chironisatta.edu.it/",
-  "tentativi": [
-   [
-    "https://www.chironisatta.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "ORIS00600Q": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -438,7 +479,21 @@
    ],
    [
     "http://isislorenzomossa.edu.it/",
-    "HTTP 404"
+    "HTTP 509"
+   ]
+  ]
+ },
+ "ORMM066008": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.cpia4oristano.edu.it/",
+  "sito": "https://www.cpia4oristano.edu.it/",
+  "tentativi": [
+   [
+    "https://www.cpia4oristano.edu.it/",
+    "OK"
    ]
   ]
  },
@@ -471,24 +526,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "risponde ma con errore: HTTP 403",
   "sito": "https://www.icmagnonsantateresagallura.edu.it/",
   "tentativi": [
    [
     "https://www.icmagnonsantateresagallura.edu.it/",
-    "HTTP 509"
+    "HTTP 403"
    ],
    [
     "http://www.icmagnonsantateresagallura.edu.it/",
-    "HTTP 509"
+    "ConnectTimeout"
    ],
    [
     "https://icmagnonsantateresagallura.edu.it/",
-    "HTTP 509"
+    "HTTP 403"
    ],
    [
     "http://icmagnonsantateresagallura.edu.it/",
-    "HTTP 509"
+    "ConnectTimeout"
    ]
   ]
  },
@@ -496,13 +551,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icscalangianus.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.icscalangianus.edu.it/",
   "tentativi": [
    [
     "https://www.icscalangianus.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.icscalangianus.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://icscalangianus.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://icscalangianus.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -535,13 +601,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icbudoni.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 509",
   "sito": "https://www.icbudoni.edu.it/",
   "tentativi": [
    [
     "https://www.icbudoni.edu.it/",
-    "OK"
+    "HTTP 509"
+   ],
+   [
+    "http://www.icbudoni.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "https://icbudoni.edu.it/",
+    "HTTP 509"
+   ],
+   [
+    "http://icbudoni.edu.it/",
+    "HTTP 509"
    ]
   ]
  },
@@ -549,24 +626,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.istitutoamsicora.edu.it/",
   "sito": "https://www.istitutoamsicora.edu.it/",
   "tentativi": [
    [
     "https://www.istitutoamsicora.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.istitutoamsicora.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://istitutoamsicora.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://istitutoamsicora.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
@@ -580,34 +646,6 @@
   "tentativi": [
    [
     "https://www.iistcgdongavinopes.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.iistcgdongavinopes.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://iistcgdongavinopes.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://iistcgdongavinopes.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://www.iistcgdongavinopes.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.iistcgdongavinopes.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://iistcgdongavinopes.it/",
-    "ConnectTimeout"
-   ],
-   [
-    "http://iistcgdongavinopes.it/",
     "OK"
    ]
   ]
@@ -616,24 +654,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: HTTP 509",
+  "motivo": "recuperato",
+  "nuovo": "https://www.mediadiazolbia.edu.it/",
   "sito": "https://www.mediadiazolbia.edu.it/",
   "tentativi": [
    [
     "https://www.mediadiazolbia.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://www.mediadiazolbia.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "https://mediadiazolbia.edu.it/",
-    "HTTP 509"
-   ],
-   [
-    "http://mediadiazolbia.edu.it/",
-    "HTTP 509"
+    "OK"
    ]
   ]
  },
