@@ -1,13 +1,14 @@
 {
- "aggiornato": "2026-12-21T00:56:15+01:00",
+ "aggiornato": "2026-12-21T01:37:26+01:00",
  "stato": "attenzione",
  "canarini": [
   {
    "nome": "scuolainterpelli.it (aggregatore nazionale)",
    "min": 10,
-   "url": "https://www.scuolainterpelli.it/interpelli-scuola-18-dicembre-2026/",
-   "trovati": 68,
-   "esito": "ok"
+   "url": null,
+   "trovati": 0,
+   "esito": "irraggiungibile",
+   "motivo": "nessuna risposta"
   },
   {
    "nome": "UST Lodi (portale MIM)",
@@ -55,6 +56,13 @@
  ],
  "allarmi": [
   {
+   "gravita": "attenzione",
+   "tipo": "canarino: irraggiungibile",
+   "fonte": "scuolainterpelli.it (aggregatore nazionale)",
+   "motivo": "nessuna risposta",
+   "url": null
+  },
+  {
    "gravita": "info",
    "tipo": "canarino: pagina non aggiornata dall'ufficio",
    "fonte": "UST Venezia (tabella con link Spaggiari)",
@@ -62,12 +70,52 @@
    "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/"
   },
   {
+   "gravita": "attenzione",
+   "tipo": "fonte muta",
+   "fonte": "UST Lucca",
+   "media_quando_attiva": 1.7,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 1.7 avvisi al giorno; nessuno dal 2026-12-17"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "fonte muta",
+   "fonte": "UST Foggia",
+   "media_quando_attiva": 10.0,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 10.0 avvisi al giorno; nessuno dal 2026-12-17"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "fonte muta",
+   "fonte": "USR Sicilia",
+   "media_quando_attiva": 1.6,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 1.6 avvisi al giorno; nessuno dal 2026-12-17"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "fonte muta",
+   "fonte": "UST Milano (portale MIM)",
+   "media_quando_attiva": 3.6,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 3.6 avvisi al giorno; nessuno dal 2026-12-17"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "fonte muta",
+   "fonte": "UST Brescia (portale MIM)",
+   "media_quando_attiva": 2.7,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 2.7 avvisi al giorno; nessuno dal 2026-12-17"
+  },
+  {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Ferrara",
-   "media_quando_attiva": 8.1,
+   "media_quando_attiva": 8.2,
    "ultimo_avviso": "2026-12-15",
-   "motivo": "quando funzionava dava 8.1 avvisi al giorno; nessuno dal 2026-12-15 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 8.2 avvisi al giorno; nessuno dal 2026-12-15 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
@@ -81,9 +129,9 @@
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Messina",
-   "media_quando_attiva": 1.5,
+   "media_quando_attiva": 1.8,
    "ultimo_avviso": "2026-12-16",
-   "motivo": "quando funzionava dava 1.5 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 1.8 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
@@ -92,6 +140,14 @@
    "media_quando_attiva": 1.9,
    "ultimo_avviso": "2026-12-16",
    "motivo": "quando funzionava dava 1.9 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+  },
+  {
+   "gravita": "info",
+   "tipo": "fonte muta per robots.txt",
+   "fonte": "Ufficio scolastico Lucca",
+   "media_quando_attiva": 1.6,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 1.6 avvisi al giorno; nessuno dal 2026-12-17 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
@@ -105,49 +161,57 @@
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Agrigento",
-   "media_quando_attiva": 3.6,
+   "media_quando_attiva": 2.8,
    "ultimo_avviso": "2026-12-16",
-   "motivo": "quando funzionava dava 3.6 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 2.8 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "attenzione",
    "tipo": "fonte muta",
    "fonte": "USP Taranto",
-   "media_quando_attiva": 3.6,
+   "media_quando_attiva": 3.8,
    "ultimo_avviso": "2026-12-16",
-   "motivo": "quando funzionava dava 3.6 avvisi al giorno; nessuno dal 2026-12-16"
+   "motivo": "quando funzionava dava 3.8 avvisi al giorno; nessuno dal 2026-12-16"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "fonte muta",
+   "fonte": "UST Varese (portale MIM)",
+   "media_quando_attiva": 1.9,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 1.9 avvisi al giorno; nessuno dal 2026-12-17"
   },
   {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Cagliari",
-   "media_quando_attiva": 1.9,
+   "media_quando_attiva": 1.5,
    "ultimo_avviso": "2026-12-16",
-   "motivo": "quando funzionava dava 1.9 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 1.5 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Trapani",
-   "media_quando_attiva": 3.7,
+   "media_quando_attiva": 3.5,
    "ultimo_avviso": "2026-12-16",
-   "motivo": "quando funzionava dava 3.7 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 3.5 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico L'Aquila",
-   "media_quando_attiva": 3.0,
+   "media_quando_attiva": 2.5,
    "ultimo_avviso": "2026-12-16",
-   "motivo": "quando funzionava dava 3.0 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 2.5 avvisi al giorno; nessuno dal 2026-12-16 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
-   "gravita": "attenzione",
-   "tipo": "fonte muta",
-   "fonte": "UST Rieti",
-   "media_quando_attiva": 1.6,
-   "ultimo_avviso": "2026-12-14",
-   "motivo": "quando funzionava dava 1.6 avvisi al giorno; nessuno dal 2026-12-14"
+   "gravita": "info",
+   "tipo": "fonte muta per robots.txt",
+   "fonte": "Ufficio scolastico Forlì-Cesena",
+   "media_quando_attiva": 2.6,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 2.6 avvisi al giorno; nessuno dal 2026-12-17 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
@@ -161,9 +225,17 @@
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Nuoro",
-   "media_quando_attiva": 7.1,
+   "media_quando_attiva": 6.8,
    "ultimo_avviso": "2026-12-13",
-   "motivo": "quando funzionava dava 7.1 avvisi al giorno; nessuno dal 2026-12-13 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 6.8 avvisi al giorno; nessuno dal 2026-12-13 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+  },
+  {
+   "gravita": "info",
+   "tipo": "fonte muta per robots.txt",
+   "fonte": "Ufficio scolastico Napoli",
+   "media_quando_attiva": 1.8,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 1.8 avvisi al giorno; nessuno dal 2026-12-17 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
@@ -176,34 +248,50 @@
   {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
+   "fonte": "Ufficio scolastico Reggio Emilia",
+   "media_quando_attiva": 3.1,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 3.1 avvisi al giorno; nessuno dal 2026-12-17 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "fonte muta",
+   "fonte": "USR Sicilia Telegram",
+   "media_quando_attiva": 3.3,
+   "ultimo_avviso": "2026-12-17",
+   "motivo": "quando funzionava dava 3.3 avvisi al giorno; nessuno dal 2026-12-17"
+  },
+  {
+   "gravita": "info",
+   "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Biella",
-   "media_quando_attiva": 3.9,
+   "media_quando_attiva": 3.1,
    "ultimo_avviso": "2026-11-12",
-   "motivo": "quando funzionava dava 3.9 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 3.1 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Vercelli",
-   "media_quando_attiva": 3.2,
+   "media_quando_attiva": 2.4,
    "ultimo_avviso": "2026-11-12",
-   "motivo": "quando funzionava dava 3.2 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 2.4 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Cuneo",
-   "media_quando_attiva": 3.2,
+   "media_quando_attiva": 2.7,
    "ultimo_avviso": "2026-11-12",
-   "motivo": "quando funzionava dava 3.2 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 2.7 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
    "tipo": "fonte muta per robots.txt",
    "fonte": "Ufficio scolastico Torino",
-   "media_quando_attiva": 3.7,
+   "media_quando_attiva": 3.3,
    "ultimo_avviso": "2026-11-12",
-   "motivo": "quando funzionava dava 3.7 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
+   "motivo": "quando funzionava dava 3.3 avvisi al giorno; nessuno dal 2026-11-12 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "attenzione",
@@ -219,6 +307,14 @@
    "url": "https://www.usplatina.it/wp/",
    "provincia": "Latina",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "nuovo blocco",
+   "url": "https://www.istruzione.calabria.it/vibovalentia/",
+   "provincia": "Vibo Valentia",
+   "motivo": "non risponde",
+   "da": "2026-12-20"
   },
   {
    "gravita": "attenzione",
