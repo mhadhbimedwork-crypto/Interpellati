@@ -66,3 +66,30 @@ def test_tabella_tablepress_riga_lunga():
     r = S.scan_html(None, {"nome": "UST Venezia", "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/",
                            "provincia": "Venezia"}, DAL, html, undated=True)
     assert [(x["classi"], x["pubblicato"]) for x in r] == [(["B017"], "2026-12-10")]
+
+
+def test_canarino_aggregatore_di_lunedi():
+    """21/12: lunedi' mattina oggi, domenica e sabato danno 404: il canarino deve risalire fino a venerdi'."""
+    import controllo_fonti as C
+    venerdi = C.OGGI - timedelta(days=3)
+    buona = f"interpelli-scuola-{venerdi.day}-{S.MESI[venerdi.month - 1]}-{venerdi.year}/"
+    voci = "".join(f"<div>B017 - Interpello IIS Prova {i} di LECCO 18 ore;</div>" for i in range(12))
+
+    class Finto:
+        errs = {}
+
+        def allowed(self, url):
+            return True
+
+        def get(self, url):
+            return f'<div class="entry-content">{voci}</div>' if url.endswith(buona) else None
+
+    r = C.canarini(_SoloAggregatore(Finto()))
+    agg = next(x for x in r if x["nome"].startswith("scuolainterpelli"))
+    assert agg["esito"] == "ok", agg
+
+
+def _SoloAggregatore(f):
+    """Fa leggere al canarino solo l'aggregatore: ogni altra pagina risulta vietata (nessuna rete)."""
+    f.allowed = lambda url: "scuolainterpelli" in url
+    return f

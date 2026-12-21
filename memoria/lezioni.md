@@ -17,3 +17,4 @@
 - **robots.txt che vieta il bot**: istruzionepiemonte.it (tutto il Piemonte) e csanuoro.it. Si rispetta; copertura da scuolainterpelli.it e dagli altri uffici.
 - **UST Venezia ha smesso di aggiornare la tabella interpelli** (ultimo aggiornamento 06/10/2026): ora pubblica in una cartella SharePoint non leggibile dal bot. Il canarino lo distingue («pagina non aggiornata dall'ufficio») da un formato cambiato; Venezia è coperta da scuolainterpelli.it e dai siti delle scuole.
 - **UST Rieti muta dal 14/12** (18/12): la home non elenca più gli interpelli (lettore: 0), la pagina `/interpelli/` sì (10 trovati, ultimo 14/12): aggiunta come fonte. UST Frosinone invece legge bene (11 trovati): l'ufficio non pubblica dal 14/12.
+- **Canarino aggregatore «irraggiungibile» di lunedì** (21/12): oggi, domenica e sabato danno 404 e il canarino risaliva solo 3 giorni; il sito era raggiungibile (venerdì 18: 367 KB). Ora risale fino a 10 giorni.
