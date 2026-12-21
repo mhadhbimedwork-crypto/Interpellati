@@ -80,7 +80,7 @@ def canarini(f: S.Fetcher) -> list[dict]:
         try:
             if c["tipo"] == "aggregatore":
                 n, url, html = 0, None, None
-                for d in (OGGI, OGGI - timedelta(days=1), OGGI - timedelta(days=2)):
+                for d in (OGGI - timedelta(days=i) for i in range(10)):  # fine settimana e ponti: pagine del giorno assenti
                     u = f"https://www.scuolainterpelli.it/interpelli-scuola-{d.day}-{S.MESI[d.month - 1]}-{d.year}/"
                     h = f.get(u)
                     if h:
