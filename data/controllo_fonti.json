@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T11:54:54+01:00",
+ "aggiornato": "2026-12-22T12:36:06+01:00",
  "stato": "attenzione",
  "canarini": [
   {
@@ -84,14 +84,6 @@
    "media_quando_attiva": 1.6,
    "ultimo_avviso": "2026-12-18",
    "motivo": "quando funzionava dava 1.6 avvisi al giorno; nessuno dal 2026-12-18 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "fonte muta",
-   "fonte": "UST Milano (portale MIM)",
-   "media_quando_attiva": 3.6,
-   "ultimo_avviso": "2026-12-17",
-   "motivo": "quando funzionava dava 3.6 avvisi al giorno; nessuno dal 2026-12-17"
   },
   {
    "gravita": "info",
@@ -300,7 +292,7 @@
   "certificato": 26,
   "robots": 38,
   "vietato 403": 6,
-  "pagina sparita 404": 11
+  "pagina sparita 404": 10
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
