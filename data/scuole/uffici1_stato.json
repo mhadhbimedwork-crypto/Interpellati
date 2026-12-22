@@ -1,11 +1,4 @@
 {
-"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -13,12 +6,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
+"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Cremona",
+"provincia": "Frosinone",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "ConnectionError"
 },
 "https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -27,10 +20,10 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://milano.istruzionelombardia.gov.it/": {
+"https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Milano",
+"provincia": "Cremona",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -38,6 +31,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bergamo",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://milano.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Milano",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -49,12 +49,12 @@
 "errore": null
 },
 "https://re.istruzioneer.gov.it/": {
-"grezzi": 11,
+"grezzi": 5,
 "scartati": [
 "https://re.istruzioneer.gov.it/category/docenti/interpello/"
 ],
 "provincia": "Reggio Emilia",
-"avvisi": 10,
+"avvisi": 4,
 "errore": null
 },
 "https://varese.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti-2/": {
@@ -65,7 +65,7 @@
 "errore": "SSLError"
 },
 "https://pr.istruzioneer.gov.it/": {
-"grezzi": 6,
+"grezzi": 5,
 "scartati": [
 "https://nuvola.madisoft.it/interpelli/PRIC80600V/docenti",
 "https://nuvola.madisoft.it/interpelli/PRIC833007/docenti/fda631b7-d4d5-4a5b-8e7b-72191b6d79b3/candidatura",
@@ -124,20 +124,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.csateramo.it/wpusp/archive/category/news": {
-"grezzi": 2,
-"scartati": [
-"https://www.csateramo.it/wpusp/archive/pubblicazione-bolletino-nomine-da-gps-del-17122026",
-"https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-gps-del-15122026"
-],
-"provincia": "Teramo",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -155,30 +152,21 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
 "https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 40,
+"grezzi": 33,
 "scartati": [],
 "provincia": "Padova",
-"avvisi": 40,
+"avvisi": 33,
 "errore": null
 },
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 28,
+"https://www.csateramo.it/wpusp/archive/category/news": {
+"grezzi": 2,
 "scartati": [
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/"
+"https://www.csateramo.it/wpusp/archive/pubblicazione-bolletino-nomine-da-gps-del-17122026",
+"https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-gps-del-15122026"
 ],
-"provincia": "Ferrara",
-"avvisi": 23,
+"provincia": "Teramo",
+"avvisi": 0,
 "errore": null
 },
 "https://www.provincia.bz.it/": {
@@ -189,7 +177,7 @@
 "errore": null
 },
 "https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 33,
+"grezzi": 32,
 "scartati": [
 "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
 "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
@@ -197,19 +185,28 @@
 "https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
 ],
 "provincia": "Rovigo",
-"avvisi": 28,
+"avvisi": 27,
 "errore": null
 },
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
-"grezzi": 28,
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 38,
 "scartati": [
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/"
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/"
 ],
-"provincia": "Roma",
-"avvisi": 14,
+"provincia": "Ferrara",
+"avvisi": 32,
+"errore": null
+},
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
+],
+"provincia": "Vicenza",
+"avvisi": 0,
 "errore": null
 },
 "https://www.uspbenevento.it/": {
@@ -219,13 +216,16 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 1,
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
+"grezzi": 27,
 "scartati": [
-"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/"
 ],
-"provincia": "Vicenza",
-"avvisi": 0,
+"provincia": "Roma",
+"avvisi": 12,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.prato.it/": {
@@ -247,11 +247,26 @@
 "avvisi": 3,
 "errore": null
 },
+"https://www.istruzionebrindisi.it/": {
+"grezzi": 30,
+"scartati": [
+"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
+"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
+"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
+"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa"
+],
+"provincia": "Brindisi",
+"avvisi": 12,
+"errore": null
+},
 "https://www.uat-napoli.it/": {
-"grezzi": 13,
-"scartati": [],
+"grezzi": 8,
+"scartati": [
+"https://www.uat-napoli.it/interpello-finalizzato-al-reclutamento-di-n-01-docente-specializzato-sostegno-scuola",
+"https://www.uat-napoli.it/interpello-per-la-selezione-personale-per-n-1-docente-di-sostegno-scuola-infanzia-cl"
+],
 "provincia": "Napoli",
-"avvisi": 13,
+"avvisi": 6,
 "errore": null
 },
 "https://www.uspsi.it/": {
@@ -266,6 +281,25 @@
 "avvisi": 54,
 "errore": null
 },
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
+"grezzi": 21,
+"scartati": [
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
+"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin",
+"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat"
+],
+"provincia": "Ragusa",
+"avvisi": 5,
+"errore": null
+},
+"https://www.ustfoggia.it/": {
+"grezzi": 16,
+"scartati": [],
+"provincia": "Foggia",
+"avvisi": 16,
+"errore": null
+},
 "https://www.uspascolipiceno.it/": {
 "grezzi": 22,
 "scartati": [
@@ -276,25 +310,6 @@
 ],
 "provincia": "Ascoli Piceno",
 "avvisi": 9,
-"errore": null
-},
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
-"grezzi": 25,
-"scartati": [
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat"
-],
-"provincia": "Ragusa",
-"avvisi": 8,
-"errore": null
-},
-"https://www.ustfoggia.it/": {
-"grezzi": 19,
-"scartati": [],
-"provincia": "Foggia",
-"avvisi": 19,
 "errore": null
 },
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
@@ -338,18 +353,6 @@
 ],
 "provincia": "Genova",
 "avvisi": 0,
-"errore": null
-},
-"https://www.istruzionebrindisi.it/": {
-"grezzi": 17,
-"scartati": [
-"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
-"https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
-"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa",
-"https://www.istruzionebrindisi.it/undicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfa"
-],
-"provincia": "Brindisi",
-"avvisi": 3,
 "errore": null
 }
 }
