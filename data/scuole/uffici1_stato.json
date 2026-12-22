@@ -1,11 +1,4 @@
 {
-"http://www.ustcremona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": null
-},
 "https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
 "grezzi": 0,
 "scartati": [],
@@ -13,17 +6,24 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://milano.istruzionelombardia.gov.it/": {
+"http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Milano",
+"provincia": "Cremona",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": null
 },
 "https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bergamo",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://milano.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Milano",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -48,6 +48,15 @@
 "avvisi": 0,
 "errore": null
 },
+"https://re.istruzioneer.gov.it/": {
+"grezzi": 8,
+"scartati": [
+"https://re.istruzioneer.gov.it/category/docenti/interpello/"
+],
+"provincia": "Reggio Emilia",
+"avvisi": 7,
+"errore": null
+},
 "https://varese.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti-2/": {
 "grezzi": 0,
 "scartati": [],
@@ -55,17 +64,8 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://re.istruzioneer.gov.it/": {
-"grezzi": 9,
-"scartati": [
-"https://re.istruzioneer.gov.it/category/docenti/interpello/"
-],
-"provincia": "Reggio Emilia",
-"avvisi": 8,
-"errore": null
-},
 "https://pr.istruzioneer.gov.it/": {
-"grezzi": 5,
+"grezzi": 6,
 "scartati": [
 "https://nuvola.madisoft.it/interpelli/PRIC80600V/docenti",
 "https://nuvola.madisoft.it/interpelli/PRIC833007/docenti/fda631b7-d4d5-4a5b-8e7b-72191b6d79b3/candidatura",
@@ -73,7 +73,7 @@
 "https://nuvola.madisoft.it/interpelli/PRIC83800A/docenti"
 ],
 "provincia": "Parma",
-"avvisi": 0,
+"avvisi": 1,
 "errore": null
 },
 "https://www.hotels-ferrara.com/it/b19703/": {
@@ -124,34 +124,24 @@
 "avvisi": 7,
 "errore": null
 },
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 21,
-"scartati": [
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/"
-],
-"provincia": "Ferrara",
-"avvisi": 16,
-"errore": null
-},
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 32,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
-],
-"provincia": "Rovigo",
-"avvisi": 27,
+"https://padova.istruzioneveneto.gov.it/": {
+"grezzi": 37,
+"scartati": [],
+"provincia": "Padova",
+"avvisi": 37,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Arezzo",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/novara/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Novara",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -169,18 +159,28 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/novara/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Novara",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 27,
+"scartati": [
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/"
+],
+"provincia": "Ferrara",
+"avvisi": 22,
+"errore": null
 },
-"https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 35,
-"scartati": [],
-"provincia": "Padova",
-"avvisi": 35,
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 32,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
+],
+"provincia": "Rovigo",
+"avvisi": 27,
 "errore": null
 },
 "https://www.toscana-istruzione.it/atpisa/category/news/": {
@@ -214,7 +214,7 @@
 "errore": null
 },
 "https://www.atpromaistruzione.it/atp/tag/interpelli/": {
-"grezzi": 26,
+"grezzi": 25,
 "scartati": [
 "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
 "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
@@ -222,7 +222,7 @@
 "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/"
 ],
 "provincia": "Roma",
-"avvisi": 8,
+"avvisi": 7,
 "errore": null
 },
 "https://www.usplecce.it/": {
@@ -268,15 +268,6 @@
 "avvisi": 12,
 "errore": null
 },
-"https://www.istruzionesavona.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://www.istruzionesavona.gov.it/pagine/personale-ata---convocazione-in-presenza-collaboratori-scolastici-e"
-],
-"provincia": "Savona",
-"avvisi": 0,
-"errore": null
-},
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
 "grezzi": 949,
 "scartati": [
@@ -289,8 +280,17 @@
 "avvisi": 53,
 "errore": null
 },
+"https://www.istruzionesavona.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://www.istruzionesavona.gov.it/pagine/personale-ata---convocazione-in-presenza-collaboratori-scolastici-e"
+],
+"provincia": "Savona",
+"avvisi": 0,
+"errore": null
+},
 "https://www.uspbari.it/": {
-"grezzi": 52,
+"grezzi": 34,
 "scartati": [
 "https://www.uspbari.it/usp/author/mi20142",
 "https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-",
@@ -298,19 +298,26 @@
 "https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
 ],
 "provincia": "Bari",
-"avvisi": 16,
+"avvisi": 13,
 "errore": null
 },
 "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti": {
-"grezzi": 10,
+"grezzi": 14,
 "scartati": [
+"https://www.mim.gov.it/web/sondrio/-/ic-cosio-valtellino",
+"https://www.mim.gov.it/web/sondrio/-/ic-traona",
 "https://www.mim.gov.it/web/sondrio/-/ic-di-ponte-in-valtellina",
-"https://www.mim.gov.it/web/sondrio/-/ic-bormio-1",
-"https://www.mim.gov.it/web/sondrio/-/ic-paesi-retici-di-sondrio-1",
-"https://www.mim.gov.it/web/sondrio/-/ic-di-novate-mezzola"
+"https://www.mim.gov.it/web/sondrio/-/ic-bormio-1"
 ],
 "provincia": "Sondrio",
 "avvisi": 2,
+"errore": null
+},
+"https://www.usptaranto.it/": {
+"grezzi": 14,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 14,
 "errore": null
 },
 "https://www.ustlecce.it/": {
@@ -323,13 +330,6 @@
 ],
 "provincia": "Lecce",
 "avvisi": 0,
-"errore": null
-},
-"https://www.usptaranto.it/": {
-"grezzi": 16,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 16,
 "errore": null
 },
 "https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
