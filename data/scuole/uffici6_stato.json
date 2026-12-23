@@ -6,20 +6,6 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://monza.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://como.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Como",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
 "scartati": [],
@@ -34,12 +20,19 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://treviso.istruzioneveneto.gov.it/tag/interpelli-istituti-scolastici/": {
+"https://monza.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Treviso",
+"provincia": "Monza e Brianza",
 "avvisi": 0,
-"errore": null
+"errore": "SSLError"
+},
+"https://como.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Como",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://rn.istruzioneer.gov.it/category/personale-docente/interpelli_docenti/": {
 "grezzi": 0,
@@ -48,23 +41,18 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://treviso.istruzioneveneto.gov.it/tag/interpelli-istituti-scolastici/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Treviso",
+"avvisi": 0,
+"errore": null
+},
 "http://www.usppesarourbino.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Pesaro e Urbino",
 "avvisi": 0,
-"errore": null
-},
-"https://sr.usr.sicilia.it/": {
-"grezzi": 10,
-"scartati": [
-"https://twitter.com/home?status=INTERPELLO NAZIONALE – I.C. LEONARDO SINISGALLI -POTENZA-INSEGNAMENTO SCUOLA P",
-"https://www.facebook.com/sharer/sharer.php?u=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpello-naz",
-"https://www.linkedin.com/sharing/share-offsite/?url=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpe",
-"https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/gps/"
-],
-"provincia": "Siracusa",
-"avvisi": 3,
 "errore": null
 },
 "https://pc.istruzioneer.gov.it/": {
@@ -83,31 +71,24 @@
 "avvisi": 1,
 "errore": null
 },
+"https://sr.usr.sicilia.it/": {
+"grezzi": 10,
+"scartati": [
+"https://twitter.com/home?status=INTERPELLO NAZIONALE – I.C. LEONARDO SINISGALLI -POTENZA-INSEGNAMENTO SCUOLA P",
+"https://www.facebook.com/sharer/sharer.php?u=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpello-naz",
+"https://www.linkedin.com/sharing/share-offsite/?url=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpe",
+"https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/gps/"
+],
+"provincia": "Siracusa",
+"avvisi": 3,
+"errore": null
+},
 "https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Nuoro",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
-},
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Crotone",
-"avvisi": 0,
-"errore": null
-},
-"https://me.usr.sicilia.it/": {
-"grezzi": 14,
-"scartati": [
-"https://me.usr.sicilia.it/category/personale-scuola/interpelli/",
-"https://me.usr.sicilia.it/category/personale-scuola/interpelli/interpelli-nazionali/",
-"https://me.usr.sicilia.it/category/personale-scuola/interpelli/",
-"https://me.usr.sicilia.it/category/personale-scuola/interpelli/interpelli-nazionali/"
-],
-"provincia": "Messina",
-"avvisi": 10,
-"errore": null
 },
 "https://ra.istruzioneer.gov.it/": {
 "grezzi": 9,
@@ -121,10 +102,24 @@
 "avvisi": 5,
 "errore": null
 },
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Crotone",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Novara",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/cuneo/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -149,12 +144,17 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/cuneo/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
+"https://me.usr.sicilia.it/": {
+"grezzi": 17,
+"scartati": [
+"https://me.usr.sicilia.it/category/personale-scuola/interpelli/",
+"https://me.usr.sicilia.it/category/personale-scuola/interpelli/interpelli-nazionali/",
+"https://me.usr.sicilia.it/category/personale-scuola/interpelli/",
+"https://me.usr.sicilia.it/category/personale-scuola/interpelli/interpelli-nazionali/"
+],
+"provincia": "Messina",
+"avvisi": 13,
+"errore": null
 },
 "https://fc.istruzioneer.gov.it/": {
 "grezzi": 6,
@@ -204,17 +204,10 @@
 "errore": null
 },
 "https://www.mim.gov.it/web/brescia/": {
-"grezzi": 20,
+"grezzi": 23,
 "scartati": [],
 "provincia": "Brescia",
-"avvisi": 20,
-"errore": null
-},
-"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Chieti",
-"avvisi": 0,
+"avvisi": 23,
 "errore": null
 },
 "https://www.istruzioneatprc.it/category/recl/int/": {
@@ -227,6 +220,13 @@
 ],
 "provincia": "Reggio Calabria",
 "avvisi": 1,
+"errore": null
+},
+"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Chieti",
+"avvisi": 0,
 "errore": null
 },
 "https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
@@ -264,6 +264,13 @@
 "avvisi": 4,
 "errore": null
 },
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Udine",
+"avvisi": 0,
+"errore": "ConnectTimeout"
+},
 "https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
 "grezzi": 0,
 "scartati": [],
@@ -281,20 +288,6 @@
 ],
 "provincia": "Lecce",
 "avvisi": 9,
-"errore": null
-},
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Udine",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
-"https://www.mim.gov.it/web/cremona/": {
-"grezzi": 8,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 8,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/": {
@@ -319,6 +312,13 @@
 ],
 "provincia": "La Spezia",
 "avvisi": 0,
+"errore": null
+},
+"https://www.mim.gov.it/web/cremona/": {
+"grezzi": 9,
+"scartati": [],
+"provincia": "Cremona",
+"avvisi": 9,
 "errore": null
 },
 "https://www.ust.fi.it/mese/interpelli/": {
