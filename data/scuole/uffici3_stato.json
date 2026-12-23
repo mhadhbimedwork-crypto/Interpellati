@@ -48,20 +48,6 @@
 "avvisi": 2,
 "errore": null
 },
-"https://uspistruzione.fr.it/wp2/feed/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 2,
-"errore": null
-},
-"https://win.istruzioneverona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "https://rg.usr.sicilia.it/": {
 "grezzi": 6,
 "scartati": [
@@ -71,6 +57,20 @@
 ],
 "provincia": "Ragusa",
 "avvisi": 3,
+"errore": null
+},
+"https://win.istruzioneverona.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": "ConnectionError"
+},
+"https://uspistruzione.fr.it/wp2/feed/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Frosinone",
+"avvisi": 2,
 "errore": null
 },
 "https://www.csaimperia.it/": {
@@ -89,6 +89,17 @@
 "avvisi": 13,
 "errore": null
 },
+"https://venezia.istruzioneveneto.gov.it/": {
+"grezzi": 3,
+"scartati": [
+"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
+"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
+"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
+],
+"provincia": "Venezia",
+"avvisi": 0,
+"errore": null
+},
 "https://ct.usr.sicilia.it/": {
 "grezzi": 6,
 "scartati": [
@@ -101,17 +112,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://venezia.istruzioneveneto.gov.it/": {
-"grezzi": 3,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
-"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
-],
-"provincia": "Venezia",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzionepiacenza.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -119,22 +119,17 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzione.calabria.it/vibovalentia/": {
-"grezzi": 8,
-"scartati": [
-"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
-"https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-int",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato"
-],
-"provincia": "Vibo Valentia",
-"avvisi": 3,
-"errore": null
-},
 "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -152,13 +147,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
 "https://www.istruzionesavona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -166,11 +154,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 5,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 5,
+"https://www.istruzione.calabria.it/vibovalentia/": {
+"grezzi": 8,
+"scartati": [
+"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
+"https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-int",
+"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato",
+"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato"
+],
+"provincia": "Vibo Valentia",
+"avvisi": 3,
 "errore": null
 },
 "https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
@@ -183,6 +176,32 @@
 ],
 "provincia": null,
 "avvisi": 2,
+"errore": null
+},
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 5,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 5,
+"errore": null
+},
+"https://www.mim.gov.it/web/como/": {
+"grezzi": 10,
+"scartati": [],
+"provincia": "Como",
+"avvisi": 10,
+"errore": null
+},
+"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
+"grezzi": 79,
+"scartati": [
+"https://padova.istruzioneveneto.gov.it",
+"https://padova.istruzioneveneto.gov.it",
+"https://padova.istruzioneveneto.gov.it",
+"https://padova.istruzioneveneto.gov.it"
+],
+"provincia": "Padova",
+"avvisi": 70,
 "errore": null
 },
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
@@ -211,23 +230,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
-"grezzi": 79,
-"scartati": [
-"https://padova.istruzioneveneto.gov.it",
-"https://padova.istruzioneveneto.gov.it",
-"https://padova.istruzioneveneto.gov.it",
-"https://padova.istruzioneveneto.gov.it"
-],
-"provincia": "Padova",
-"avvisi": 70,
-"errore": null
-},
-"https://www.mim.gov.it/web/como/": {
-"grezzi": 10,
+"https://www.usplatina.it/wp/": {
+"grezzi": 0,
 "scartati": [],
-"provincia": "Como",
-"avvisi": 10,
+"provincia": "Latina",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionebrindisi.it/category/interpelli/": {
@@ -249,30 +256,11 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.usplatina.it/wp/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 0,
-"errore": null
-},
 "https://www.usp-rieti.it/": {
 "grezzi": 8,
 "scartati": [],
 "provincia": "Rieti",
 "avvisi": 8,
-"errore": null
-},
-"https://www.istruzione-ancona.it/category/docenti/": {
-"grezzi": 78,
-"scartati": [
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
-"https://www.istruzione-ancona.it/author/veroli/",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
-],
-"provincia": "Ancona",
-"avvisi": 17,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
@@ -299,6 +287,18 @@
 "avvisi": 1,
 "errore": null
 },
+"https://www.istruzione-ancona.it/category/docenti/": {
+"grezzi": 78,
+"scartati": [
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
+"https://www.istruzione-ancona.it/author/veroli/",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
+],
+"provincia": "Ancona",
+"avvisi": 17,
+"errore": null
+},
 "https://www.uspascolipiceno.it/wordpress/interpelli/": {
 "grezzi": 16,
 "scartati": [
@@ -309,6 +309,13 @@
 ],
 "provincia": "Fermo",
 "avvisi": 1,
+"errore": null
+},
+"https://www.usptaranto.it/": {
+"grezzi": 16,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 16,
 "errore": null
 },
 "https://www.ustlecce.it/": {
@@ -323,13 +330,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 16,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 16,
-"errore": null
-},
 "https://www.mim.gov.it/web/isernia/interpelli/": {
 "grezzi": 7,
 "scartati": [
@@ -342,13 +342,6 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.usrfvg.gov.it/feed/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": null,
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti": {
 "grezzi": 14,
 "scartati": [
@@ -360,5 +353,12 @@
 "provincia": "Sondrio",
 "avvisi": 2,
 "errore": null
+},
+"https://www.usrfvg.gov.it/feed/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": null,
+"avvisi": 0,
+"errore": "ConnectTimeout"
 }
 }
