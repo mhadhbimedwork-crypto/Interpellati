@@ -1,18 +1,18 @@
-# Scansione profonda B015/B017 — 2026-12-22 21:10
+# Scansione profonda B015/B017 — 2026-12-23 13:34
 
-Periodo: dal 2026-10-23 a oggi.
+Periodo: dal 2026-10-24 a oggi.
 
-- USR: 12/40 siti letti, 4802 pagine, 166 documenti aperti
-- UST: 167/555 siti letti, 103186 pagine, 6040 documenti aperti
-- scuola: 572/616 siti letti, 70510 pagine, 1421 documenti aperti
-- esterno: 2/3 siti letti, 904 pagine, 63 documenti aperti
+- USR: 12/40 siti letti, 4446 pagine, 169 documenti aperti
+- UST: 173/561 siti letti, 106686 pagine, 6135 documenti aperti
+- scuola: 568/616 siti letti, 70221 pagine, 1413 documenti aperti
+- esterno: 2/3 siti letti, 1041 pagine, 64 documenti aperti
 
 Avvisi B015/B017 trovati: 67 (veri interpelli: 22, ancora aperti: 22). Importati nell'app: 6.
 
 ## Campania
 
-- **B017** · 2026-12-17 · CE · NOTIZIE · scad. ? · interno/non interpello · fonte: Ufficio scolastico Caserta · https://www.uat-caserta.it/notizie/
-- **B017** · 2026-11-02 · CE · DECRETI DI ESCLUSIONE CLASSE DI CONCORSO A018 E B017 · scad. ? · interno/non interpello · fonte: Ufficio scolastico Caserta · https://www.uat-caserta.it/2026/11/02/decreti-di-escusione-classe-di-concorso-a018-e-b017/
+- **B017** · 2026-12-17 · CE · NOTIZIE · scad. ? · interno/non interpello · fonte: Ufficio scolastico Caserta (home) · https://www.uat-caserta.it/notizie/
+- **B017** · 2026-11-02 · CE · DECRETI DI ESCLUSIONE CLASSE DI CONCORSO A018 E B017 · scad. ? · interno/non interpello · fonte: Ufficio scolastico Caserta (home) · https://www.uat-caserta.it/2026/11/02/decreti-di-escusione-classe-di-concorso-a018-e-b017/
 
 ## Emilia-Romagna
 
@@ -72,11 +72,11 @@ Avvisi B015/B017 trovati: 67 (veri interpelli: 22, ancora aperti: 22). Importati
 - **B017** · 2026-11-24 · SO · 24 novembre 2026 B017 – ITI “Mattei” di Sondrio · scad. ? · aperto · fonte: scuolainterpelli.it · https://www.scuolainterpelli.it/interpelli-scuola-24-novembre-2026/
 - **B015** · 2026-11-20 · LC · IIS "F. Viganò" - Merate · scad. ? · aperto · fonte: UST Lecco · https://www.mim.gov.it/web/lecco/-/iis-f-vigano-merate-16
 - **B015** · 2026-11-20 · LC · B015 – IIS “F. Viganò” – Merate · scad. ? · aperto · fonte: scuolainterpelli.it · https://www.scuolainterpelli.it/interpelli-scuola-20-novembre-2026/
-- **B017** · 2026-11-14 · CO · Interpello - Magistri Cumacini · scad. ? · aperto · fonte: UST Como (portale MIM) · https://www.mim.gov.it/web/como/-/interpello-magistri-cumacini-1
+- **B017** · 2026-11-14 · CO · Interpello - Magistri Cumacini · scad. ? · aperto · fonte: Ufficio scolastico Como · https://www.mim.gov.it/web/como/-/interpello-magistri-cumacini-1
 - **B017** · 2026-11-11 · LO · I.I.S. Codogno · scad. ? · aperto · fonte: UST Lodi (portale MIM) · https://www.mim.gov.it/web/lodi/-/i-i-s-codogno-16
 - **B017** · 2026-11-11 · LO · 11 novembre 2026 B017 – I.I.S. Codogno · scad. ? · aperto · fonte: scuolainterpelli.it · https://www.scuolainterpelli.it/interpelli-scuola-11-novembre-2026/
 - **B017** · 2026-11-03 · SO · Interpello - I.I.S. Da Vinci di Chiavenna · scad. ? · aperto · fonte: UST Sondrio (portale MIM) · https://www.mim.gov.it/web/sondrio/-/interpello-i-i-s-da-vinci-di-chiavenna-5
-- **B017** · 2026-11-02 · CR · Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Meccaniche, · scad. ? · aperto · fonte: UST Cremona (portale MIM) · https://www.mim.gov.it/web/cremona/-/interpello-per-selezione-di-personale-docente-classe-di-concorso-b017-lab-di-scienze-e-tecnologie-meccaniche-18-ore-sede-9h-ita-cremona-crema-e-9h-iis
+- **B017** · 2026-11-02 · CR · Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Meccaniche, · scad. ? · aperto · fonte: Ufficio scolastico Cremona · https://www.mim.gov.it/web/cremona/-/interpello-per-selezione-di-personale-docente-classe-di-concorso-b017-lab-di-scienze-e-tecnologie-meccaniche-18-ore-sede-9h-ita-cremona-crema-e-9h-iis
 - **B017** · 2026-11-02 · CR · B017 – Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Mecc · scad. ? · aperto · fonte: scuolainterpelli.it · https://www.scuolainterpelli.it/interpelli-scuola-2-novembre-2026/
 
 ## Piemonte
@@ -102,10 +102,10 @@ Avvisi B015/B017 trovati: 67 (veri interpelli: 22, ancora aperti: 22). Importati
 
 ## USR regionali
 
-- USR Piemonte (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-piemonte
+- USR Campania (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-campania
 - USR Molise: letto · avvisi 0 · https://www.istruzionemolise.it/
 - USR Sardegna: NON letto (SSLError) · avvisi 0 · https://www.sardegna.istruzione.it/
-- USR Campania (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-campania
+- USR Piemonte (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-piemonte
 - USR Veneto: letto · avvisi 0 · https://istruzioneveneto.gov.it/
 - USR Lombardia: NON letto (ConnectionError) · avvisi 0 · https://usr.istruzione.lombardia.gov.it/
 - USR Piemonte: NON letto (robots.txt o non raggiungibile) · avvisi 0 · https://www.istruzionepiemonte.it/
@@ -113,9 +113,9 @@ Avvisi B015/B017 trovati: 67 (veri interpelli: 22, ancora aperti: 22). Importati
 - USR Puglia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-puglia
 - Sovrintendenza Valle d'Aosta: NON letto (ConnectTimeout) · avvisi 0 · https://www.scuole.vda.it/
 - USR Piemonte – interpelli: NON letto (robots.txt o non raggiungibile) · avvisi 0 · https://www.istruzionepiemonte.it/interpelli/
-- USR Toscana: NON letto (SSLError) · avvisi 0 · https://www.toscana.istruzione.it/
-- USR Campania: NON letto (SSLError) · avvisi 0 · https://www.campania.istruzione.it/
 - USR Friuli Venezia Giulia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-friuli-venezia-giulia
+- USR Campania: NON letto (SSLError) · avvisi 0 · https://www.campania.istruzione.it/
+- USR Toscana: NON letto (SSLError) · avvisi 0 · https://www.toscana.istruzione.it/
 - USR Sardegna (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/usr-sardegna
 - USR Abruzzo: NON letto (ConnectionError) · avvisi 0 · https://www.usr.abruzzo.it/
 - USR Lazio (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-lazio
@@ -129,12 +129,12 @@ Avvisi B015/B017 trovati: 67 (veri interpelli: 22, ancora aperti: 22). Importati
 - USR Marche – interpelli nazionali (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/miur-usr-marche/interpelli-nazionali
 - USR Basilicata: NON letto (ConnectionError) · avvisi 0 · https://www.istruzionebasilicata.it/
 - USR Sicilia – interpelli nazionali: NON letto (HTTP 404) · avvisi 0 · https://www.usr.sicilia.it/index.php/category/interpelli-nazionali/
-- USR Abruzzo (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-abruzzo
 - USR Umbria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-umbria
+- USR Abruzzo (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-abruzzo
 - USR Lombardia (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/usr-lombardia
-- USR Marche (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-marche
 - USR Basilicata (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-basilicata
 - USR Veneto (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-veneto
+- USR Marche (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-marche
 - USR Emilia-Romagna: letto · avvisi 0 · https://www.istruzioneer.gov.it/
 - USR Friuli Venezia Giulia: NON letto (ConnectTimeout) · avvisi 0 · https://www.usrfvg.gov.it/
 - USR Calabria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-calabria
