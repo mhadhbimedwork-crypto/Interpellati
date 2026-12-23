@@ -6,19 +6,19 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://interpelloweb.it/interpelli-supplenze/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": null,
+"avvisi": 3,
+"errore": null
+},
 "https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lodi",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://interpelloweb.it/interpelli-supplenze/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": null,
-"avvisi": 2,
-"errore": null
 },
 "http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
 "grezzi": 0,
@@ -81,21 +81,12 @@
 "errore": null
 },
 "https://mo.istruzioneer.gov.it/": {
-"grezzi": 13,
-"scartati": [],
+"grezzi": 14,
+"scartati": [
+"https://mo.istruzioneer.gov.it/"
+],
 "provincia": "Modena",
 "avvisi": 13,
-"errore": null
-},
-"https://venezia.istruzioneveneto.gov.it/": {
-"grezzi": 3,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
-"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
-],
-"provincia": "Venezia",
-"avvisi": 0,
 "errore": null
 },
 "https://ct.usr.sicilia.it/": {
@@ -110,6 +101,17 @@
 "avvisi": 0,
 "errore": null
 },
+"https://venezia.istruzioneveneto.gov.it/": {
+"grezzi": 3,
+"scartati": [
+"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
+"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
+"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
+],
+"provincia": "Venezia",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionepiacenza.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -117,17 +119,22 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzione.calabria.it/vibovalentia/": {
+"grezzi": 8,
+"scartati": [
+"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
+"https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-int",
+"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato",
+"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato"
+],
+"provincia": "Vibo Valentia",
+"avvisi": 3,
+"errore": null
+},
 "https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -145,23 +152,25 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzione.calabria.it/vibovalentia/": {
-"grezzi": 8,
-"scartati": [
-"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
-"https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-int",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato"
-],
-"provincia": "Vibo Valentia",
-"avvisi": 3,
-"errore": null
+"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionesavona.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Savona",
 "avvisi": 0,
+"errore": null
+},
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 5,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 5,
 "errore": null
 },
 "https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
@@ -174,20 +183,6 @@
 ],
 "provincia": null,
 "avvisi": 2,
-"errore": null
-},
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 5,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 5,
-"errore": null
-},
-"https://www.mim.gov.it/web/como/": {
-"grezzi": 10,
-"scartati": [],
-"provincia": "Como",
-"avvisi": 10,
 "errore": null
 },
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
@@ -209,6 +204,13 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
+"https://www.istruzioneimperia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Imperia",
+"avvisi": 0,
+"errore": null
+},
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
 "grezzi": 79,
 "scartati": [
@@ -221,18 +223,11 @@
 "avvisi": 70,
 "errore": null
 },
-"https://www.istruzioneimperia.gov.it/": {
-"grezzi": 0,
+"https://www.mim.gov.it/web/como/": {
+"grezzi": 10,
 "scartati": [],
-"provincia": "Imperia",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usplatina.it/wp/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 0,
+"provincia": "Como",
+"avvisi": 10,
 "errore": null
 },
 "https://www.istruzionebrindisi.it/category/interpelli/": {
@@ -254,23 +249,18 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
+"https://www.usplatina.it/wp/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
+"avvisi": 0,
+"errore": null
+},
 "https://www.usp-rieti.it/": {
 "grezzi": 8,
 "scartati": [],
 "provincia": "Rieti",
 "avvisi": 8,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
-"grezzi": 949,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-nannini-per-il-reclutamento-di-personale-do",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-san-marcello-posto-di-sostegno-scuola-prima",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-don-milani-classe-di-concorso-adee-scuola-p"
-],
-"provincia": "Pistoia",
-"avvisi": 53,
 "errore": null
 },
 "https://www.istruzione-ancona.it/category/docenti/": {
@@ -285,13 +275,25 @@
 "avvisi": 17,
 "errore": null
 },
-"https://www.mim.gov.it/web/milano/": {
-"grezzi": 35,
+"https://www.ufficioscolasticoprovinciale.pistoia.it/": {
+"grezzi": 949,
 "scartati": [
-"https://www.mim.gov.it/web/milano/-/ic-franceschini-rho-3",
-"https://www.mim.gov.it/web/milano/-/ic-croci-paderno-dugnano-9",
-"https://www.mim.gov.it/web/milano/-/iis-bernocchi-legnano-8",
-"https://www.mim.gov.it/web/milano/-/ic-galvani-milano-4"
+"https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-nannini-per-il-reclutamento-di-personale-do",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-san-marcello-posto-di-sostegno-scuola-prima",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-don-milani-classe-di-concorso-adee-scuola-p"
+],
+"provincia": "Pistoia",
+"avvisi": 53,
+"errore": null
+},
+"https://www.mim.gov.it/web/milano/": {
+"grezzi": 41,
+"scartati": [
+"https://www.mim.gov.it/web/milano/-/ic-dante-alighieri-vittuone-3",
+"https://www.mim.gov.it/web/milano/-/ic-quintino-di-vona-cassano-d-adda-17",
+"https://www.mim.gov.it/web/milano/-/ic-rita-levi-montalcini-buccinasco-9",
+"https://www.mim.gov.it/web/milano/-/ic-cantu-milano-7"
 ],
 "provincia": "Milano",
 "avvisi": 1,
@@ -309,13 +311,6 @@
 "avvisi": 1,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 16,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 16,
-"errore": null
-},
 "https://www.ustlecce.it/": {
 "grezzi": 4,
 "scartati": [
@@ -328,12 +323,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usrfvg.gov.it/feed/": {
-"grezzi": 0,
+"https://www.usptaranto.it/": {
+"grezzi": 16,
 "scartati": [],
-"provincia": null,
-"avvisi": 0,
-"errore": "ConnectTimeout"
+"provincia": "Taranto",
+"avvisi": 16,
+"errore": null
 },
 "https://www.mim.gov.it/web/isernia/interpelli/": {
 "grezzi": 7,
@@ -346,6 +341,13 @@
 "provincia": "Isernia",
 "avvisi": 3,
 "errore": null
+},
+"https://www.usrfvg.gov.it/feed/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": null,
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti": {
 "grezzi": 14,
