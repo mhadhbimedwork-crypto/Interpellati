@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-10T16:33:16+01:00",
-    "stato": "non_risolto",
-    "problema": "Completezza in 'attenzione': 14 avvisi mancanti su 159 del riferimento (erano 12/143). Nessuna issue Sentinella aperta.",
-    "azione": "Nessuna modifica: causa strutturale negli scraper (fuori perimetro guardiano), gia' segnalata nei run precedenti.",
-    "pr": null,
-    "serve_all_utente": "Sessione dedicata sugli scraper per i buchi di completezza (ora 14)."
-  },
-  {
     "quando": "2026-12-11T00:33:27+01:00",
     "stato": "allarme",
     "problema": "«Controllo completezza» senza successi da 12 h: i cron schedule di GitHub non partono (ultimo scheduled 09/12 22:39Z); il rilancio manuale delle 23:27Z e' riuscito.",
@@ -333,6 +325,15 @@
     "stato": "ok",
     "problema": "Stesse fonti mute (Firenze, Piacenza, Frosinone x2), uffici con robots.txt e canarino Venezia info",
     "azione": "Nessuna issue/PR aperta, salute ok. Silenzio dal 17-18/12 coerente con pausa natalizia, gia' verificato il 22/12; formato non cambiato. Nessuna modifica al codice",
+    "pr": null,
+    "merge": false,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-24T00:40:00+01:00",
+    "stato": "ok",
+    "problema": "Invariato: fonti mute (Firenze, Piacenza, Frosinone x2, USR Sicilia Telegram) e 'formato cambiato?' su pochi uffici; canarino Venezia info; salute ok; nessuna issue/PR aperta",
+    "azione": "Nessuna: pausa natalizia gia' diagnosticata nei 3 esiti precedenti (HTML e RSS tacciono insieme, formato invariato). Nessuna modifica al codice",
     "pr": null,
     "merge": false,
     "serve_all_utente": ""
