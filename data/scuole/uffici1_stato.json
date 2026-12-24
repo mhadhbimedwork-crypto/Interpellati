@@ -1,11 +1,4 @@
 {
-"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -13,12 +6,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
+"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Bergamo",
+"provincia": "Frosinone",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": "ConnectionError"
 },
 "https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
 "grezzi": 0,
@@ -27,17 +20,24 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://milano.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Milano",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecco",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://milano.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Milano",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -105,6 +105,13 @@
 "avvisi": 11,
 "errore": null
 },
+"https://tp.usr.sicilia.it/": {
+"grezzi": 7,
+"scartati": [],
+"provincia": "Trapani",
+"avvisi": 7,
+"errore": null
+},
 "https://fe.istruzioneer.gov.it/": {
 "grezzi": 17,
 "scartati": [
@@ -128,17 +135,10 @@
 "avvisi": 6,
 "errore": null
 },
-"https://tp.usr.sicilia.it/": {
-"grezzi": 7,
-"scartati": [],
-"provincia": "Trapani",
-"avvisi": 7,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
+"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Arezzo",
+"provincia": "Cuneo",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -156,10 +156,10 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
+"https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Cuneo",
+"provincia": "Arezzo",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -182,13 +182,6 @@
 "avvisi": 28,
 "errore": null
 },
-"https://www.toscana-istruzione.it/atpisa/category/news/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pisa",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "https://www.istruzionematera.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -196,28 +189,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usp-rieti.it/feed/": {
-"grezzi": 4,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 4,
-"errore": null
-},
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
-],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usplecce.it/": {
+"https://www.toscana-istruzione.it/atpisa/category/news/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Lecce",
+"provincia": "Pisa",
 "avvisi": 0,
-"errore": null
+"errore": "HTTP 404"
 },
 "https://www.atpromaistruzione.it/atp/tag/interpelli/": {
 "grezzi": 26,
@@ -231,6 +208,20 @@
 "avvisi": 8,
 "errore": null
 },
+"https://www.usp-rieti.it/feed/": {
+"grezzi": 4,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 4,
+"errore": null
+},
+"https://www.usplecce.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecce",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzione.calabria.it/cosenza/category/interdoc/": {
 "grezzi": 9,
 "scartati": [
@@ -241,6 +232,15 @@
 ],
 "provincia": "Cosenza",
 "avvisi": 3,
+"errore": null
+},
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
+],
+"provincia": "Vicenza",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionebrindisi.it/": {
@@ -288,20 +288,6 @@
 "avvisi": 11,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 14,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 14,
-"errore": null
-},
-"https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti": {
-"grezzi": 18,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 18,
-"errore": null
-},
 "https://www.ustlecce.it/": {
 "grezzi": 3,
 "scartati": [
@@ -312,6 +298,20 @@
 "provincia": "Lecce",
 "avvisi": 0,
 "errore": null
+},
+"https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti": {
+"grezzi": 18,
+"scartati": [],
+"provincia": "Cremona",
+"avvisi": 18,
+"errore": null
+},
+"https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pordenone",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti/": {
 "grezzi": 14,
@@ -325,12 +325,12 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
-"grezzi": 0,
+"https://www.usptaranto.it/": {
+"grezzi": 14,
 "scartati": [],
-"provincia": "Pordenone",
-"avvisi": 0,
-"errore": "ConnectTimeout"
+"provincia": "Taranto",
+"avvisi": 14,
+"errore": null
 },
 "https://www.istruzionegenova.gov.it/pagine/interpelli---docenti": {
 "grezzi": 118,
