@@ -6,19 +6,19 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lodi",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://interpelloweb.it/interpelli-supplenze/": {
 "grezzi": 3,
 "scartati": [],
 "provincia": null,
 "avvisi": 3,
 "errore": null
+},
+"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lodi",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://pr.istruzioneer.gov.it/feed/": {
 "grezzi": 0,
@@ -48,13 +48,6 @@
 "avvisi": 1,
 "errore": null
 },
-"https://uspistruzione.fr.it/wp2/feed/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 3,
-"errore": null
-},
 "https://rg.usr.sicilia.it/": {
 "grezzi": 6,
 "scartati": [
@@ -63,6 +56,13 @@
 "https://docs.google.com/viewer?url=https%3A%2F%2Frg.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin%"
 ],
 "provincia": "Ragusa",
+"avvisi": 3,
+"errore": null
+},
+"https://uspistruzione.fr.it/wp2/feed/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "Frosinone",
 "avvisi": 3,
 "errore": null
 },
@@ -77,6 +77,17 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Imperia",
+"avvisi": 0,
+"errore": null
+},
+"https://venezia.istruzioneveneto.gov.it/": {
+"grezzi": 3,
+"scartati": [
+"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
+"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
+"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
+],
+"provincia": "Venezia",
 "avvisi": 0,
 "errore": null
 },
@@ -96,17 +107,6 @@
 "https://ct.usr.sicilia.it/wp-content/uploads/Interpello-per-la-copertura-di-N.-1-posto-Sostegno-Scuola-Primari"
 ],
 "provincia": "Catania",
-"avvisi": 0,
-"errore": null
-},
-"https://venezia.istruzioneveneto.gov.it/": {
-"grezzi": 3,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
-"https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
-],
-"provincia": "Venezia",
 "avvisi": 0,
 "errore": null
 },
@@ -152,16 +152,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzione.calabria.it/vibovalentia/": {
-"grezzi": 8,
+"https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
+"grezzi": 15,
 "scartati": [
-"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
-"https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-int",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato"
+"https://twitter.com/home?status=INTERPELLO PREVENTIVO NAZIONALE PER IL CONFERIMENTO DI SUPPLENZA BREVE (art. 2",
+"https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-sc",
+"https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comm",
+"https://twitter.com/home?status=INTERPELLO PER SUPPLENZA PER N. 4 ORE SETTIMANALI FINO AL 08/06/2027 C.D.C. A0"
 ],
-"provincia": "Vibo Valentia",
-"avvisi": 3,
+"provincia": null,
+"avvisi": 1,
 "errore": null
 },
 "https://www.orizzontescuola.it/tag/interpelli/": {
@@ -171,18 +171,30 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 5,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 5,
-"errore": null
-},
 "https://www.istruzioneimperia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Imperia",
 "avvisi": 0,
+"errore": null
+},
+"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
+"grezzi": 79,
+"scartati": [
+"https://padova.istruzioneveneto.gov.it",
+"https://padova.istruzioneveneto.gov.it",
+"https://padova.istruzioneveneto.gov.it",
+"https://padova.istruzioneveneto.gov.it"
+],
+"provincia": "Padova",
+"avvisi": 70,
+"errore": null
+},
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 5,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 5,
 "errore": null
 },
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
@@ -197,36 +209,12 @@
 "avvisi": 13,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
-"grezzi": 15,
-"scartati": [
-"https://twitter.com/home?status=INTERPELLO PREVENTIVO NAZIONALE PER IL CONFERIMENTO DI SUPPLENZA BREVE (art. 2",
-"https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-sc",
-"https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comm",
-"https://twitter.com/home?status=INTERPELLO PER SUPPLENZA PER N. 4 ORE SETTIMANALI FINO AL 08/06/2027 C.D.C. A0"
-],
-"provincia": null,
-"avvisi": 1,
-"errore": null
-},
 "https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Rieti",
 "avvisi": 0,
 "errore": "HTTP 404"
-},
-"https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
-"grezzi": 79,
-"scartati": [
-"https://padova.istruzioneveneto.gov.it",
-"https://padova.istruzioneveneto.gov.it",
-"https://padova.istruzioneveneto.gov.it",
-"https://padova.istruzioneveneto.gov.it"
-],
-"provincia": "Padova",
-"avvisi": 70,
-"errore": null
 },
 "https://www.usppotenza.it/": {
 "grezzi": 0,
@@ -247,16 +235,16 @@
 "avvisi": 4,
 "errore": null
 },
-"https://www.ustlecce.it/index.php/personale-docente": {
-"grezzi": 36,
+"https://www.istruzionebrindisi.it/category/interpelli/": {
+"grezzi": 44,
 "scartati": [
-"https://www.ustlecce.it/index.php/interpelli/file/3994-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
-"https://www.ustlecce.it/index.php/interpelli/file/3993-interpello-nazionale-per-supplenza-su-classe-di-concors",
-"https://www.ustlecce.it/index.php/interpelli/file/3992-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
-"https://www.ustlecce.it/index.php/interpelli/file/3986-interpello-nazionale-per-supplenza-classe-di-concorso-a"
+"https://www.istruzionebrindisi.it/interpello-2-supplenze-posto-sostegno-primaria-al-30-06-2027/",
+"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
+"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
+"https://www.istruzionebrindisi.it/interpello-per-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-ele"
 ],
-"provincia": "Lecce",
-"avvisi": 10,
+"provincia": "Brindisi",
+"avvisi": 25,
 "errore": null
 },
 "https://www.usr.sicilia.it/": {
@@ -271,24 +259,24 @@
 "avvisi": 9,
 "errore": null
 },
-"https://www.istruzionebrindisi.it/category/interpelli/": {
-"grezzi": 44,
-"scartati": [
-"https://www.istruzionebrindisi.it/interpello-2-supplenze-posto-sostegno-primaria-al-30-06-2027/",
-"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
-"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
-"https://www.istruzionebrindisi.it/interpello-per-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-ele"
-],
-"provincia": "Brindisi",
-"avvisi": 25,
-"errore": null
-},
 "http://www.uspmc.sinp.net/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Macerata",
 "avvisi": 0,
 "errore": "ConnectTimeout"
+},
+"https://www.ustlecce.it/index.php/personale-docente": {
+"grezzi": 36,
+"scartati": [
+"https://www.ustlecce.it/index.php/interpelli/file/3994-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
+"https://www.ustlecce.it/index.php/interpelli/file/3993-interpello-nazionale-per-supplenza-su-classe-di-concors",
+"https://www.ustlecce.it/index.php/interpelli/file/3992-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
+"https://www.ustlecce.it/index.php/interpelli/file/3986-interpello-nazionale-per-supplenza-classe-di-concorso-a"
+],
+"provincia": "Lecce",
+"avvisi": 10,
+"errore": null
 },
 "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti": {
 "grezzi": 14,
@@ -300,13 +288,6 @@
 ],
 "provincia": "Lodi",
 "avvisi": 2,
-"errore": null
-},
-"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Caserta",
-"avvisi": 0,
 "errore": null
 },
 "https://www.istruzione-ancona.it/category/docenti/": {
@@ -332,6 +313,20 @@
 "provincia": "Pistoia",
 "avvisi": 59,
 "errore": null
+},
+"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Caserta",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzione.calabria.it/vibovalentia/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vibo Valentia",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.ust.fi.it/mese/interpelli/": {
 "grezzi": 28,
