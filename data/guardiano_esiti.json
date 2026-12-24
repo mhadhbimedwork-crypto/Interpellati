@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-12-11T00:33:27+01:00",
-    "stato": "allarme",
-    "problema": "«Controllo completezza» senza successi da 12 h: i cron schedule di GitHub non partono (ultimo scheduled 09/12 22:39Z); il rilancio manuale delle 23:27Z e' riuscito.",
-    "azione": "Nessuna modifica al codice (transitorio, workflow e script ok). Buchi completezza ancora 14/159, gia' segnalati.",
-    "pr": null,
-    "serve_all_utente": "Nulla di urgente; se i cron restano muti, verificare che il repo non sia inattivo/disabilitato per i workflow schedulati."
-  },
-  {
     "quando": "2026-12-11T08:33:35+01:00",
     "stato": "non_risolto",
     "problema": "Completezza in 'attenzione': 19 avvisi mancanti su 260 del riferimento (erano 14/159). Nessun workflow in allarme, nessuna issue Sentinella aperta.",
@@ -334,6 +326,15 @@
     "stato": "ok",
     "problema": "Invariato: fonti mute (Firenze, Piacenza, Frosinone x2, USR Sicilia Telegram) e 'formato cambiato?' su pochi uffici; canarino Venezia info; salute ok; nessuna issue/PR aperta",
     "azione": "Nessuna: pausa natalizia gia' diagnosticata nei 3 esiti precedenti (HTML e RSS tacciono insieme, formato invariato). Nessuna modifica al codice",
+    "pr": null,
+    "merge": false,
+    "serve_all_utente": ""
+  },
+  {
+    "quando": "2026-12-24T08:40:00+01:00",
+    "stato": "ok",
+    "problema": "Invariato: stesse fonti mute (Firenze, Piacenza, Frosinone x2, USR Sicilia Telegram), robots.txt su alcuni uffici (rispettato), canarino Venezia info; salute ok; nessuna issue/PR aperta",
+    "azione": "Nessuna: pausa natalizia gia' diagnosticata negli esiti precedenti, formato invariato. Nessuna modifica al codice",
     "pr": null,
     "merge": false,
     "serve_all_utente": ""
