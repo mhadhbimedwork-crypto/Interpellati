@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T17:20:46+01:00",
+ "aggiornato": "2026-12-24T18:02:17+01:00",
  "stato": "attenzione",
  "canarini": [
   {
@@ -13,8 +13,9 @@
    "nome": "UST Lodi (portale MIM)",
    "min": 3,
    "url": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-   "trovati": 98,
-   "esito": "ok"
+   "trovati": 0,
+   "esito": "irraggiungibile",
+   "motivo": "ReadTimeout"
   },
   {
    "nome": "UST Ferrara (WordPress)",
@@ -54,6 +55,13 @@
   }
  ],
  "allarmi": [
+  {
+   "gravita": "attenzione",
+   "tipo": "canarino: irraggiungibile",
+   "fonte": "UST Lodi (portale MIM)",
+   "motivo": "ReadTimeout",
+   "url": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti"
+  },
   {
    "gravita": "info",
    "tipo": "canarino: pagina non aggiornata dall'ufficio",
@@ -246,13 +254,7 @@
    "gravita": "attenzione",
    "tipo": "siti scuole in calo",
    "area": "nordovest_report",
-   "motivo": "letti 63.2% (prima fino a 74.2%)"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "siti scuole in calo",
-   "area": "prioritaB_report",
-   "motivo": "letti 67.7% (prima fino a 76.7%)"
+   "motivo": "letti 63.5% (prima fino a 74.2%)"
   },
   {
    "gravita": "attenzione",
@@ -264,7 +266,7 @@
    "gravita": "attenzione",
    "tipo": "siti scuole in calo",
    "area": "sud_report",
-   "motivo": "letti 71.6% (prima fino a 88.7%)"
+   "motivo": "letti 82.2% (prima fino a 88.7%)"
   }
  ],
  "blocchi_uffici_oggi": {
