@@ -6,13 +6,6 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://bergamo.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://lecco.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -24,6 +17,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cremona",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://bergamo.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -64,19 +64,24 @@
 "avvisi": 0,
 "errore": null
 },
+"https://cl-en.usr.sicilia.it/": {
+"grezzi": 11,
+"scartati": [
+"https://twitter.com/home?status=Interpello per il conferimento di una supplenza su posto di Assistente Tecnico",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-ata/reclutamento-ata/",
+"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
+],
+"provincia": "Enna",
+"avvisi": 7,
+"errore": null
+},
 "https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Salerno",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"http://www.uspss.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Sassari",
-"avvisi": 0,
-"errore": null
 },
 "https://t.me/s/usr_sicilia": {
 "grezzi": 13,
@@ -90,27 +95,11 @@
 "avvisi": 3,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/": {
-"grezzi": 17,
-"scartati": [
-"https://twitter.com/home?status=Interpello per il conferimento di una supplenza su posto di Assistente Tecnico",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-ata/reclutamento-ata/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
-],
-"provincia": "Enna",
-"avvisi": 10,
-"errore": null
-},
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 18,
-"scartati": [
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/"
-],
-"provincia": "Ferrara",
-"avvisi": 15,
+"http://www.uspss.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Sassari",
+"avvisi": 0,
 "errore": null
 },
 "https://pc.istruzioneer.gov.it/interpelli/": {
@@ -124,12 +113,23 @@
 "avvisi": 1,
 "errore": null
 },
-"https://www.istruzionepiemonte.it/": {
+"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Vercelli",
+"provincia": "Catanzaro",
 "avvisi": 0,
-"errore": "robots.txt vieta il bot"
+"errore": null
+},
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 17,
+"scartati": [
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/"
+],
+"provincia": "Ferrara",
+"avvisi": 14,
+"errore": null
 },
 "https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
 "grezzi": 0,
@@ -152,12 +152,12 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
+"https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Catanzaro",
+"provincia": "Vercelli",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://me.usr.sicilia.it/personale-scuola/interpelli/": {
 "grezzi": 31,
@@ -185,6 +185,16 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
+"https://www.csateramo.it/wpusp/archive/category/news": {
+"grezzi": 2,
+"scartati": [
+"https://www.csateramo.it/wpusp/archive/pubblicazione-bolletino-nomine-da-gps-del-17122026",
+"https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-gps-del-15122026"
+],
+"provincia": "Teramo",
+"avvisi": 0,
+"errore": null
+},
 "https://rovigo.istruzioneveneto.gov.it/": {
 "grezzi": 33,
 "scartati": [
@@ -195,16 +205,6 @@
 ],
 "provincia": "Rovigo",
 "avvisi": 28,
-"errore": null
-},
-"https://www.csateramo.it/wpusp/archive/category/news": {
-"grezzi": 2,
-"scartati": [
-"https://www.csateramo.it/wpusp/archive/pubblicazione-bolletino-nomine-da-gps-del-17122026",
-"https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-gps-del-15122026"
-],
-"provincia": "Teramo",
-"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionematera.it/": {
@@ -228,15 +228,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
-],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
 "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
 "grezzi": 27,
 "scartati": [
@@ -249,18 +240,20 @@
 "avvisi": 14,
 "errore": null
 },
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://vicenza.istruzioneveneto.gov.it/2026/12/14/d-d-g-2864-del-10-dicembre-2026-concorso-per-titoli-ed-esam"
+],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
 "https://www.webinvest.it/domain/istruzionevenezia.it": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Venezia",
 "avvisi": 0,
-"errore": null
-},
-"https://www.usp-rieti.it/": {
-"grezzi": 8,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 8,
 "errore": null
 },
 "https://www.istruzionebat.it/category/interpello/": {
@@ -273,6 +266,13 @@
 ],
 "provincia": "Barletta-Andria-Trani",
 "avvisi": 12,
+"errore": null
+},
+"https://www.usp-rieti.it/": {
+"grezzi": 8,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 8,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
@@ -300,10 +300,10 @@
 "errore": null
 },
 "https://www.usptaranto.it/": {
-"grezzi": 16,
+"grezzi": 14,
 "scartati": [],
 "provincia": "Taranto",
-"avvisi": 16,
+"avvisi": 14,
 "errore": null
 },
 "https://www.ustlecce.it/": {
@@ -324,13 +324,6 @@
 "avvisi": 24,
 "errore": null
 },
-"https://www.usrfvg.gov.it/feed/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": null,
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti": {
 "grezzi": 14,
 "scartati": [
@@ -342,5 +335,12 @@
 "provincia": "Sondrio",
 "avvisi": 2,
 "errore": null
+},
+"https://www.usrfvg.gov.it/feed/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": null,
+"avvisi": 0,
+"errore": "ConnectTimeout"
 }
 }
