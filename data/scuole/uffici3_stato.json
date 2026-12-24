@@ -6,13 +6,6 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://interpelloweb.it/interpelli-supplenze/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": null,
-"avvisi": 3,
-"errore": null
-},
 "https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
@@ -20,12 +13,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
-"grezzi": 0,
+"https://interpelloweb.it/interpelli-supplenze/": {
+"grezzi": 3,
 "scartati": [],
-"provincia": "Lucca",
-"avvisi": 0,
-"errore": "HTTP 404"
+"provincia": null,
+"avvisi": 3,
+"errore": null
 },
 "https://pr.istruzioneer.gov.it/feed/": {
 "grezzi": 0,
@@ -34,12 +27,33 @@
 "avvisi": 0,
 "errore": null
 },
+"http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lucca",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
 "https://sondrio.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Sondrio",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://bo.istruzioneer.gov.it/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Bologna",
+"avvisi": 1,
+"errore": null
+},
+"https://uspistruzione.fr.it/wp2/feed/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "Frosinone",
+"avvisi": 3,
+"errore": null
 },
 "https://rg.usr.sicilia.it/": {
 "grezzi": 6,
@@ -50,27 +64,6 @@
 ],
 "provincia": "Ragusa",
 "avvisi": 3,
-"errore": null
-},
-"https://uspistruzione.fr.it/wp2/feed/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 3,
-"errore": null
-},
-"https://mo.istruzioneer.gov.it/": {
-"grezzi": 10,
-"scartati": [],
-"provincia": "Modena",
-"avvisi": 10,
-"errore": null
-},
-"https://bo.istruzioneer.gov.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Bologna",
-"avvisi": 2,
 "errore": null
 },
 "https://win.istruzioneverona.it/": {
@@ -85,6 +78,13 @@
 "scartati": [],
 "provincia": "Imperia",
 "avvisi": 0,
+"errore": null
+},
+"https://mo.istruzioneer.gov.it/": {
+"grezzi": 10,
+"scartati": [],
+"provincia": "Modena",
+"avvisi": 10,
 "errore": null
 },
 "https://ct.usr.sicilia.it/": {
@@ -152,25 +152,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
-"grezzi": 16,
-"scartati": [
-"https://twitter.com/home?status=INTERPELLO PREVENTIVO NAZIONALE PER IL CONFERIMENTO DI SUPPLENZA BREVE (art. 2",
-"https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-sc",
-"https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comm",
-"https://twitter.com/home?status=INTERPELLO PER SUPPLENZA PER N. 4 ORE SETTIMANALI FINO AL 08/06/2027 C.D.C. A0"
-],
-"provincia": null,
-"avvisi": 2,
-"errore": null
-},
-"https://www.orizzontescuola.it/tag/interpelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": null,
-"avvisi": 0,
-"errore": "HTTP 403"
-},
 "https://www.istruzione.calabria.it/vibovalentia/": {
 "grezzi": 8,
 "scartati": [
@@ -183,11 +164,25 @@
 "avvisi": 3,
 "errore": null
 },
+"https://www.orizzontescuola.it/tag/interpelli/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": null,
+"avvisi": 0,
+"errore": "HTTP 403"
+},
 "https://lnx.csalaquila.it/wp/category/interpelli/": {
 "grezzi": 5,
 "scartati": [],
 "provincia": "L'Aquila",
 "avvisi": 5,
+"errore": null
+},
+"https://www.istruzioneimperia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Imperia",
+"avvisi": 0,
 "errore": null
 },
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
@@ -202,26 +197,24 @@
 "avvisi": 13,
 "errore": null
 },
+"https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
+"grezzi": 15,
+"scartati": [
+"https://twitter.com/home?status=INTERPELLO PREVENTIVO NAZIONALE PER IL CONFERIMENTO DI SUPPLENZA BREVE (art. 2",
+"https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-sc",
+"https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comm",
+"https://twitter.com/home?status=INTERPELLO PER SUPPLENZA PER N. 4 ORE SETTIMANALI FINO AL 08/06/2027 C.D.C. A0"
+],
+"provincia": null,
+"avvisi": 1,
+"errore": null
+},
 "https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Rieti",
 "avvisi": 0,
 "errore": "HTTP 404"
-},
-"https://www.istruzioneimperia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Imperia",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usppotenza.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Potenza",
-"avvisi": 0,
-"errore": null
 },
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
 "grezzi": 79,
@@ -233,6 +226,13 @@
 ],
 "provincia": "Padova",
 "avvisi": 70,
+"errore": null
+},
+"https://www.usppotenza.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Potenza",
+"avvisi": 0,
 "errore": null
 },
 "https://www.uspbari.it/usp/pubblicazione-decreti-e-sentenze": {
@@ -247,23 +247,16 @@
 "avvisi": 4,
 "errore": null
 },
-"http://www.uspmc.sinp.net/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Macerata",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
-"https://www.istruzionebrindisi.it/category/interpelli/": {
-"grezzi": 44,
+"https://www.ustlecce.it/index.php/personale-docente": {
+"grezzi": 36,
 "scartati": [
-"https://www.istruzionebrindisi.it/interpello-2-supplenze-posto-sostegno-primaria-al-30-06-2027/",
-"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
-"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
-"https://www.istruzionebrindisi.it/interpello-per-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-ele"
+"https://www.ustlecce.it/index.php/interpelli/file/3994-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
+"https://www.ustlecce.it/index.php/interpelli/file/3993-interpello-nazionale-per-supplenza-su-classe-di-concors",
+"https://www.ustlecce.it/index.php/interpelli/file/3992-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
+"https://www.ustlecce.it/index.php/interpelli/file/3986-interpello-nazionale-per-supplenza-classe-di-concorso-a"
 ],
-"provincia": "Brindisi",
-"avvisi": 25,
+"provincia": "Lecce",
+"avvisi": 10,
 "errore": null
 },
 "https://www.usr.sicilia.it/": {
@@ -278,16 +271,42 @@
 "avvisi": 9,
 "errore": null
 },
-"https://www.ustlecce.it/index.php/personale-docente": {
-"grezzi": 36,
+"https://www.istruzionebrindisi.it/category/interpelli/": {
+"grezzi": 44,
 "scartati": [
-"https://www.ustlecce.it/index.php/interpelli/file/3994-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
-"https://www.ustlecce.it/index.php/interpelli/file/3993-interpello-nazionale-per-supplenza-su-classe-di-concors",
-"https://www.ustlecce.it/index.php/interpelli/file/3992-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
-"https://www.ustlecce.it/index.php/interpelli/file/3986-interpello-nazionale-per-supplenza-classe-di-concorso-a"
+"https://www.istruzionebrindisi.it/interpello-2-supplenze-posto-sostegno-primaria-al-30-06-2027/",
+"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
+"https://www.istruzionebrindisi.it/interpello-su-territorio-nazionale-c-d-c-a041-scienze-e-tecnologie-informati",
+"https://www.istruzionebrindisi.it/interpello-per-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-ele"
 ],
-"provincia": "Lecce",
-"avvisi": 10,
+"provincia": "Brindisi",
+"avvisi": 25,
+"errore": null
+},
+"http://www.uspmc.sinp.net/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Macerata",
+"avvisi": 0,
+"errore": "ConnectTimeout"
+},
+"https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti": {
+"grezzi": 14,
+"scartati": [
+"https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-51",
+"https://www.mim.gov.it/web/lodi/-/i-c-lodi-i-43",
+"https://www.mim.gov.it/web/lodi/-/i-i-s-s-angelo-lodigiano-15",
+"https://www.mim.gov.it/web/lodi/-/i-c-lodivecchio-17"
+],
+"provincia": "Lodi",
+"avvisi": 2,
+"errore": null
+},
+"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Caserta",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzione-ancona.it/category/docenti/": {
@@ -302,18 +321,6 @@
 "avvisi": 17,
 "errore": null
 },
-"https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti": {
-"grezzi": 14,
-"scartati": [
-"https://www.mim.gov.it/web/lodi/-/i-c-casalpusterlengo-51",
-"https://www.mim.gov.it/web/lodi/-/i-c-lodi-i-43",
-"https://www.mim.gov.it/web/lodi/-/i-i-s-s-angelo-lodigiano-15",
-"https://www.mim.gov.it/web/lodi/-/i-c-lodivecchio-17"
-],
-"provincia": "Lodi",
-"avvisi": 2,
-"errore": null
-},
 "https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/": {
 "grezzi": 954,
 "scartati": [
@@ -324,13 +331,6 @@
 ],
 "provincia": "Pistoia",
 "avvisi": 59,
-"errore": null
-},
-"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Caserta",
-"avvisi": 0,
 "errore": null
 },
 "https://www.ust.fi.it/mese/interpelli/": {
