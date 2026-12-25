@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T00:11:14+01:00",
+ "aggiornato": "2026-12-26T00:52:43+01:00",
  "stato": "attenzione",
  "canarini": [
   {
@@ -13,8 +13,9 @@
    "nome": "UST Lodi (portale MIM)",
    "min": 3,
    "url": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti",
-   "trovati": 98,
-   "esito": "ok"
+   "trovati": 0,
+   "esito": "bloccato",
+   "motivo": "HTTP 403"
   },
   {
    "nome": "UST Ferrara (WordPress)",
@@ -54,6 +55,13 @@
   }
  ],
  "allarmi": [
+  {
+   "gravita": "attenzione",
+   "tipo": "canarino: bloccato",
+   "fonte": "UST Lodi (portale MIM)",
+   "motivo": "HTTP 403",
+   "url": "https://www.mim.gov.it/web/lodi/interpelli-ricerca-supplenti"
+  },
   {
    "gravita": "info",
    "tipo": "canarino: pagina non aggiornata dall'ufficio",
