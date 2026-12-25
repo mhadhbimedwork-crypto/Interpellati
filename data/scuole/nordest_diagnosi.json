@@ -119,7 +119,7 @@
    ],
    [
     "http://www.zoldoscuola.eu/",
-    "ConnectionError"
+    "ConnectTimeout"
    ],
    [
     "https://zoldoscuola.eu/",
@@ -127,7 +127,7 @@
    ],
    [
     "http://zoldoscuola.eu/",
-    "ConnectionError"
+    "ConnectTimeout"
    ]
   ]
  },
@@ -468,7 +468,7 @@
    ],
    [
     "http://www.ic1bo.it/",
-    "HTTP 403"
+    "HTTP 520"
    ],
    [
     "https://ic1bo.it/",
@@ -476,7 +476,7 @@
    ],
    [
     "http://ic1bo.it/",
-    "HTTP 403"
+    "HTTP 520"
    ],
    [
     "https://www.ic1bo.edu.it/",
@@ -808,7 +808,7 @@
    ],
    [
     "http://www.icgranarolo.it/",
-    "HTTP 403"
+    "HTTP 520"
    ],
    [
     "https://icgranarolo.it/",
@@ -816,7 +816,7 @@
    ],
    [
     "http://icgranarolo.it/",
-    "HTTP 403"
+    "HTTP 520"
    ]
   ]
  },
@@ -824,40 +824,40 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: ConnectTimeout",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://www.icminerbio.it/",
   "tentativi": [
    [
     "https://www.icminerbio.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "http://www.icminerbio.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "https://icminerbio.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "http://icminerbio.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "https://www.icminerbio.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ],
    [
     "http://www.icminerbio.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ],
    [
     "https://icminerbio.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ],
    [
     "http://icminerbio.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ]
   ]
  },
@@ -1768,40 +1768,40 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "SSLError",
-  "motivo": "risponde ma con errore: ConnectTimeout",
+  "motivo": "risponde ma con errore: SSLError",
   "sito": "https://www.paolinicassiano.it/",
   "tentativi": [
    [
     "https://www.paolinicassiano.it/",
-    "ConnectTimeout"
+    "SSLError"
    ],
    [
     "http://www.paolinicassiano.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "https://paolinicassiano.it/",
-    "ConnectTimeout"
+    "SSLError"
    ],
    [
     "http://paolinicassiano.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "https://www.paolinicassiano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ],
    [
     "http://www.paolinicassiano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ],
    [
     "https://paolinicassiano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ],
    [
     "http://paolinicassiano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 403"
    ]
   ]
  },
@@ -2277,12 +2277,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: HTTP 403",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://icaldacostaferrara.edu.it/",
   "tentativi": [
    [
     "https://www.icaldacostaferrara.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://www.icaldacostaferrara.edu.it/",
@@ -3318,12 +3318,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: HTTP 403",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://www.icsassuolo3sud.edu.it/",
   "tentativi": [
    [
     "https://www.icsassuolo3sud.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://www.icsassuolo3sud.edu.it/",
@@ -4023,15 +4023,15 @@
    ],
    [
     "http://www.icri-go.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://icri-go.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://icri-go.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -4954,13 +4954,40 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.7istitutopadova.edu.it/",
+  "motivo": "risponde ma con errore: ConnectTimeout",
   "sito": "https://www.7istitutopadova.edu.it/",
   "tentativi": [
    [
     "https://www.7istitutopadova.edu.it/",
-    "OK"
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.7istitutopadova.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://7istitutopadova.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://7istitutopadova.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://www.7istitutopadova.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://www.7istitutopadova.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "https://7istitutopadova.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://7istitutopadova.it/",
+    "pagina non scolastica"
    ]
   ]
  },
@@ -5478,24 +5505,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "senza sito MIM",
-  "motivo": "risponde ma con errore: pagina non scolastica",
+  "motivo": "recuperato",
+  "nuovo": "https://convittomagarottopd.edu.it/",
   "sito": "https://www.convittomagarottopd.edu.it/",
   "tentativi": [
    [
     "https://www.convittomagarottopd.edu.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://www.convittomagarottopd.edu.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "https://convittomagarottopd.edu.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://convittomagarottopd.edu.it/",
-    "pagina non scolastica"
+    "OK"
    ]
   ]
  },
@@ -6247,12 +6263,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: HTTP 403",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://www.iclanghirano.edu.it/",
   "tentativi": [
    [
     "https://www.iclanghirano.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://www.iclanghirano.edu.it/",
@@ -6463,7 +6479,7 @@
    ],
    [
     "http://www.icdarsena.it/",
-    "HTTP 403"
+    "HTTP 520"
    ],
    [
     "https://icdarsena.it/",
@@ -6471,7 +6487,7 @@
    ],
    [
     "http://icdarsena.it/",
-    "HTTP 403"
+    "HTTP 520"
    ]
   ]
  },
@@ -6552,20 +6568,6 @@
   "tentativi": [
    [
     "https://www.icfaenzasanrocco.edu.it/",
-    "OK"
-   ]
-  ]
- },
- "RAIC82600Q": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icrandi.edu.it/",
-  "sito": "https://www.icrandi.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icrandi.edu.it/",
     "OK"
    ]
   ]
@@ -6885,7 +6887,7 @@
    ],
    [
     "http://www.icgalilei-re.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://icgalilei-re.edu.it/",
@@ -7166,15 +7168,15 @@
    ],
    [
     "http://www.iccastelnovomonti.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://iccastelnovomonti.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://iccastelnovomonti.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -7191,15 +7193,15 @@
    ],
    [
     "http://www.ickennedy-re.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://ickennedy-re.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://ickennedy-re.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -8310,7 +8312,7 @@
    ],
    [
     "http://www.liceorosmini.it/",
-    "ConnectionError"
+    "ConnectTimeout"
    ],
    [
     "https://liceorosmini.it/",
@@ -8318,7 +8320,7 @@
    ],
    [
     "http://liceorosmini.it/",
-    "ConnectionError"
+    "ConnectTimeout"
    ]
   ]
  },
@@ -8354,8 +8356,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 404",
-  "motivo": "recuperato",
-  "nuovo": "http://www.istitutodellearti.tn.it/",
+  "motivo": "risponde ma con errore: ConnectionError",
   "sito": "http://www.istitutodellearti.tn.it/",
   "tentativi": [
    [
@@ -8364,7 +8365,15 @@
    ],
    [
     "http://www.istitutodellearti.tn.it/",
-    "OK"
+    "HTTP 404"
+   ],
+   [
+    "https://istitutodellearti.tn.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://istitutodellearti.tn.it/",
+    "HTTP 404"
    ]
   ]
  },
@@ -8500,7 +8509,7 @@
    ],
    [
     "http://www.icvalmaura.it/",
-    "HTTP 403"
+    "HTTP 520"
    ],
    [
     "https://icvalmaura.it/",
@@ -8508,7 +8517,7 @@
    ],
    [
     "http://icvalmaura.it/",
-    "HTTP 403"
+    "HTTP 520"
    ]
   ]
  },
@@ -9240,7 +9249,7 @@
    ],
    [
     "https://www.icpievedelgrappa.it/",
-    "ConnectionError"
+    "ConnectTimeout"
    ],
    [
     "http://www.icpievedelgrappa.it/",
@@ -9248,7 +9257,7 @@
    ],
    [
     "https://icpievedelgrappa.it/",
-    "ConnectionError"
+    "ConnectTimeout"
    ],
    [
     "http://icpievedelgrappa.it/",
@@ -9777,7 +9786,7 @@
    ],
    [
     "http://www.icpaviadiudine.it/",
-    "HTTP 403"
+    "HTTP 520"
    ],
    [
     "https://icpaviadiudine.it/",
@@ -9785,7 +9794,7 @@
    ],
    [
     "http://icpaviadiudine.it/",
-    "HTTP 403"
+    "HTTP 520"
    ]
   ]
  },
@@ -10259,15 +10268,15 @@
    ],
    [
     "http://www.icpasiandiprato.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://icpasiandiprato.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://icpasiandiprato.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -10979,19 +10988,19 @@
    ],
    [
     "https://www.icchioggia2.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "http://www.icchioggia2.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "https://icchioggia2.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ],
    [
     "http://icchioggia2.it/",
-    "ConnectTimeout"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -11640,15 +11649,15 @@
    ],
    [
     "http://www.iccostabissara.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://iccostabissara.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://iccostabissara.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -11677,11 +11686,11 @@
    ],
    [
     "https://www.icfogazzarotrissino.it/",
-    "ConnectionError"
+    "ConnectTimeout"
    ],
    [
     "http://www.icfogazzarotrissino.it/",
-    "ConnectionError"
+    "ConnectTimeout"
    ],
    [
     "https://icfogazzarotrissino.it/",
@@ -11800,16 +11809,16 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: HTTP 403",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://icslugodivicenza.edu.it/",
   "tentativi": [
    [
     "https://www.icslugodivicenza.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://www.icslugodivicenza.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://icslugodivicenza.edu.it/",
@@ -11889,24 +11898,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: HTTP 403",
+  "motivo": "recuperato",
+  "nuovo": "https://comprensivotezze.edu.it/",
   "sito": "https://comprensivotezze.edu.it/",
   "tentativi": [
    [
     "https://www.comprensivotezze.edu.it/",
-    "HTTP 403"
-   ],
-   [
-    "http://www.comprensivotezze.edu.it/",
-    "HTTP 403"
-   ],
-   [
-    "https://comprensivotezze.edu.it/",
-    "HTTP 403"
-   ],
-   [
-    "http://comprensivotezze.edu.it/",
-    "HTTP 403"
+    "OK"
    ]
   ]
  },
@@ -12182,19 +12180,19 @@
    ],
    [
     "https://www.icmonticello.it/",
-    "pagina non scolastica"
+    "HTTP 500"
    ],
    [
     "http://www.icmonticello.it/",
-    "pagina non scolastica"
+    "HTTP 500"
    ],
    [
     "https://icmonticello.it/",
-    "pagina non scolastica"
+    "HTTP 500"
    ],
    [
     "http://icmonticello.it/",
-    "pagina non scolastica"
+    "HTTP 500"
    ]
   ]
  },
@@ -12372,7 +12370,7 @@
    ],
    [
     "http://ic8vicenza.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -13172,12 +13170,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: HTTP 403",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://www.icvillabartolomea.edu.it/",
   "tentativi": [
    [
     "https://www.icvillabartolomea.edu.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "http://www.icvillabartolomea.edu.it/",
