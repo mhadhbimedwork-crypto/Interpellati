@@ -303,47 +303,6 @@
    ]
   ]
  },
- "BAIC8AV00D": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 503",
-  "motivo": "risponde ma con errore: pagina non scolastica",
-  "sito": "https://www.1cdvalenzano.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icvalenzano.edu.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://www.icvalenzano.edu.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "https://icvalenzano.edu.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://icvalenzano.edu.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "https://www.1cdvalenzano.edu.it/",
-    "HTTP 503"
-   ],
-   [
-    "http://www.1cdvalenzano.edu.it/",
-    "HTTP 503"
-   ],
-   [
-    "https://1cdvalenzano.edu.it/",
-    "HTTP 503"
-   ],
-   [
-    "http://1cdvalenzano.edu.it/",
-    "HTTP 503"
-   ]
-  ]
- },
  "BAIS042002": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -469,8 +428,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "recuperato",
-  "nuovo": "https://www.lenoci.it/",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://www.lenoci.it/",
   "tentativi": [
    [
@@ -491,7 +449,19 @@
    ],
    [
     "https://www.lenoci.it/",
-    "OK"
+    "HTTP 403"
+   ],
+   [
+    "http://www.lenoci.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://lenoci.it/",
+    "HTTP 403"
+   ],
+   [
+    "http://lenoci.it/",
+    "HTTP 403"
    ]
   ]
  },
@@ -792,13 +762,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.deamicisbisceglie.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 403",
   "sito": "https://www.deamicisbisceglie.edu.it/",
   "tentativi": [
    [
     "https://www.deamicisbisceglie.edu.it/",
-    "OK"
+    "HTTP 403"
+   ],
+   [
+    "http://www.deamicisbisceglie.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://deamicisbisceglie.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://deamicisbisceglie.edu.it/",
+    "HTTP 403"
    ]
   ]
  },
@@ -885,6 +866,31 @@
    [
     "https://www.icrosminialighieri.edu.it/",
     "OK"
+   ]
+  ]
+ },
+ "BTIC8AM00A": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://www.icoberdanpertini.edu.it/",
+  "tentativi": [
+   [
+    "https://www.icoberdanpertini.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.icoberdanpertini.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://icoberdanpertini.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://icoberdanpertini.edu.it/",
+    "ConnectTimeout"
    ]
   ]
  },
@@ -1356,41 +1362,41 @@
  "CZIS019007": {
   "dns_pubblico": "si",
   "dns_runner": true,
-  "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: pagina non scolastica",
+  "err": "ReadTimeout",
+  "motivo": "risponde ma con errore: ReadTimeout",
   "sito": "https://www.polotecnologico.edu.it/",
   "tentativi": [
    [
     "https://www.polotecnologico.edu.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "http://www.polotecnologico.edu.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "https://polotecnologico.edu.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "http://polotecnologico.edu.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "https://www.polotecnologico.it/",
-    "ConnectionError"
+    "HTTP 202"
    ],
    [
     "http://www.polotecnologico.it/",
-    "ConnectionError"
+    "HTTP 202"
    ],
    [
     "https://polotecnologico.it/",
-    "ConnectionError"
+    "HTTP 202"
    ],
    [
     "http://polotecnologico.it/",
-    "ConnectionError"
+    "HTTP 202"
    ]
   ]
  },
@@ -1566,6 +1572,72 @@
    [
     "http://icmanicone.edu.it/",
     "pagina non scolastica"
+   ]
+  ]
+ },
+ "FGIC85800Q": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://www.virgiliotroia.edu.it/",
+  "tentativi": [
+   [
+    "https://www.virgiliotroia.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.virgiliotroia.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://virgiliotroia.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://virgiliotroia.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://www.virgiliotroia.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.virgiliotroia.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://virgiliotroia.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://virgiliotroia.it/",
+    "ConnectTimeout"
+   ]
+  ]
+ },
+ "FGIC86200B": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://iccatalanomoscati.edu.it/",
+  "tentativi": [
+   [
+    "https://www.iccatalanomoscati.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.iccatalanomoscati.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://iccatalanomoscati.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://iccatalanomoscati.edu.it/",
+    "ConnectTimeout"
    ]
   ]
  },
@@ -1746,6 +1818,31 @@
    ]
   ]
  },
+ "FGPC160003": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://www.lanza-perugini.edu.it/",
+  "tentativi": [
+   [
+    "https://www.lanza-perugini.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.lanza-perugini.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://lanza-perugini.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://lanza-perugini.edu.it/",
+    "ConnectTimeout"
+   ]
+  ]
+ },
  "FGVC01000C": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -1756,10 +1853,6 @@
   "tentativi": [
    [
     "https://www.convittobonghi.edu.it/",
-    "ReadTimeout"
-   ],
-   [
-    "http://www.convittobonghi.edu.it/",
     "OK"
    ]
   ]
@@ -1932,12 +2025,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: pagina non scolastica",
+  "motivo": "risponde ma con errore: ReadTimeout",
   "sito": "https://icverzinokr.edu.it/",
   "tentativi": [
    [
     "https://www.icverzinokr.edu.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "http://www.icverzinokr.edu.it/",
@@ -2357,6 +2450,31 @@
    ]
   ]
  },
+ "LEIC81900G": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://iccorigliano.edu.it/",
+  "tentativi": [
+   [
+    "https://www.iccorigliano.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.iccorigliano.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://iccorigliano.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://iccorigliano.edu.it/",
+    "ConnectTimeout"
+   ]
+  ]
+ },
  "LEIC823007": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -2418,6 +2536,31 @@
    [
     "https://www.polo3casarano.edu.it/",
     "OK"
+   ]
+  ]
+ },
+ "LEIC8AA001": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://comprensivotaviano.edu.it/",
+  "tentativi": [
+   [
+    "https://www.comprensivotaviano.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.comprensivotaviano.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "https://comprensivotaviano.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://comprensivotaviano.edu.it/",
+    "ConnectionError"
    ]
   ]
  },
@@ -2636,6 +2779,47 @@
    ]
   ]
  },
+ "LEPC01000G": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://www.liceocapece.edu.it/",
+  "tentativi": [
+   [
+    "https://www.liceocapece.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.liceocapece.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://liceocapece.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://liceocapece.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://www.liceocapece.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.liceocapece.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://liceocapece.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://liceocapece.it/",
+    "ConnectTimeout"
+   ]
+  ]
+ },
  "LEPM01000Q": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -2703,6 +2887,31 @@
    [
     "https://www.icilvento.edu.it/",
     "OK"
+   ]
+  ]
+ },
+ "MTIS01200R": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://www.iispentasuglia.edu.it/",
+  "tentativi": [
+   [
+    "https://www.iispentasuglia.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.iispentasuglia.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "https://iispentasuglia.edu.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://iispentasuglia.edu.it/",
+    "ConnectTimeout"
    ]
   ]
  },
@@ -2992,7 +3201,7 @@
    ],
    [
     "http://www.icgiovannixxiii.it/",
-    "HTTP 520"
+    "HTTP 403"
    ],
    [
     "https://icgiovannixxiii.it/",
@@ -3000,7 +3209,7 @@
    ],
    [
     "http://icgiovannixxiii.it/",
-    "HTTP 520"
+    "HTTP 403"
    ]
   ]
  },
@@ -3191,6 +3400,31 @@
    ]
   ]
  },
+ "RCIS03100L": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "http://www.iismarconisiderno.edu.it/",
+  "tentativi": [
+   [
+    "https://www.iismarconisiderno.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.iismarconisiderno.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "https://iismarconisiderno.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://iismarconisiderno.edu.it/",
+    "ConnectionError"
+   ]
+  ]
+ },
  "RCIS03600Q": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -3292,14 +3526,25 @@
  "RCTD120008": {
   "dns_pubblico": "si",
   "dns_runner": true,
-  "err": "SSLError",
-  "motivo": "recuperato",
-  "nuovo": "https://itepiria.edu.it/",
+  "err": "ConnectionError",
+  "motivo": "risponde ma con errore: HTTP 403",
   "sito": "https://itepiria.edu.it/",
   "tentativi": [
    [
     "https://www.itepiria.edu.it/",
-    "OK"
+    "HTTP 403"
+   ],
+   [
+    "http://www.itepiria.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://itepiria.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "http://itepiria.edu.it/",
+    "HTTP 403"
    ]
   ]
  },
