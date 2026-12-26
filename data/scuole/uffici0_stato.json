@@ -6,13 +6,6 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://cremona.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://bergamo.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -24,6 +17,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecco",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://cremona.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cremona",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -41,6 +41,13 @@
 "avvisi": 0,
 "errore": null
 },
+"http://www.istruzionevicenza.it/wordpress/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
 "https://cl-en.usr.sicilia.it/": {
 "grezzi": 9,
 "scartati": [
@@ -53,19 +60,12 @@
 "avvisi": 5,
 "errore": null
 },
-"http://www.istruzionevicenza.it/wordpress/": {
+"https://varese.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Vicenza",
+"provincia": "Varese",
 "avvisi": 0,
-"errore": null
-},
-"https://pa.usr.sicilia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Palermo",
-"avvisi": 0,
-"errore": null
+"errore": "SSLError"
 },
 "https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
 "grezzi": 0,
@@ -74,12 +74,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://varese.istruzionelombardia.gov.it/": {
+"https://pa.usr.sicilia.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Varese",
+"provincia": "Palermo",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": null
 },
 "https://t.me/s/usr_sicilia": {
 "grezzi": 13,
@@ -93,21 +93,22 @@
 "avvisi": 3,
 "errore": null
 },
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 13,
-"scartati": [
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/"
-],
-"provincia": "Ferrara",
-"avvisi": 11,
-"errore": null
-},
 "http://www.uspss.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Sassari",
 "avvisi": 0,
+"errore": null
+},
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 15,
+"scartati": [
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/"
+],
+"provincia": "Ferrara",
+"avvisi": 12,
 "errore": null
 },
 "https://www.istruzione.calabria.it/catanzaro/category/nca/": {
@@ -117,17 +118,17 @@
 "avvisi": 0,
 "errore": null
 },
+"https://pc.istruzioneer.gov.it/interpelli/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Piacenza",
+"avvisi": 1,
+"errore": null
+},
 "https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Vercelli",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -145,15 +146,18 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://pc.istruzioneer.gov.it/interpelli/": {
-"grezzi": 4,
-"scartati": [
-"https://ic6piacenza.edu.it/interpello-per-spezzoni-posto-comune-e-sostegno-infanzia-e-primaria/",
-"https://ic6piacenza.edu.it/interpello-posti-sostegno-e-comune-primaria-al-30-06/",
-"https://ic6piacenza.edu.it/interpello-per-un-posto-comune-infanzia-fino-al-23-12/"
-],
-"provincia": "Piacenza",
-"avvisi": 1,
+"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionerovigo.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rovigo",
+"avvisi": 0,
 "errore": null
 },
 "https://me.usr.sicilia.it/personale-scuola/interpelli/": {
@@ -166,13 +170,6 @@
 ],
 "provincia": "Messina",
 "avvisi": 5,
-"errore": null
-},
-"https://www.istruzionerovigo.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rovigo",
-"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionematera.it/": {
@@ -198,16 +195,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
-"grezzi": 25,
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 23,
 "scartati": [
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/2026/12/interpelli-per-la-selezione-del-personale-docente-aaaa-adaa-adee-"
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
 ],
-"provincia": "Roma",
-"avvisi": 10,
+"provincia": "Rovigo",
+"avvisi": 18,
 "errore": null
 },
 "https://www.istruzionebat.it/category/interpello/": {
@@ -220,6 +217,32 @@
 ],
 "provincia": "Barletta-Andria-Trani",
 "avvisi": 12,
+"errore": null
+},
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
+"grezzi": 25,
+"scartati": [
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/2026/12/interpelli-per-la-selezione-del-personale-docente-aaaa-adaa-adee-"
+],
+"provincia": "Roma",
+"avvisi": 10,
+"errore": null
+},
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": null
+},
+"https://www.ust.fi.it/feed/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "Firenze",
+"avvisi": 3,
 "errore": null
 },
 "https://www.usppesarourbino.it/": {
@@ -236,22 +259,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.ust.fi.it/feed/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Firenze",
-"avvisi": 3,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
-"grezzi": 42,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/"
-],
-"provincia": "Pistoia",
-"avvisi": 41,
-"errore": null
-},
 "https://www.usr.sicilia.it/": {
 "grezzi": 13,
 "scartati": [
@@ -262,6 +269,15 @@
 ],
 "provincia": "Palermo",
 "avvisi": 9,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
+"grezzi": 42,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/"
+],
+"provincia": "Pistoia",
+"avvisi": 41,
 "errore": null
 },
 "https://www.usp-rieti.it/interpelli/": {
@@ -283,13 +299,6 @@
 "avvisi": 11,
 "errore": null
 },
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
 "https://www.ustlecce.it/index.php/interpelli": {
 "grezzi": 38,
 "scartati": [
@@ -300,18 +309,6 @@
 ],
 "provincia": "Lecce",
 "avvisi": 11,
-"errore": null
-},
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 23,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
-],
-"provincia": "Rovigo",
-"avvisi": 18,
 "errore": null
 },
 "https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti/": {
