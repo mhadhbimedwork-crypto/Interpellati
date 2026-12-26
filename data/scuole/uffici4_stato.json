@@ -13,6 +13,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://atptorino.com/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Torino",
+"avvisi": 0,
+"errore": null
+},
 "https://pavia.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -27,12 +34,12 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://atptorino.com/": {
+"https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Torino",
+"provincia": "Sondrio",
 "avvisi": 0,
-"errore": null
+"errore": "SSLError"
 },
 "https://istruzione.umbria.it/": {
 "grezzi": 0,
@@ -40,13 +47,6 @@
 "provincia": "Perugia",
 "avvisi": 0,
 "errore": null
-},
-"https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Sondrio",
-"avvisi": 0,
-"errore": "SSLError"
 },
 "https://rn.istruzioneer.gov.it/": {
 "grezzi": 6,
@@ -66,6 +66,15 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
+"https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
+"grezzi": 1,
+"scartati": [
+"https://venezia.istruzioneveneto.gov.it/20261216_34736/"
+],
+"provincia": "Venezia",
+"avvisi": 0,
+"errore": null
+},
 "https://www.csanuoro.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -80,12 +89,10 @@
 "avvisi": 10,
 "errore": null
 },
-"https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
-"grezzi": 1,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261216_34736/"
-],
-"provincia": "Venezia",
+"https://treviso.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Treviso",
 "avvisi": 0,
 "errore": null
 },
@@ -96,25 +103,14 @@
 "avvisi": 0,
 "errore": null
 },
-"https://treviso.istruzioneveneto.gov.it/": {
+"https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Treviso",
+"provincia": "Biella",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
-"https://ag.usr.sicilia.it/": {
-"grezzi": 9,
-"scartati": [
-"https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo",
-"https://ag.usr.sicilia.it/avviso-procedura-di-mobilita-volontaria-nazionale-tra-le-sedi-dellamministrazione-an",
-"https://ag.usr.sicilia.it/interpello-as2a-iis-vignarelli-sanluri/"
-],
-"provincia": "Agrigento",
-"avvisi": 6,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/": {
+"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
@@ -142,12 +138,16 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
+"https://ag.usr.sicilia.it/": {
+"grezzi": 9,
+"scartati": [
+"https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo",
+"https://ag.usr.sicilia.it/avviso-procedura-di-mobilita-volontaria-nazionale-tra-le-sedi-dellamministrazione-an",
+"https://ag.usr.sicilia.it/interpello-as2a-iis-vignarelli-sanluri/"
+],
+"provincia": "Agrigento",
+"avvisi": 6,
+"errore": null
 },
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
@@ -236,18 +236,6 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.uspsi.it/?cat=264": {
-"grezzi": 88,
-"scartati": [
-"https://www.uspsi.it/uspsiena/albo/",
-"https://www.uspsi.it/uspsiena/docenti/",
-"https://www.uspsi.it/uspsiena/graduatorie-provinciali/",
-"https://www.uspsi.it/uspsiena/news/"
-],
-"provincia": "Siena",
-"avvisi": 32,
-"errore": null
-},
 "https://www.ufficioscolasticoprovinciale.prato.it/Mese/nomine-a-tempo-determinato/": {
 "grezzi": 13,
 "scartati": [
@@ -260,11 +248,16 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.ustms.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Massa-Carrara",
-"avvisi": 2,
+"https://www.uspsi.it/?cat=264": {
+"grezzi": 88,
+"scartati": [
+"https://www.uspsi.it/uspsiena/albo/",
+"https://www.uspsi.it/uspsiena/docenti/",
+"https://www.uspsi.it/uspsiena/graduatorie-provinciali/",
+"https://www.uspsi.it/uspsiena/news/"
+],
+"provincia": "Siena",
+"avvisi": 32,
 "errore": null
 },
 "https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-gorizia/index.html": {
@@ -281,6 +274,13 @@
 ],
 "provincia": "Foggia",
 "avvisi": 15,
+"errore": null
+},
+"https://www.ustms.it/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Massa-Carrara",
+"avvisi": 2,
 "errore": null
 },
 "https://www.uspascolipiceno.it/wordpress/": {
