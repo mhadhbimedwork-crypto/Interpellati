@@ -13,13 +13,6 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://monza.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://como.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -31,6 +24,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Brescia",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://monza.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Monza e Brianza",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -55,6 +55,22 @@
 "avvisi": 0,
 "errore": null
 },
+"https://pc.istruzioneer.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Piacenza",
+"avvisi": 0,
+"errore": null
+},
+"https://belluno.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/interpelli/avvisi-finalizzati-al-reclutamento"
+],
+"provincia": "Belluno",
+"avvisi": 0,
+"errore": null
+},
 "https://sr.usr.sicilia.it/": {
 "grezzi": 5,
 "scartati": [
@@ -67,28 +83,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Piacenza",
-"avvisi": 1,
-"errore": null
-},
 "https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Nuoro",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
-},
-"https://belluno.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/interpelli/avvisi-finalizzati-al-reclutamento"
-],
-"provincia": "Belluno",
-"avvisi": 0,
-"errore": null
 },
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
@@ -143,13 +143,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://fc.istruzioneer.gov.it/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "Forlì-Cesena",
-"avvisi": 3,
-"errore": null
-},
 "https://me.usr.sicilia.it/": {
 "grezzi": 10,
 "scartati": [],
@@ -157,19 +150,12 @@
 "avvisi": 10,
 "errore": null
 },
-"https://www.mim.gov.it/web/brescia/": {
-"grezzi": 8,
+"https://fc.istruzioneer.gov.it/": {
+"grezzi": 2,
 "scartati": [],
-"provincia": "Brescia",
-"avvisi": 8,
+"provincia": "Forlì-Cesena",
+"avvisi": 2,
 "errore": null
-},
-"https://www.toscana-istruzione.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pisa",
-"avvisi": 0,
-"errore": "HTTP 403"
 },
 "https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
 "grezzi": 46,
@@ -183,17 +169,17 @@
 "avvisi": 11,
 "errore": null
 },
+"https://www.toscana-istruzione.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pisa",
+"avvisi": 0,
+"errore": "HTTP 403"
+},
 "https://verona.istruzioneveneto.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Verona",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Chieti",
 "avvisi": 0,
 "errore": null
 },
@@ -209,6 +195,13 @@
 "avvisi": 7,
 "errore": null
 },
+"https://www.mim.gov.it/web/brescia/": {
+"grezzi": 8,
+"scartati": [],
+"provincia": "Brescia",
+"avvisi": 8,
+"errore": null
+},
 "https://www.istruzioneatprc.it/category/recl/int/": {
 "grezzi": 35,
 "scartati": [
@@ -221,25 +214,18 @@
 "avvisi": 1,
 "errore": null
 },
+"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Chieti",
+"avvisi": 0,
+"errore": null
+},
 "https://www.usplatina.it/wp/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Latina",
 "avvisi": 0,
-"errore": null
-},
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Udine",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
-"https://www.usp-rieti.it/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 6,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
@@ -254,11 +240,25 @@
 "avvisi": 39,
 "errore": null
 },
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Udine",
+"avvisi": 0,
+"errore": "ConnectTimeout"
+},
 "https://www.webinvest.it/domain/istruzionevenezia.it": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Venezia",
 "avvisi": 0,
+"errore": null
+},
+"https://www.usp-rieti.it/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 6,
 "errore": null
 },
 "https://www.mim.gov.it/web/varese/": {
@@ -299,13 +299,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 10,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 10,
-"errore": null
-},
 "https://www.ustlecce.it/": {
 "grezzi": 3,
 "scartati": [
@@ -315,6 +308,13 @@
 ],
 "provincia": "Lecce",
 "avvisi": 0,
+"errore": null
+},
+"https://www.usptaranto.it/": {
+"grezzi": 10,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 10,
 "errore": null
 },
 "https://www.usrfvg.gov.it/feed/": {
