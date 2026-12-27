@@ -3,12 +3,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: pagina non scolastica",
+  "motivo": "risponde ma con errore: ReadTimeout",
   "sito": "https://icpolverigi.edu.it/",
   "tentativi": [
    [
     "https://www.icpolverigi.edu.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "http://www.icpolverigi.edu.it/",
@@ -5093,20 +5093,6 @@
    ]
   ]
  },
- "PGIC84500C": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icmelanzioparini.it/",
-  "sito": "https://www.icmelanzioparini.it/",
-  "tentativi": [
-   [
-    "https://www.icmelanzioparini.it/",
-    "OK"
-   ]
-  ]
- },
  "PGIC85000X": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -5131,6 +5117,10 @@
   "tentativi": [
    [
     "https://www.istitutocomprensivoperugia1.edu.it/",
+    "ReadTimeout"
+   ],
+   [
+    "http://www.istitutocomprensivoperugia1.edu.it/",
     "OK"
    ]
   ]
@@ -5460,6 +5450,47 @@
    ]
   ]
  },
+ "PGIS014001": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 202",
+  "motivo": "risponde ma con errore: ConnectionError",
+  "sito": "https://campusdavinci.edu.it/",
+  "tentativi": [
+   [
+    "https://www.campusdavinci.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.campusdavinci.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "https://campusdavinci.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://campusdavinci.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "https://www.campusdavinci.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://www.campusdavinci.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "https://campusdavinci.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://campusdavinci.it/",
+    "pagina non scolastica"
+   ]
+  ]
+ },
  "PGIS018008": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -5729,31 +5760,6 @@
    ]
   ]
  },
- "PGPC07000G": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 403",
-  "motivo": "risponde ma con errore: pagina non scolastica",
-  "sito": "https://liceoassisi.it/",
-  "tentativi": [
-   [
-    "https://www.liceoassisi.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://www.liceoassisi.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "https://liceoassisi.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://liceoassisi.it/",
-    "pagina non scolastica"
-   ]
-  ]
- },
  "PGPC09000R": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -5929,6 +5935,31 @@
    [
     "https://www.avoltapg.edu.it/",
     "OK"
+   ]
+  ]
+ },
+ "PGTF040001": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 202",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "sito": "https://www.ittfoligno.it/",
+  "tentativi": [
+   [
+    "https://www.ittfoligno.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.ittfoligno.it/",
+    "ConnectionError"
+   ],
+   [
+    "https://ittfoligno.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://ittfoligno.it/",
+    "ConnectionError"
    ]
   ]
  },
@@ -6843,6 +6874,20 @@
    ]
   ]
  },
+ "RMIC847005": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://icborgoncini.edu.it/",
+  "sito": "https://icborgoncini.edu.it/",
+  "tentativi": [
+   [
+    "https://www.icborgoncini.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "RMIC86100B": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -6906,6 +6951,20 @@
   "tentativi": [
    [
     "https://www.icriano.it/",
+    "OK"
+   ]
+  ]
+ },
+ "RMIC88000R": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.espazia.edu.it/",
+  "sito": "https://www.espazia.edu.it/",
+  "tentativi": [
+   [
+    "https://www.espazia.edu.it/",
     "OK"
    ]
   ]
@@ -8640,36 +8699,6 @@
    ]
   ]
  },
- "RMPS49000C": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://www.liceofarnesina.it/",
-  "sito": "https://www.liceofarnesina.edu.it/",
-  "tentativi": [
-   [
-    "https://www.liceofarnesina.edu.it/",
-    "ConnectTimeout"
-   ],
-   [
-    "http://www.liceofarnesina.edu.it/",
-    "ConnectTimeout"
-   ],
-   [
-    "https://liceofarnesina.edu.it/",
-    "ConnectTimeout"
-   ],
-   [
-    "http://liceofarnesina.edu.it/",
-    "ConnectTimeout"
-   ],
-   [
-    "https://www.liceofarnesina.it/",
-    "OK"
-   ]
-  ]
- },
  "RMPS50000T": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -8848,6 +8877,20 @@
    ]
   ]
  },
+ "SIIC805008": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "TooManyRedirects",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icsinalunga.it/",
+  "sito": "https://www.icsinalunga.it/",
+  "tentativi": [
+   [
+    "https://www.icsinalunga.it/",
+    "OK"
+   ]
+  ]
+ },
  "SIIC80700X": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -8952,12 +8995,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: pagina non scolastica",
+  "motivo": "risponde ma con errore: ReadTimeout",
   "sito": "https://www.iccetona.edu.it/",
   "tentativi": [
    [
     "https://www.iccetona.edu.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "http://www.iccetona.edu.it/",
@@ -9127,20 +9170,6 @@
   "tentativi": [
    [
     "https://www.comprensivo2poggibonsi.edu.it/",
-    "OK"
-   ]
-  ]
- },
- "SIIS00400L": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://istitutoistruzionesuperiorecaselli.edu.it/",
-  "sito": "https://istitutoistruzionesuperiorecaselli.edu.it/",
-  "tentativi": [
-   [
-    "https://www.istitutoistruzionesuperiorecaselli.edu.it/",
     "OK"
    ]
   ]
