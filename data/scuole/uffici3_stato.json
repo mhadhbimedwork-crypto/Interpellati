@@ -6,19 +6,19 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lodi",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://interpelloweb.it/interpelli-supplenze/": {
 "grezzi": 3,
 "scartati": [],
 "provincia": null,
 "avvisi": 3,
 "errore": null
+},
+"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lodi",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
 "grezzi": 0,
@@ -41,6 +41,17 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://rg.usr.sicilia.it/": {
+"grezzi": 6,
+"scartati": [
+"https://twitter.com/home?status=TERZO AVVISO DI INTERPELLO  Conferimento supplenza fuori graduatoria – Classe ",
+"https://rg.usr.sicilia.it/category/personale-scuola/interpelli-nazionali-a-t-d-docenti/",
+"https://docs.google.com/viewer?url=https%3A%2F%2Frg.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin%"
+],
+"provincia": "Ragusa",
+"avvisi": 3,
+"errore": null
+},
 "https://bo.istruzioneer.gov.it/": {
 "grezzi": 1,
 "scartati": [],
@@ -61,17 +72,6 @@
 "provincia": "Verona",
 "avvisi": 0,
 "errore": "ConnectionError"
-},
-"https://rg.usr.sicilia.it/": {
-"grezzi": 6,
-"scartati": [
-"https://twitter.com/home?status=TERZO AVVISO DI INTERPELLO  Conferimento supplenza fuori graduatoria – Classe ",
-"https://rg.usr.sicilia.it/category/personale-scuola/interpelli-nazionali-a-t-d-docenti/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Frg.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin%"
-],
-"provincia": "Ragusa",
-"avvisi": 3,
-"errore": null
 },
 "https://www.csaimperia.it/": {
 "grezzi": 0,
@@ -144,6 +144,13 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 3,
+"errore": null
+},
 "https://www.istruzionesavona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -163,25 +170,6 @@
 "avvisi": 3,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
-"grezzi": 15,
-"scartati": [
-"https://twitter.com/home?status=INTERPELLO PREVENTIVO NAZIONALE PER IL CONFERIMENTO DI SUPPLENZA BREVE (art. 2",
-"https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-sc",
-"https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comm",
-"https://twitter.com/home?status=INTERPELLO PER SUPPLENZA PER N. 4 ORE SETTIMANALI FINO AL 08/06/2027 C.D.C. A0"
-],
-"provincia": null,
-"avvisi": 1,
-"errore": null
-},
-"https://www.istruzioneimperia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Imperia",
-"avvisi": 0,
-"errore": null
-},
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
 "grezzi": 50,
 "scartati": [
@@ -194,17 +182,29 @@
 "avvisi": 43,
 "errore": null
 },
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 3,
+"https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
+"grezzi": 15,
+"scartati": [
+"https://twitter.com/home?status=INTERPELLO PREVENTIVO NAZIONALE PER IL CONFERIMENTO DI SUPPLENZA BREVE (art. 2",
+"https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-sc",
+"https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comm",
+"https://twitter.com/home?status=INTERPELLO PER SUPPLENZA PER N. 4 ORE SETTIMANALI FINO AL 08/06/2027 C.D.C. A0"
+],
+"provincia": null,
+"avvisi": 1,
 "errore": null
 },
 "https://www.ufficioscolasticogrosseto.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Grosseto",
+"avvisi": 0,
+"errore": null
+},
+"https://www.istruzioneimperia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Imperia",
 "avvisi": 0,
 "errore": null
 },
@@ -241,13 +241,6 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.mim.gov.it/web/campobasso/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzionebrindisi.it/category/interpelli/": {
 "grezzi": 38,
 "scartati": [
@@ -274,18 +267,6 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.ufficioscolasticoprovinciale.prato.it/Mese/nomine-a-tempo-determinato/": {
-"grezzi": 12,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-eeee-posto-co",
-"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-adee-sostegno",
-"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-adee-sostegno",
-"https://www.ufficioscolasticoprovinciale.prato.it/interpelli-per-supplenze-scuola-primaria-posto-sostegno-e-sc"
-],
-"provincia": "Prato",
-"avvisi": 2,
-"errore": null
-},
 "https://www.istruzione-ancona.it/category/docenti/": {
 "grezzi": 69,
 "scartati": [
@@ -296,6 +277,25 @@
 ],
 "provincia": "Ancona",
 "avvisi": 5,
+"errore": null
+},
+"https://www.mim.gov.it/web/campobasso/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Campobasso",
+"avvisi": 0,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.prato.it/Mese/nomine-a-tempo-determinato/": {
+"grezzi": 12,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-eeee-posto-co",
+"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-adee-sostegno",
+"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-adee-sostegno",
+"https://www.ufficioscolasticoprovinciale.prato.it/interpelli-per-supplenze-scuola-primaria-posto-sostegno-e-sc"
+],
+"provincia": "Prato",
+"avvisi": 2,
 "errore": null
 },
 "https://www.uspsi.it/?cat=264": {
@@ -310,6 +310,15 @@
 "avvisi": 30,
 "errore": null
 },
+"https://www.ustfoggia.it/": {
+"grezzi": 16,
+"scartati": [
+"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
+],
+"provincia": "Foggia",
+"avvisi": 15,
+"errore": null
+},
 "https://www.uspascolipiceno.it/wordpress/": {
 "grezzi": 21,
 "scartati": [
@@ -320,15 +329,6 @@
 ],
 "provincia": "Ascoli Piceno",
 "avvisi": 8,
-"errore": null
-},
-"https://www.ustfoggia.it/": {
-"grezzi": 16,
-"scartati": [
-"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
-],
-"provincia": "Foggia",
-"avvisi": 15,
 "errore": null
 },
 "https://www.mim.gov.it/web/milano/interpelli-ricerca-supplenti": {
