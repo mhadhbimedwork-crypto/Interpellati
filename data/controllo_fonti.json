@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T11:54:20+01:00",
+ "aggiornato": "2026-12-27T12:35:34+01:00",
  "stato": "allarme",
  "canarini": [
   {
@@ -180,14 +180,6 @@
    "media_quando_attiva": 2.4,
    "ultimo_avviso": "2026-12-21",
    "motivo": "quando funzionava dava 2.4 avvisi al giorno; nessuno dal 2026-12-21"
-  },
-  {
-   "gravita": "info",
-   "tipo": "fonte muta per robots.txt",
-   "fonte": "Ufficio scolastico Messina",
-   "media_quando_attiva": 1.5,
-   "ultimo_avviso": "2026-12-23",
-   "motivo": "quando funzionava dava 1.5 avvisi al giorno; nessuno dal 2026-12-23 · il sito vieta il bot: si rispetta, coperta da aggregatore e altri uffici"
   },
   {
    "gravita": "info",
@@ -434,6 +426,13 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
+   "url": "https://www.usplatina.it/wp/",
+   "provincia": "Latina",
+   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "formato cambiato?",
    "url": "https://verona.istruzioneveneto.gov.it/",
    "provincia": "Verona",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
@@ -443,13 +442,6 @@
    "tipo": "formato cambiato?",
    "url": "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/",
    "provincia": "Chieti",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "formato cambiato?",
-   "url": "https://www.usplatina.it/wp/",
-   "provincia": "Latina",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   },
   {
@@ -485,11 +477,11 @@
   }
  ],
  "blocchi_uffici_oggi": {
-  "non risponde": 43,
+  "non risponde": 17,
   "certificato": 26,
   "robots": 38,
   "vietato 403": 6,
-  "pagina sparita 404": 9
+  "pagina sparita 404": 11
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
