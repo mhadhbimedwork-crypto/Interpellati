@@ -13,19 +13,19 @@
 "avvisi": 0,
 "errore": null
 },
+"https://atptorino.com/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Torino",
+"avvisi": 0,
+"errore": null
+},
 "https://pavia.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Pavia",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://istruzione.umbria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Perugia",
-"avvisi": 0,
-"errore": null
 },
 "https://pr.istruzioneer.gov.it/interpelli-2/": {
 "grezzi": 0,
@@ -34,6 +34,13 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://istruzione.umbria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Perugia",
+"avvisi": 0,
+"errore": null
+},
 "https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
@@ -41,11 +48,13 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://atptorino.com/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Torino",
-"avvisi": 0,
+"https://rn.istruzioneer.gov.it/": {
+"grezzi": 2,
+"scartati": [
+"https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-person"
+],
+"provincia": "Rimini",
+"avvisi": 1,
 "errore": null
 },
 "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
@@ -53,17 +62,6 @@
 "scartati": [],
 "provincia": "Venezia",
 "avvisi": 0,
-"errore": null
-},
-"https://rn.istruzioneer.gov.it/": {
-"grezzi": 5,
-"scartati": [
-"https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-person",
-"https://rn.istruzioneer.gov.it/category/personale-docente/interpelli-docenti-2026-2027/",
-"https://rn.istruzioneer.gov.it/category/personale-docente/secondaria-secondo-grado/"
-],
-"provincia": "Rimini",
-"avvisi": 2,
 "errore": null
 },
 "https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
@@ -80,6 +78,13 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
+"https://www.istruzione.umbria.it/feed/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": null,
+"avvisi": 0,
+"errore": null
+},
 "https://mo.istruzioneer.gov.it/": {
 "grezzi": 10,
 "scartati": [],
@@ -93,48 +98,6 @@
 "provincia": "Treviso",
 "avvisi": 0,
 "errore": null
-},
-"https://www.istruzione.umbria.it/feed/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": null,
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/le-nostre-scuole/alessandria/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Alessandria",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/novara/tag/interpelli-supplenze/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Novara",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/trieste-e-la-memoria-un-viaggio-nella-citta/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Trieste",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
@@ -154,19 +117,47 @@
 "avvisi": 4,
 "errore": null
 },
+"https://www.istruzionepiemonte.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Biella",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/novara/tag/interpelli-supplenze/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Novara",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/trieste-e-la-memoria-un-viaggio-nella-citta/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Trieste",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Biella",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/le-nostre-scuole/alessandria/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Alessandria",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
 "https://www.istruzioneimperia.gov.it/pagine/interpelli---imperia": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Imperia",
 "avvisi": 0,
 "errore": "HTTP 404"
-},
-"https://www.regione.vda.it/istruzione/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Aosta",
-"avvisi": 0,
-"errore": null
 },
 "https://ct.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
 "grezzi": 0,
@@ -185,6 +176,13 @@
 ],
 "provincia": null,
 "avvisi": 3,
+"errore": null
+},
+"https://www.regione.vda.it/istruzione/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Aosta",
+"avvisi": 0,
 "errore": null
 },
 "https://bo.istruzioneer.gov.it/tag/interpello/": {
@@ -211,10 +209,29 @@
 "avvisi": 6,
 "errore": null
 },
-"https://www.istruzionechietipescara.it/": {
+"https://www.uspcampobasso.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Chieti",
+"provincia": "Campobasso",
+"avvisi": 0,
+"errore": null
+},
+"https://www.usp-rieti.it/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 6,
+"errore": null
+},
+"https://www.mim.gov.it/web/sassari/": {
+"grezzi": 4,
+"scartati": [
+"https://www.mim.gov.it/documents/8668976/10329332/Disponibilit%C3%A0+Posto+Comune+Primaria-signed.pdf/4e867af5",
+"https://www.mim.gov.it/documents/8668976/10329332/Disponibilit%C3%A0+Posto+Sostegno+Primaria-signed.pdf/39c98e",
+"https://www.mim.gov.it/c/document_library/find_file_entry?p_l_id=10030724&noSuchEntryRedirect=https%3A%2F%2Fww",
+"https://www.mim.gov.it/c/document_library/find_file_entry?p_l_id=10030724&noSuchEntryRedirect=https%3A%2F%2Fww"
+],
+"provincia": "Sassari",
 "avvisi": 0,
 "errore": null
 },
@@ -232,20 +249,6 @@
 "avvisi": 4,
 "errore": null
 },
-"https://www.uspcampobasso.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
-"https://www.usp-rieti.it/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 6,
-"errore": null
-},
 "http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
 "grezzi": 0,
 "scartati": [],
@@ -253,10 +256,24 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
+"https://www.istruzionechietipescara.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Chieti",
+"avvisi": 0,
+"errore": null
+},
 "https://www.vivoscuola.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Trento",
+"avvisi": 0,
+"errore": null
+},
+"https://www.mim.gov.it/web/campobasso/interpelli/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Campobasso",
 "avvisi": 0,
 "errore": null
 },
@@ -266,13 +283,6 @@
 "provincia": "Gorizia",
 "avvisi": 0,
 "errore": "ConnectTimeout"
-},
-"https://www.uspss.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Sassari",
-"avvisi": 0,
-"errore": null
 },
 "https://www.uspascolipiceno.it/wordpress/interpelli/": {
 "grezzi": 16,
@@ -286,29 +296,17 @@
 "avvisi": 1,
 "errore": null
 },
-"https://www.mim.gov.it/web/sassari/": {
-"grezzi": 4,
-"scartati": [
-"https://www.mim.gov.it/documents/8668976/10329332/Disponibilit%C3%A0+Posto+Comune+Primaria-signed.pdf/4e867af5",
-"https://www.mim.gov.it/documents/8668976/10329332/Disponibilit%C3%A0+Posto+Sostegno+Primaria-signed.pdf/39c98e",
-"https://www.mim.gov.it/c/document_library/find_file_entry?p_l_id=10030724&noSuchEntryRedirect=https%3A%2F%2Fww",
-"https://www.mim.gov.it/c/document_library/find_file_entry?p_l_id=10030724&noSuchEntryRedirect=https%3A%2F%2Fww"
-],
-"provincia": "Sassari",
-"avvisi": 0,
-"errore": null
-},
-"https://www.mim.gov.it/web/campobasso/interpelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Campobasso",
-"avvisi": 0,
-"errore": null
-},
 "https://www.mim.gov.it/web/bergamo/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bergamo",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uspss.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Sassari",
 "avvisi": 0,
 "errore": null
 }
