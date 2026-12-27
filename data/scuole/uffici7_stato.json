@@ -13,17 +13,17 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Como",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Monza e Brianza",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -36,22 +36,6 @@
 "avvisi": 1,
 "errore": null
 },
-"https://uat-salerno.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Salerno",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://sr.usr.sicilia.it/tag/interpelli/": {
-"grezzi": 1,
-"scartati": [
-"https://twitter.com/home?status=Interpello Nazionale per supplenza Classe di concorso A042 - https://sr.usr.si"
-],
-"provincia": "Siracusa",
-"avvisi": 0,
-"errore": null
-},
 "https://belluno.istruzioneveneto.gov.it/category/news/area-amministrativa/interpelli/": {
 "grezzi": 2,
 "scartati": [
@@ -62,10 +46,26 @@
 "avvisi": 0,
 "errore": null
 },
-"https://atavellino.it/": {
+"https://uat-salerno.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Avellino",
+"provincia": "Salerno",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://pc.istruzioneer.gov.it/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Piacenza",
+"avvisi": 1,
+"errore": null
+},
+"https://sr.usr.sicilia.it/tag/interpelli/": {
+"grezzi": 1,
+"scartati": [
+"https://twitter.com/home?status=Interpello Nazionale per supplenza Classe di concorso A042 - https://sr.usr.si"
+],
+"provincia": "Siracusa",
 "avvisi": 0,
 "errore": null
 },
@@ -83,11 +83,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/": {
-"grezzi": 1,
+"https://atavellino.it/": {
+"grezzi": 0,
 "scartati": [],
-"provincia": "Piacenza",
-"avvisi": 1,
+"provincia": "Avellino",
+"avvisi": 0,
 "errore": null
 },
 "https://cl-en.usr.sicilia.it/": {
@@ -102,20 +102,6 @@
 "avvisi": 5,
 "errore": null
 },
-"https://www.istruzionelaspezia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "La Spezia",
-"avvisi": 0,
-"errore": null
-},
-"https://me.usr.sicilia.it/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Messina",
-"avvisi": 6,
-"errore": null
-},
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -123,10 +109,24 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzionelaspezia.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "La Spezia",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Torino",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://www.istruzionepiemonte.it/matera-2019-percorsi-culturali-dalle-scuole-per-le-scuole/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Matera",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -156,13 +156,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzionepiemonte.it/matera-2019-percorsi-culturali-dalle-scuole-per-le-scuole/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Matera",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
 "https://ustlucca.it/": {
 "grezzi": 13,
 "scartati": [
@@ -170,6 +163,13 @@
 ],
 "provincia": "Lucca",
 "avvisi": 12,
+"errore": null
+},
+"https://me.usr.sicilia.it/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "Messina",
+"avvisi": 6,
 "errore": null
 },
 "https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
@@ -191,18 +191,6 @@
 "avvisi": 1,
 "errore": null
 },
-"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
-"grezzi": 8,
-"scartati": [
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/"
-],
-"provincia": "Forlì-Cesena",
-"avvisi": 1,
-"errore": null
-},
 "https://www.istruzionebat.it/": {
 "grezzi": 132,
 "scartati": [
@@ -215,11 +203,28 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.mim.gov.it/web/brescia/": {
-"grezzi": 7,
-"scartati": [],
-"provincia": "Brescia",
-"avvisi": 7,
+"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
+"grezzi": 9,
+"scartati": [
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/"
+],
+"provincia": "Forlì-Cesena",
+"avvisi": 1,
+"errore": null
+},
+"https://www.mim.gov.it/web/isernia/": {
+"grezzi": 5,
+"scartati": [
+"https://www.mim.gov.it/web/isernia/notizie",
+"https://www.mim.gov.it/web/isernia/",
+"https://telegram.org/",
+"https://telegram.org/dl?tme=d4511661c9b0e689ba_2610726633250956913"
+],
+"provincia": "Isernia",
+"avvisi": 1,
 "errore": null
 },
 "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
@@ -250,6 +255,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.mim.gov.it/web/brescia/": {
+"grezzi": 7,
+"scartati": [],
+"provincia": "Brescia",
+"avvisi": 7,
+"errore": null
+},
 "https://www.usr.sicilia.it/": {
 "grezzi": 13,
 "scartati": [
@@ -274,25 +286,6 @@
 "avvisi": 33,
 "errore": null
 },
-"https://www.mim.gov.it/web/isernia/": {
-"grezzi": 5,
-"scartati": [
-"https://www.mim.gov.it/web/isernia/notizie",
-"https://www.mim.gov.it/web/isernia/",
-"https://telegram.org/",
-"https://telegram.org/dl?tme=2a8cd2f5cbee684a8b_16599993292104912119"
-],
-"provincia": "Isernia",
-"avvisi": 1,
-"errore": null
-},
-"https://www.usp-rieti.it/interpelli/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 6,
-"errore": null
-},
 "https://www.uspbari.it/": {
 "grezzi": 55,
 "scartati": [
@@ -303,6 +296,13 @@
 ],
 "provincia": "Bari",
 "avvisi": 11,
+"errore": null
+},
+"https://www.usp-rieti.it/interpelli/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 6,
 "errore": null
 },
 "https://www.ustlecce.it/index.php/interpelli": {
