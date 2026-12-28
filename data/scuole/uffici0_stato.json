@@ -13,17 +13,17 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://bergamo.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://cremona.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cremona",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://bergamo.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -42,10 +42,13 @@
 "errore": null
 },
 "https://re.istruzioneer.gov.it/": {
-"grezzi": 1,
-"scartati": [],
+"grezzi": 9,
+"scartati": [
+"https://re.istruzioneer.gov.it/",
+"https://re.istruzioneer.gov.it/category/docenti/interpello/"
+],
 "provincia": "Reggio Emilia",
-"avvisi": 1,
+"avvisi": 7,
 "errore": null
 },
 "https://t.me/s/usr_sicilia": {
@@ -60,36 +63,12 @@
 "avvisi": 2,
 "errore": null
 },
-"https://varese.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Varese",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://uat-salerno.it/Documenti/CIRCOLARI/Interpelli-per-reclutamento-personale-docente": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Salerno",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 12,
-"scartati": [
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/"
-],
-"provincia": "Ferrara",
-"avvisi": 10,
-"errore": null
-},
-"https://pa.usr.sicilia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Palermo",
-"avvisi": 0,
-"errore": null
 },
 "https://cl-en.usr.sicilia.it/": {
 "grezzi": 19,
@@ -102,6 +81,20 @@
 "provincia": "Enna",
 "avvisi": 11,
 "errore": null
+},
+"https://pa.usr.sicilia.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Palermo",
+"avvisi": 0,
+"errore": null
+},
+"https://varese.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Varese",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "http://www.uspss.it/": {
 "grezzi": 0,
@@ -120,6 +113,16 @@
 ],
 "provincia": "Piacenza",
 "avvisi": 0,
+"errore": null
+},
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 12,
+"scartati": [
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/"
+],
+"provincia": "Ferrara",
+"avvisi": 10,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/": {
@@ -150,13 +153,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionerovigo.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rovigo",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzione.calabria.it/catanzaro/category/nca/": {
 "grezzi": 0,
 "scartati": [],
@@ -176,10 +172,10 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.istruzionematera.it/": {
+"https://www.istruzionerovigo.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Matera",
+"provincia": "Rovigo",
 "avvisi": 0,
 "errore": null
 },
@@ -190,12 +186,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.toscana-istruzione.it/atpisa/category/news/": {
+"https://www.istruzionematera.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Pisa",
+"provincia": "Matera",
 "avvisi": 0,
-"errore": "HTTP 404"
+"errore": null
 },
 "https://rovigo.istruzioneveneto.gov.it/": {
 "grezzi": 27,
@@ -209,18 +205,25 @@
 "avvisi": 22,
 "errore": null
 },
-"https://www.istruzionegenova.gov.it/": {
+"https://www.toscana-istruzione.it/atpisa/category/news/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Genova",
+"provincia": "Pisa",
 "avvisi": 0,
-"errore": null
+"errore": "HTTP 404"
 },
 "https://www.usp-rieti.it/feed/": {
 "grezzi": 3,
 "scartati": [],
 "provincia": "Rieti",
 "avvisi": 3,
+"errore": null
+},
+"https://www.istruzionegenova.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Genova",
+"avvisi": 0,
 "errore": null
 },
 "https://www.usplecce.it/": {
@@ -242,13 +245,6 @@
 "avvisi": 8,
 "errore": null
 },
-"https://vicenza.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzionebat.it/category/interpello/": {
 "grezzi": 61,
 "scartati": [
@@ -258,6 +254,13 @@
 "https://www.scuolapetronellitrani.edu.it/interpelli/"
 ],
 "provincia": "Barletta-Andria-Trani",
+"avvisi": 0,
+"errore": null
+},
+"https://vicenza.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
 "avvisi": 0,
 "errore": null
 },
@@ -273,18 +276,6 @@
 "avvisi": 35,
 "errore": null
 },
-"https://www.uspbari.it/": {
-"grezzi": 55,
-"scartati": [
-"https://www.uspbari.it/usp/author/mi20142",
-"https://www.uspbari.it/usp/interpello-regionale-finalizzato-al-conferimento-di-una-supplenza-temporanea-su-spe",
-"https://www.uspbari.it/usp/interpello-per-supplenza-su-classe-di-concorso-adee-sostegno-scuola-primaria-con-ti",
-"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
-],
-"provincia": "Bari",
-"avvisi": 11,
-"errore": null
-},
 "https://www.ustlecce.it/": {
 "grezzi": 34,
 "scartati": [
@@ -297,11 +288,16 @@
 "avvisi": 3,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 8,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 8,
+"https://www.uspbari.it/": {
+"grezzi": 55,
+"scartati": [
+"https://www.uspbari.it/usp/author/mi20142",
+"https://www.uspbari.it/usp/interpello-regionale-finalizzato-al-conferimento-di-una-supplenza-temporanea-su-spe",
+"https://www.uspbari.it/usp/interpello-per-supplenza-su-classe-di-concorso-adee-sostegno-scuola-primaria-con-ti",
+"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
+],
+"provincia": "Bari",
+"avvisi": 11,
 "errore": null
 },
 "https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
@@ -312,17 +308,24 @@
 "errore": "ConnectTimeout"
 },
 "https://www.mim.gov.it/web/cremona/": {
-"grezzi": 13,
+"grezzi": 14,
 "scartati": [],
 "provincia": "Cremona",
-"avvisi": 13,
+"avvisi": 14,
+"errore": null
+},
+"https://www.usptaranto.it/": {
+"grezzi": 8,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 8,
 "errore": null
 },
 "https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti": {
-"grezzi": 18,
+"grezzi": 20,
 "scartati": [],
 "provincia": "Brescia",
-"avvisi": 18,
+"avvisi": 20,
 "errore": null
 },
 "https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti/": {
