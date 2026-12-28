@@ -6,20 +6,6 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://lnx.csalatina.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
-"avvisi": 0,
-"errore": null
-},
-"https://atptorino.com/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Torino",
-"avvisi": 0,
-"errore": null
-},
 "https://pavia.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -27,12 +13,26 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://lnx.csalatina.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Latina",
+"avvisi": 0,
+"errore": null
+},
 "https://pr.istruzioneer.gov.it/interpelli-2/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Parma",
 "avvisi": 0,
 "errore": "HTTP 404"
+},
+"https://atptorino.com/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Torino",
+"avvisi": 0,
+"errore": null
 },
 "https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -67,17 +67,13 @@
 "errore": "ConnectionError"
 },
 "https://mo.istruzioneer.gov.it/": {
-"grezzi": 10,
-"scartati": [],
+"grezzi": 18,
+"scartati": [
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/"
+],
 "provincia": "Modena",
-"avvisi": 10,
-"errore": null
-},
-"https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Venezia",
-"avvisi": 0,
+"avvisi": 16,
 "errore": null
 },
 "https://www.csanuoro.it/": {
@@ -86,6 +82,13 @@
 "provincia": "Nuoro",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
+},
+"https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Venezia",
+"avvisi": 0,
+"errore": null
 },
 "https://treviso.istruzioneveneto.gov.it/": {
 "grezzi": 0,
@@ -136,6 +139,13 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Catanzaro",
+"avvisi": 0,
+"errore": null
+},
 "https://ag.usr.sicilia.it/": {
 "grezzi": 7,
 "scartati": [
@@ -145,13 +155,6 @@
 ],
 "provincia": "Agrigento",
 "avvisi": 4,
-"errore": null
-},
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Catanzaro",
-"avvisi": 0,
 "errore": null
 },
 "https://www.istruzioneimperia.gov.it/pagine/interpelli---imperia": {
@@ -168,25 +171,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.provincia.bz.it/formazione-lingue/scuola-italiana/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bolzano",
-"avvisi": 0,
-"errore": null
-},
-"https://bo.istruzioneer.gov.it/tag/interpello/": {
-"grezzi": 11,
-"scartati": [
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/"
-],
-"provincia": "Bologna",
-"avvisi": 2,
-"errore": null
-},
 "https://cl-en.usr.sicilia.it/interpelli-provinciali/": {
 "grezzi": 32,
 "scartati": [
@@ -199,18 +183,30 @@
 "avvisi": 7,
 "errore": null
 },
+"https://www.provincia.bz.it/formazione-lingue/scuola-italiana/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bolzano",
+"avvisi": 0,
+"errore": null
+},
+"https://bo.istruzioneer.gov.it/tag/interpello/": {
+"grezzi": 10,
+"scartati": [
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/"
+],
+"provincia": "Bologna",
+"avvisi": 1,
+"errore": null
+},
 "https://www.ufficioscolasticoprovinciale.prato.it/": {
 "grezzi": 2,
 "scartati": [],
 "provincia": "Prato",
 "avvisi": 2,
-"errore": null
-},
-"https://www.istruzionechietipescara.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Chieti",
-"avvisi": 0,
 "errore": null
 },
 "https://www.uspbenevento.it/uat/category/interpelli-e-varie/": {
@@ -220,12 +216,12 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
-"http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
+"https://www.istruzionechietipescara.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Macerata",
+"provincia": "Chieti",
 "avvisi": 0,
-"errore": "ConnectTimeout"
+"errore": null
 },
 "https://www.mim.gov.it/web/isernia/": {
 "grezzi": 5,
@@ -239,10 +235,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-gorizia/index.html": {
+"http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Gorizia",
+"provincia": "Macerata",
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
@@ -258,25 +254,20 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.uspascolipiceno.it/": {
-"grezzi": 21,
-"scartati": [
-"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/",
-"https://www.uspascolipiceno.it/wordpress/category/graduatorie/graduatorie-docenti/",
-"https://www.uspascolipiceno.it/wordpress/category/reclutamento/reclutamento-docenti/",
-"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/"
-],
-"provincia": "Fermo",
-"avvisi": 8,
-"errore": null
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-gorizia/index.html": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Gorizia",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.mim.gov.it/web/mantova/": {
-"grezzi": 16,
+"grezzi": 17,
 "scartati": [
+"https://www.mim.gov.it/web/mantova/-/ic-roverbella-34",
 "https://www.mim.gov.it/web/mantova/-/ic-castellucchio-21",
 "https://www.mim.gov.it/web/mantova/-/ic-marcaria-sabbioneta-32",
-"https://www.mim.gov.it/web/mantova/-/ic-marcaria-sabbioneta-33",
-"https://www.mim.gov.it/web/mantova/-/ic-castellucchio-20"
+"https://www.mim.gov.it/web/mantova/-/ic-marcaria-sabbioneta-33"
 ],
 "provincia": "Mantova",
 "avvisi": 1,
@@ -301,11 +292,32 @@
 "avvisi": 56,
 "errore": null
 },
+"https://www.uspascolipiceno.it/": {
+"grezzi": 21,
+"scartati": [
+"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/",
+"https://www.uspascolipiceno.it/wordpress/category/graduatorie/graduatorie-docenti/",
+"https://www.uspascolipiceno.it/wordpress/category/reclutamento/reclutamento-docenti/",
+"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/"
+],
+"provincia": "Fermo",
+"avvisi": 8,
+"errore": null
+},
 "https://www.mim.gov.it/web/bergamo/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bergamo",
 "avvisi": 0,
+"errore": null
+},
+"https://www.ustfoggia.it/": {
+"grezzi": 14,
+"scartati": [
+"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
+],
+"provincia": "Foggia",
+"avvisi": 13,
 "errore": null
 },
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
@@ -318,15 +330,6 @@
 ],
 "provincia": "Ragusa",
 "avvisi": 8,
-"errore": null
-},
-"https://www.ustfoggia.it/": {
-"grezzi": 14,
-"scartati": [
-"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
-],
-"provincia": "Foggia",
-"avvisi": 13,
 "errore": null
 },
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
