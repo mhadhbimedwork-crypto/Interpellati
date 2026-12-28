@@ -3,12 +3,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: ReadTimeout",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://icpolverigi.edu.it/",
   "tentativi": [
    [
     "https://www.icpolverigi.edu.it/",
-    "ReadTimeout"
+    "pagina non scolastica"
    ],
    [
     "http://www.icpolverigi.edu.it/",
@@ -28,7 +28,7 @@
    ],
    [
     "http://www.icpolverigi.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ],
    [
     "https://icpolverigi.it/",
@@ -36,7 +36,7 @@
    ],
    [
     "http://icpolverigi.it/",
-    "HTTP 403"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -1826,19 +1826,19 @@
    ],
    [
     "https://www.iclucignano.it/",
-    "HTTP 404"
+    "pagina non scolastica"
    ],
    [
     "http://www.iclucignano.it/",
-    "HTTP 404"
+    "pagina non scolastica"
    ],
    [
     "https://iclucignano.it/",
-    "HTTP 404"
+    "pagina non scolastica"
    ],
    [
     "http://iclucignano.it/",
-    "HTTP 404"
+    "pagina non scolastica"
    ]
   ]
  },
@@ -2444,13 +2444,16 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "senza sito MIM",
-  "motivo": "recuperato",
-  "nuovo": "https://poggio-imperiale.ssannunziatascuole.edu.it/",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://poggio-imperiale.ssannunziatascuole.edu.it/",
   "tentativi": [
    [
     "https://poggio-imperiale.ssannunziatascuole.edu.it/",
-    "OK"
+    "pagina non scolastica"
+   ],
+   [
+    "http://poggio-imperiale.ssannunziatascuole.edu.it/",
+    "pagina non scolastica"
    ]
   ]
  },
@@ -2767,6 +2770,31 @@
    [
     "https://www.iistulliano.it/",
     "OK"
+   ]
+  ]
+ },
+ "FRIS01900A": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "SSLError",
+  "motivo": "risponde ma con errore: ConnectionError",
+  "sito": "https://www.iis-ceccano.edu.it/",
+  "tentativi": [
+   [
+    "https://www.iis-ceccano.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.iis-ceccano.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://iis-ceccano.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://iis-ceccano.edu.it/",
+    "HTTP 403"
    ]
   ]
  },
@@ -3338,7 +3366,7 @@
    ],
    [
     "http://www.isisfossombroni.it/",
-    "HTTP 520"
+    "HTTP 403"
    ],
    [
     "https://isisfossombroni.it/",
@@ -3346,7 +3374,7 @@
    ],
    [
     "http://isisfossombroni.it/",
-    "HTTP 520"
+    "HTTP 403"
    ]
   ]
  },
@@ -3545,6 +3573,36 @@
    ]
   ]
  },
+ "LTIC82900C": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icmontessoriterracina.edu.it/",
+  "sito": "https://www.icmontessoriterracina.it/",
+  "tentativi": [
+   [
+    "https://www.icmontessoriterracina.it/",
+    "HTTP 403"
+   ],
+   [
+    "http://www.icmontessoriterracina.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://icmontessoriterracina.it/",
+    "HTTP 403"
+   ],
+   [
+    "http://icmontessoriterracina.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://www.icmontessoriterracina.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "LTIC833004": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -3709,6 +3767,31 @@
    [
     "https://www.giuliocesare.edu.it/",
     "OK"
+   ]
+  ]
+ },
+ "LUIC84700D": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "risponde ma con errore: ConnectionError",
+  "sito": "https://icarturopaoli.edu.it/",
+  "tentativi": [
+   [
+    "https://www.icarturopaoli.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.icarturopaoli.edu.it/",
+    "HTTP 403"
+   ],
+   [
+    "https://icarturopaoli.edu.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://icarturopaoli.edu.it/",
+    "HTTP 403"
    ]
   ]
  },
@@ -4037,7 +4120,7 @@
    ],
    [
     "http://www.icdellarobbia.it/",
-    "HTTP 520"
+    "HTTP 403"
    ],
    [
     "https://icdellarobbia.it/",
@@ -4045,7 +4128,7 @@
    ],
    [
     "http://icdellarobbia.it/",
-    "HTTP 520"
+    "HTTP 403"
    ],
    [
     "https://www.icdellarobbia.edu.it/",
@@ -5117,10 +5200,6 @@
   "tentativi": [
    [
     "https://www.istitutocomprensivoperugia1.edu.it/",
-    "ReadTimeout"
-   ],
-   [
-    "http://www.istitutocomprensivoperugia1.edu.it/",
     "OK"
    ]
   ]
@@ -5163,7 +5242,7 @@
    ],
    [
     "http://www.icperugia15.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "https://icperugia15.it/",
@@ -5171,7 +5250,7 @@
    ],
    [
     "http://icperugia15.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "https://www.icperugia15.edu.it/",
@@ -5450,47 +5529,6 @@
    ]
   ]
  },
- "PGIS014001": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 202",
-  "motivo": "risponde ma con errore: ConnectionError",
-  "sito": "https://campusdavinci.edu.it/",
-  "tentativi": [
-   [
-    "https://www.campusdavinci.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://www.campusdavinci.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "https://campusdavinci.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://campusdavinci.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "https://www.campusdavinci.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://www.campusdavinci.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "https://campusdavinci.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://campusdavinci.it/",
-    "pagina non scolastica"
-   ]
-  ]
- },
  "PGIS018008": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -5760,6 +5798,31 @@
    ]
   ]
  },
+ "PGPC07000G": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 403",
+  "motivo": "risponde ma con errore: pagina non scolastica",
+  "sito": "https://liceoassisi.it/",
+  "tentativi": [
+   [
+    "https://www.liceoassisi.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://www.liceoassisi.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "https://liceoassisi.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://liceoassisi.it/",
+    "pagina non scolastica"
+   ]
+  ]
+ },
  "PGPC09000R": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -5935,31 +5998,6 @@
    [
     "https://www.avoltapg.edu.it/",
     "OK"
-   ]
-  ]
- },
- "PGTF040001": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 202",
-  "motivo": "il server non risponde (spento o blocca l'estero)",
-  "sito": "https://www.ittfoligno.it/",
-  "tentativi": [
-   [
-    "https://www.ittfoligno.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://www.ittfoligno.it/",
-    "ConnectionError"
-   ],
-   [
-    "https://ittfoligno.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://ittfoligno.it/",
-    "ConnectionError"
    ]
   ]
  },
@@ -6874,20 +6912,6 @@
    ]
   ]
  },
- "RMIC847005": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://icborgoncini.edu.it/",
-  "sito": "https://icborgoncini.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icborgoncini.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "RMIC86100B": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -6951,20 +6975,6 @@
   "tentativi": [
    [
     "https://www.icriano.it/",
-    "OK"
-   ]
-  ]
- },
- "RMIC88000R": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://www.espazia.edu.it/",
-  "sito": "https://www.espazia.edu.it/",
-  "tentativi": [
-   [
-    "https://www.espazia.edu.it/",
     "OK"
    ]
   ]
@@ -8177,40 +8187,40 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "ConnectTimeout",
-  "motivo": "il server non risponde (spento o blocca l'estero)",
+  "motivo": "risponde ma con errore: HTTP 404",
   "sito": "https://www.iisviaasmara28.edu.it/",
   "tentativi": [
    [
     "https://www.iisviaasmara28.edu.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ],
    [
     "http://www.iisviaasmara28.edu.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ],
    [
     "https://iisviaasmara28.edu.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ],
    [
     "http://iisviaasmara28.edu.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ],
    [
     "https://www.iisviaasmara28.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ],
    [
     "http://www.iisviaasmara28.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ],
    [
     "https://iisviaasmara28.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ],
    [
     "http://iisviaasmara28.it/",
-    "ConnectTimeout"
+    "HTTP 404"
    ]
   ]
  },
@@ -8416,6 +8426,20 @@
   "tentativi": [
    [
     "https://www.iisdeamicis-cattaneo.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "RMIS12800R": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 403",
+  "motivo": "recuperato",
+  "nuovo": "https://www.liceodantealighieri.it/",
+  "sito": "https://www.liceodantealighieri.it/",
+  "tentativi": [
+   [
+    "https://www.liceodantealighieri.it/",
     "OK"
    ]
   ]
@@ -8877,20 +8901,6 @@
    ]
   ]
  },
- "SIIC805008": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "TooManyRedirects",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icsinalunga.it/",
-  "sito": "https://www.icsinalunga.it/",
-  "tentativi": [
-   [
-    "https://www.icsinalunga.it/",
-    "OK"
-   ]
-  ]
- },
  "SIIC80700X": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -8995,12 +9005,12 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: ReadTimeout",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://www.iccetona.edu.it/",
   "tentativi": [
    [
     "https://www.iccetona.edu.it/",
-    "ReadTimeout"
+    "pagina non scolastica"
    ],
    [
     "http://www.iccetona.edu.it/",
@@ -9170,6 +9180,20 @@
   "tentativi": [
    [
     "https://www.comprensivo2poggibonsi.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "SIIS00400L": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://istitutoistruzionesuperiorecaselli.edu.it/",
+  "sito": "https://istitutoistruzionesuperiorecaselli.edu.it/",
+  "tentativi": [
+   [
+    "https://www.istitutoistruzionesuperiorecaselli.edu.it/",
     "OK"
    ]
   ]
