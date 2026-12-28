@@ -328,19 +328,19 @@
    ],
    [
     "https://www.1cdvalenzano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 503"
    ],
    [
     "http://www.1cdvalenzano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 503"
    ],
    [
     "https://1cdvalenzano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 503"
    ],
    [
     "http://1cdvalenzano.edu.it/",
-    "pagina non scolastica"
+    "HTTP 503"
    ]
   ]
  },
@@ -469,7 +469,8 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 403",
-  "motivo": "risponde ma con errore: pagina non scolastica",
+  "motivo": "recuperato",
+  "nuovo": "https://www.lenoci.it/",
   "sito": "https://www.lenoci.it/",
   "tentativi": [
    [
@@ -490,19 +491,15 @@
    ],
    [
     "https://www.lenoci.it/",
-    "HTTP 403"
+    "ReadTimeout"
    ],
    [
     "http://www.lenoci.it/",
-    "HTTP 403"
+    "ReadTimeout"
    ],
    [
     "https://lenoci.it/",
-    "HTTP 403"
-   ],
-   [
-    "http://lenoci.it/",
-    "HTTP 403"
+    "OK"
    ]
   ]
  },
@@ -647,6 +644,20 @@
   "motivo": "dominio inesistente (sito dismesso o cambiato)",
   "sito": "https://www.comprensivocentrobr.gov.it/",
   "tentativi": []
+ },
+ "BRIC846007": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.icgiovannixxiii-bosco.edu.it/",
+  "sito": "https://www.icgiovannixxiii-bosco.edu.it/",
+  "tentativi": [
+   [
+    "https://www.icgiovannixxiii-bosco.edu.it/",
+    "OK"
+   ]
+  ]
  },
  "BRIC847003": {
   "dns_pubblico": "si",
@@ -803,24 +814,13 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "ConnectionError",
-  "motivo": "risponde ma con errore: ConnectionError",
+  "motivo": "recuperato",
+  "nuovo": "https://www.deamicisbisceglie.edu.it/",
   "sito": "https://www.deamicisbisceglie.edu.it/",
   "tentativi": [
    [
     "https://www.deamicisbisceglie.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://www.deamicisbisceglie.edu.it/",
-    "HTTP 403"
-   ],
-   [
-    "https://deamicisbisceglie.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://deamicisbisceglie.edu.it/",
-    "HTTP 403"
+    "OK"
    ]
   ]
  },
@@ -1400,19 +1400,19 @@
    ],
    [
     "https://www.polotecnologico.it/",
-    "HTTP 202"
+    "ConnectionError"
    ],
    [
     "http://www.polotecnologico.it/",
-    "HTTP 202"
+    "ConnectionError"
    ],
    [
     "https://polotecnologico.it/",
-    "HTTP 202"
+    "ConnectionError"
    ],
    [
     "http://polotecnologico.it/",
-    "HTTP 202"
+    "ConnectionError"
    ]
   ]
  },
@@ -2766,10 +2766,10 @@
   "err": "SSLError",
   "motivo": "recuperato",
   "nuovo": "https://www.icfrancavillainsinni.edu.it/",
-  "sito": "http://www.icfrancavillainsinni.it/",
+  "sito": "https://www.icfrancavillainsinni.edu.it/",
   "tentativi": [
    [
-    "https://www.icfrancavillainsinni.it/",
+    "https://www.icfrancavillainsinni.edu.it/",
     "OK"
    ]
   ]
@@ -2813,14 +2813,6 @@
    ],
    [
     "http://www.convittocampanella.edu.it/",
-    "ReadTimeout"
-   ],
-   [
-    "https://convittocampanella.edu.it/",
-    "ReadTimeout"
-   ],
-   [
-    "http://convittocampanella.edu.it/",
     "OK"
    ]
   ]
@@ -3050,7 +3042,7 @@
    ],
    [
     "http://www.icgiovannixxiii.it/",
-    "HTTP 403"
+    "HTTP 520"
    ],
    [
     "https://icgiovannixxiii.it/",
@@ -3058,7 +3050,7 @@
    ],
    [
     "http://icgiovannixxiii.it/",
-    "HTTP 403"
+    "HTTP 520"
    ]
   ]
  },
@@ -3305,14 +3297,6 @@
    ],
    [
     "http://www.convittocampanella.edu.it/",
-    "ReadTimeout"
-   ],
-   [
-    "https://convittocampanella.edu.it/",
-    "ReadTimeout"
-   ],
-   [
-    "http://convittocampanella.edu.it/",
     "OK"
    ]
   ]
@@ -3327,6 +3311,24 @@
   "tentativi": [
    [
     "https://www.cpiastrettotirreno-ionio.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "RCPC01000T": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.convittocampanella.edu.it/",
+  "sito": "https://www.convittocampanella.edu.it/",
+  "tentativi": [
+   [
+    "https://www.convittocampanella.edu.it/",
+    "ReadTimeout"
+   ],
+   [
+    "http://www.convittocampanella.edu.it/",
     "OK"
    ]
   ]
@@ -3377,24 +3379,31 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "ConnectionError",
-  "motivo": "risponde ma con errore: HTTP 403",
+  "motivo": "recuperato",
+  "nuovo": "https://itepiria.edu.it/",
   "sito": "https://itepiria.edu.it/",
   "tentativi": [
    [
     "https://www.itepiria.edu.it/",
-    "HTTP 403"
+    "OK"
+   ]
+  ]
+ },
+ "RCVC010005": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.convittocampanella.edu.it/",
+  "sito": "https://www.convittocampanella.edu.it/",
+  "tentativi": [
+   [
+    "https://www.convittocampanella.edu.it/",
+    "ReadTimeout"
    ],
    [
-    "http://www.itepiria.edu.it/",
-    "HTTP 403"
-   ],
-   [
-    "https://itepiria.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://itepiria.edu.it/",
-    "HTTP 403"
+    "http://www.convittocampanella.edu.it/",
+    "OK"
    ]
   ]
  },
