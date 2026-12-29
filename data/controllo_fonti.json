@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T20:51:29+01:00",
+ "aggiornato": "2026-12-29T21:32:58+01:00",
  "stato": "attenzione",
  "canarini": [
   {
@@ -20,8 +20,9 @@
    "nome": "UST Ferrara (WordPress)",
    "min": 2,
    "url": "https://fe.istruzioneer.gov.it/",
-   "trovati": 2,
-   "esito": "ok"
+   "trovati": 0,
+   "esito": "bloccato",
+   "motivo": "ConnectionError"
   },
   {
    "nome": "UST Venezia (tabella con link Spaggiari)",
@@ -54,6 +55,13 @@
   }
  ],
  "allarmi": [
+  {
+   "gravita": "attenzione",
+   "tipo": "canarino: bloccato",
+   "fonte": "UST Ferrara (WordPress)",
+   "motivo": "ConnectionError",
+   "url": "https://fe.istruzioneer.gov.it/"
+  },
   {
    "gravita": "info",
    "tipo": "canarino: pagina non aggiornata dall'ufficio",
@@ -256,29 +264,8 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
-   "url": "https://vicenza.istruzioneveneto.gov.it/",
-   "provincia": "Vicenza",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "formato cambiato?",
-   "url": "https://vicenza.istruzioneveneto.gov.it/",
-   "provincia": "Vicenza",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "formato cambiato?",
    "url": "https://lnx.csalatina.it/",
    "provincia": "Latina",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "formato cambiato?",
-   "url": "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/",
-   "provincia": "Venezia",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   },
   {
@@ -291,6 +278,13 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
+   "url": "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/",
+   "provincia": "Venezia",
+   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "formato cambiato?",
    "url": "https://ct.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/",
    "provincia": "Catania",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
@@ -298,15 +292,15 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
-   "url": "https://www.usplatina.it/wp/",
-   "provincia": "Latina",
+   "url": "https://www.istruzionechietipescara.it/",
+   "provincia": "Chieti",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   },
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
-   "url": "https://www.istruzionechietipescara.it/",
-   "provincia": "Chieti",
+   "url": "https://www.usplatina.it/wp/",
+   "provincia": "Latina",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   },
   {
@@ -360,11 +354,12 @@
   }
  ],
  "blocchi_uffici_oggi": {
-  "non risponde": 15,
+  "non risponde": 42,
   "certificato": 26,
   "robots": 38,
+  "troppe richieste": 3,
   "vietato 403": 6,
-  "pagina sparita 404": 11
+  "pagina sparita 404": 9
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
