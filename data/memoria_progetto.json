@@ -5609,159 +5609,119 @@
 "rosso": 133
 }
 }
+},
+{
+"data": "2026-12-29",
+"scuole": 7780,
+"verdi": 6512,
+"arancioni": 75,
+"rossi": 1193,
+"percentuale_verdi": 83.7,
+"per_regione": {
+"Abruzzo": {
+"verde": 194,
+"arancione": 0,
+"rosso": 16
+},
+"Basilicata": {
+"verde": 85,
+"arancione": 1,
+"rosso": 8
+},
+"Calabria": {
+"verde": 254,
+"arancione": 2,
+"rosso": 63
+},
+"Campania": {
+"verde": 806,
+"arancione": 8,
+"rosso": 57
+},
+"Emilia-Romagna": {
+"verde": 314,
+"arancione": 1,
+"rosso": 157
+},
+"Friuli Venezia Giulia": {
+"verde": 116,
+"arancione": 0,
+"rosso": 46
+},
+"Lazio": {
+"verde": 646,
+"arancione": 1,
+"rosso": 67
+},
+"Liguria": {
+"verde": 158,
+"arancione": 2,
+"rosso": 18
+},
+"Lombardia": {
+"verde": 877,
+"arancione": 36,
+"rosso": 217
+},
+"Marche": {
+"verde": 98,
+"arancione": 0,
+"rosso": 77
+},
+"Molise": {
+"verde": 58,
+"arancione": 0,
+"rosso": 2
+},
+"Piemonte": {
+"verde": 472,
+"arancione": 9,
+"rosso": 47
+},
+"Puglia": {
+"verde": 526,
+"arancione": 6,
+"rosso": 53
+},
+"Sardegna": {
+"verde": 216,
+"arancione": 1,
+"rosso": 24
+},
+"Sicilia": {
+"verde": 665,
+"arancione": 3,
+"rosso": 65
+},
+"Toscana": {
+"verde": 401,
+"arancione": 1,
+"rosso": 69
+},
+"Trentino-Alto Adige": {
+"verde": 73,
+"arancione": 1,
+"rosso": 3
+},
+"Umbria": {
+"verde": 81,
+"arancione": 3,
+"rosso": 67
+},
+"Valle d'Aosta": {
+"verde": 26,
+"arancione": 0,
+"rosso": 5
+},
+"Veneto": {
+"verde": 446,
+"arancione": 0,
+"rosso": 132
+}
+}
 }
 ],
 "lezioni": [
-{
-"data": "2026-11-18",
-"tipo": "peggiorate",
-"scuole": 13,
-"esempi": [
-{
-"codice": "PGPS02000N",
-"nome": "LICEO \"G. MARCONI\"",
-"ora": "arancione",
-"motivo": "errore recente (ReadTimeout): si riprova ogni giorno"
-},
-{
-"codice": "TVIC87300D",
-"nome": "IC TREVISO 4 \"STEFANINI\"",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "PCIC814001",
-"nome": "IC CARPANETO",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-},
-{
-"codice": "ROIC80000E",
-"nome": "IC DI CASTELMASSA",
-"ora": "rosso",
-"motivo": "sito non ancora pubblicato (segnaposto «A breve on line»)"
-},
-{
-"codice": "ROIC803002",
-"nome": "IC DI OCCHIOBELLO",
-"ora": "rosso",
-"motivo": "sito non ancora pubblicato (segnaposto «A breve on line»)"
-},
-{
-"codice": "TVIC838006",
-"nome": "IC SPRESIANO",
-"ora": "rosso",
-"motivo": "sito non ancora pubblicato (segnaposto «A breve on line»)"
-},
-{
-"codice": "TVIC833003",
-"nome": "IC PONZANO VENETO",
-"ora": "rosso",
-"motivo": "sito non ancora pubblicato (segnaposto «A breve on line»)"
-},
-{
-"codice": "CAIS017006",
-"nome": "I.I.S. \"G. BROTZU\" QUARTU S.E.",
-"ora": "arancione",
-"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
-}
-]
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "dominio inesistente",
-"scuole": 320
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "irraggiungibile da 12 giorni",
-"scuole": 237
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "il robots.txt del sito non consente il bot",
-"scuole": 206
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "nessun sito indicato nell'anagrafica del Ministero",
-"scuole": 108
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "errore recente",
-"scuole": 53
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "irraggiungibile da 11 giorni",
-"scuole": 24
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "server condiviso che limita le richieste: lettura lenta in corso",
-"scuole": 3
-},
-{
-"data": "2026-11-19",
-"tipo": "causa",
-"causa": "irraggiungibile da 8 giorni",
-"scuole": 2
-},
-{
-"data": "2026-11-19",
-"tipo": "recuperate",
-"scuole": 227,
-"esempi": [
-{
-"codice": "PATD09000P",
-"nome": "CARLO ALBERTO DALLA CHIESA",
-"prima": "rosso"
-},
-{
-"codice": "TPIC82600D",
-"nome": "I.C. \"GIUSEPPE MONTALTO\"",
-"prima": "arancione"
-},
-{
-"codice": "MEIC876009",
-"nome": "I.C. DI TORREGROTTA",
-"prima": "arancione"
-},
-{
-"codice": "TRIC82000Q",
-"nome": "I.C. NARNI SCALO",
-"prima": "arancione"
-},
-{
-"codice": "TRIC81700X",
-"nome": "I.C. ALLERONA \"M.CAPPELLETTI\"",
-"prima": "arancione"
-},
-{
-"codice": "RMIC8GG001",
-"nome": "IC PARCO DEGLI ACQUEDOTTI",
-"prima": "arancione"
-},
-{
-"codice": "PGIC86400T",
-"nome": "I.C. PERUGIA 7",
-"prima": "arancione"
-},
-{
-"codice": "TREE00500Q",
-"nome": "D.D. TERNI A. MORO",
-"prima": "arancione"
-}
-]
-},
 {
 "data": "2026-11-19",
 "tipo": "peggiorate",
@@ -11364,6 +11324,156 @@
 "nome": "IST. COMPR. DI BIENNO",
 "ora": "arancione",
 "motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+}
+]
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "irraggiungibile da 8 giorni",
+"scuole": 364
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "dominio inesistente",
+"scuole": 303
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "sito non ancora pubblicato",
+"scuole": 185
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "nessun sito indicato nell'anagrafica del Ministero",
+"scuole": 108
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "irraggiungibile da 9 giorni",
+"scuole": 101
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "irraggiungibile da 30 giorni",
+"scuole": 90
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "errore recente",
+"scuole": 74
+},
+{
+"data": "2026-12-29",
+"tipo": "causa",
+"causa": "irraggiungibile da 7 giorni",
+"scuole": 26
+},
+{
+"data": "2026-12-29",
+"tipo": "recuperate",
+"scuole": 33,
+"esempi": [
+{
+"codice": "CTIS03800X",
+"nome": "I.I.S. FERMI EREDIA",
+"prima": "arancione"
+},
+{
+"codice": "CTIC8BA00A",
+"nome": "I.C. GIOVANNI PAOLO II",
+"prima": "arancione"
+},
+{
+"codice": "CTIC83400C",
+"nome": "IC FEDERICO II DI SVEVIA",
+"prima": "arancione"
+},
+{
+"codice": "TVPS01000X",
+"nome": "LICEO DA VINCI",
+"prima": "rosso"
+},
+{
+"codice": "RNPS02000L",
+"nome": "LICEO \"A. EINSTEIN\"",
+"prima": "arancione"
+},
+{
+"codice": "BSIC81900A",
+"nome": "IC F.TONOLINI BRENO",
+"prima": "arancione"
+},
+{
+"codice": "MIIC8A6001",
+"nome": "I.C. ALDA FAIP0'",
+"prima": "rosso"
+},
+{
+"codice": "BSIC87100B",
+"nome": "L.EINAUDI - SALE MARASINO",
+"prima": "arancione"
+}
+]
+},
+{
+"data": "2026-12-29",
+"tipo": "peggiorate",
+"scuole": 57,
+"esempi": [
+{
+"codice": "CTIC886005",
+"nome": "IC V.BRANCATI - CATANIA",
+"ora": "arancione",
+"motivo": "errore recente (SSLError): si riprova ogni giorno"
+},
+{
+"codice": "PGMM23500L",
+"nome": "CPIA 1 PERUGIA",
+"ora": "arancione",
+"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+},
+{
+"codice": "PGIC85900A",
+"nome": "I.C. PERUGIA 11",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 403): si riprova ogni giorno"
+},
+{
+"codice": "BOIC82200G",
+"nome": "I.C. DI CASTEL MAGGIORE",
+"ora": "arancione",
+"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+},
+{
+"codice": "MBIC88300L",
+"nome": "IC A.CASATI/MUGGIO'",
+"ora": "arancione",
+"motivo": "errore recente (ConnectTimeout): si riprova ogni giorno"
+},
+{
+"codice": "MIIC8FQ00N",
+"nome": "IC CARLO FONTANA",
+"ora": "arancione",
+"motivo": "errore recente (HTTP 202): si riprova ogni giorno"
+},
+{
+"codice": "MNIC82700X",
+"nome": "I.C. CASTELLUCCHIO",
+"ora": "arancione",
+"motivo": "errore recente (ConnectionError): si riprova ogni giorno"
+},
+{
+"codice": "ALIC81800Q",
+"nome": "FELIZZANO \"G. PASCOLI\"",
+"ora": "arancione",
+"motivo": "server condiviso che limita le richieste: lettura lenta in c"
 }
 ]
 }
