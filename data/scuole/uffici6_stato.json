@@ -6,20 +6,6 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://como.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Como",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Perugia",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "https://brescia.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
@@ -34,17 +20,33 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://rn.istruzioneer.gov.it/category/personale-docente/interpelli_docenti/": {
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Rimini",
+"provincia": "Perugia",
 "avvisi": 0,
 "errore": "HTTP 404"
+},
+"https://como.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Como",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://sr.usr.sicilia.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Siracusa",
+"avvisi": 0,
+"errore": null
+},
+"https://belluno.istruzioneveneto.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/interpelli/avvisi-finalizzati-al-reclutamento"
+],
+"provincia": "Belluno",
 "avvisi": 0,
 "errore": null
 },
@@ -62,24 +64,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pc.istruzioneer.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://nuvola.madisoft.it/interpelli/PCIC81600L/docenti/68dd6106-fd7c-474d-9ac7-b6ee75ae703b/candidatura"
-],
-"provincia": "Piacenza",
-"avvisi": 0,
-"errore": null
-},
-"https://belluno.istruzioneveneto.gov.it/": {
-"grezzi": 1,
-"scartati": [
-"https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/interpelli/avvisi-finalizzati-al-reclutamento"
-],
-"provincia": "Belluno",
-"avvisi": 0,
-"errore": null
-},
 "https://www.csanuoro.it/wp2019/interpelli-as-2024-2025": {
 "grezzi": 0,
 "scartati": [],
@@ -87,18 +71,37 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://fc.istruzioneer.gov.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Forlì-Cesena",
-"avvisi": 1,
-"errore": null
-},
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Crotone",
 "avvisi": 0,
+"errore": null
+},
+"https://me.usr.sicilia.it/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "Messina",
+"avvisi": 6,
+"errore": null
+},
+"https://verona.istruzioneveneto.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": null
+},
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
+"grezzi": 34,
+"scartati": [
+"https://twitter.com/home?status=Interpello Nazionale – Istituto Comprensivo “Don Milani-Leopardi” di Potenza (",
+"https://www.facebook.com/sharer/sharer.php?u=https://ag.usr.sicilia.ithttps://ag.usr.sicilia.it/interpello-naz",
+"https://www.linkedin.com/sharing/share-offsite/?url=https://ag.usr.sicilia.ithttps://ag.usr.sicilia.it/interpe",
+"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/"
+],
+"provincia": "Agrigento",
+"avvisi": 5,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/": {
@@ -136,41 +139,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://ra.istruzioneer.gov.it/": {
-"grezzi": 2,
-"scartati": [
-"https://www.icfaenzasanrocco.edu.it/albo-online"
-],
-"provincia": "Ravenna",
-"avvisi": 1,
-"errore": null
-},
-"https://me.usr.sicilia.it/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Messina",
-"avvisi": 6,
-"errore": null
-},
-"https://verona.istruzioneveneto.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": null
-},
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/": {
-"grezzi": 34,
-"scartati": [
-"https://twitter.com/home?status=Interpello Nazionale – Istituto Comprensivo “Don Milani-Leopardi” di Potenza (",
-"https://www.facebook.com/sharer/sharer.php?u=https://ag.usr.sicilia.ithttps://ag.usr.sicilia.it/interpello-naz",
-"https://www.linkedin.com/sharing/share-offsite/?url=https://ag.usr.sicilia.ithttps://ag.usr.sicilia.it/interpe",
-"https://ag.usr.sicilia.it/category/personale-scuola/personale-docente/interpelli/"
-],
-"provincia": "Agrigento",
-"avvisi": 5,
-"errore": null
-},
 "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli": {
 "grezzi": 14,
 "scartati": [
@@ -181,13 +149,6 @@
 ],
 "provincia": "Arezzo",
 "avvisi": 2,
-"errore": null
-},
-"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Chieti",
-"avvisi": 0,
 "errore": null
 },
 "https://www.istruzioneatprc.it/category/recl/int/": {
@@ -202,12 +163,47 @@
 "avvisi": 1,
 "errore": null
 },
-"https://www.uat-caserta.it/": {
+"https://fc.istruzioneer.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Caserta",
+"provincia": "Forlì-Cesena",
+"avvisi": 0,
+"errore": "ReadTimeout"
+},
+"https://pc.istruzioneer.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Piacenza",
+"avvisi": 0,
+"errore": "ReadTimeout"
+},
+"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Chieti",
 "avvisi": 0,
 "errore": null
+},
+"https://rn.istruzioneer.gov.it/category/personale-docente/interpelli_docenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rimini",
+"avvisi": 0,
+"errore": "ReadTimeout"
+},
+"https://ra.istruzioneer.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Ravenna",
+"avvisi": 0,
+"errore": "ReadTimeout"
+},
+"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Udine",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.usppesarourbino.it/": {
 "grezzi": 0,
@@ -217,10 +213,10 @@
 "errore": null
 },
 "https://www.ust.fi.it/feed/": {
-"grezzi": 2,
+"grezzi": 4,
 "scartati": [],
 "provincia": "Firenze",
-"avvisi": 2,
+"avvisi": 4,
 "errore": null
 },
 "https://www.usr.sicilia.it/": {
@@ -234,12 +230,12 @@
 "avvisi": 5,
 "errore": null
 },
-"https://usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-udine/": {
+"https://www.uat-caserta.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Udine",
+"provincia": "Caserta",
 "avvisi": 0,
-"errore": "ConnectTimeout"
+"errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
 "grezzi": 33,
@@ -253,13 +249,6 @@
 "avvisi": 24,
 "errore": null
 },
-"https://www.usp-rieti.it/interpelli/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 6,
-"errore": null
-},
 "https://www.istruzionelaspezia.gov.it/pagine/interpelli-1": {
 "grezzi": 22,
 "scartati": [
@@ -270,6 +259,13 @@
 ],
 "provincia": "La Spezia",
 "avvisi": 0,
+"errore": null
+},
+"https://www.usp-rieti.it/interpelli/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 6,
 "errore": null
 },
 "https://www.uspbari.it/": {
@@ -296,18 +292,18 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.mim.gov.it/web/como/interpelli-ricerca-supplenti/": {
-"grezzi": 42,
-"scartati": [],
-"provincia": "Como",
-"avvisi": 42,
-"errore": null
-},
 "https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bergamo",
 "avvisi": 0,
+"errore": null
+},
+"https://www.mim.gov.it/web/como/interpelli-ricerca-supplenti/": {
+"grezzi": 44,
+"scartati": [],
+"provincia": "Como",
+"avvisi": 44,
 "errore": null
 },
 "https://www.mim.gov.it/web/varese/interpelli-ricerca-supplenti": {
