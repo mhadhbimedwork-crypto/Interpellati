@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-29T14:41:47+01:00",
+ "aggiornato": "2026-12-29T15:22:45+01:00",
  "stato": "attenzione",
  "canarini": [
   {
    "nome": "scuolainterpelli.it (aggregatore nazionale)",
    "min": 10,
    "url": "https://www.scuolainterpelli.it/interpelli-scuola-29-dicembre-2026/",
-   "trovati": 42,
+   "trovati": 75,
    "esito": "ok"
   },
   {
@@ -28,8 +28,8 @@
    "min": 1,
    "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/",
    "trovati": 0,
-   "esito": "bloccato",
-   "motivo": "ConnectionError"
+   "esito": "pagina non aggiornata dall'ufficio",
+   "motivo": "ultimo aggiornamento dichiarato 2026-10-06: l'ufficio pubblica altrove"
   },
   {
    "nome": "UST Firenze",
@@ -55,10 +55,10 @@
  ],
  "allarmi": [
   {
-   "gravita": "attenzione",
-   "tipo": "canarino: bloccato",
+   "gravita": "info",
+   "tipo": "canarino: pagina non aggiornata dall'ufficio",
    "fonte": "UST Venezia (tabella con link Spaggiari)",
-   "motivo": "ConnectionError",
+   "motivo": "ultimo aggiornamento dichiarato 2026-10-06: l'ufficio pubblica altrove",
    "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/"
   },
   {
@@ -357,6 +357,12 @@
    "url": "https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/",
    "provincia": "Pescara",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "siti scuole in calo",
+   "area": "prioritaB_report",
+   "motivo": "letti 68.0% (prima fino a 74.1%)"
   }
  ],
  "blocchi_uffici_oggi": {
