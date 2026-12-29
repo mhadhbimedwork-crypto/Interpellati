@@ -1,17 +1,17 @@
-# Scansione profonda B015/B017 — 2026-12-28 15:33
+# Scansione profonda B015/B017 — 2026-12-29 14:48
 
-Periodo: dal 2026-10-29 a oggi.
+Periodo: dal 2026-10-30 a oggi.
 
-- USR: 12/40 siti letti, 4589 pagine, 173 documenti aperti
-- UST: 173/562 siti letti, 109123 pagine, 6237 documenti aperti
-- scuola: 570/616 siti letti, 69451 pagine, 1402 documenti aperti
-- esterno: 2/3 siti letti, 1122 pagine, 70 documenti aperti
+- USR: 11/40 siti letti, 4494 pagine, 173 documenti aperti
+- UST: 155/558 siti letti, 90873 pagine, 5315 documenti aperti
+- esterno: 2/3 siti letti, 1022 pagine, 79 documenti aperti
+- scuola: 558/616 siti letti, 67778 pagine, 1364 documenti aperti
 
-Avvisi B015/B017 trovati: 65 (veri interpelli: 21, ancora aperti: 21). Importati nell'app: 3.
+Avvisi B015/B017 trovati: 58 (veri interpelli: 21, ancora aperti: 21). Importati nell'app: 3.
 
 ## Campania
 
-- **B017** · 2026-12-28 · CE · NOTIZIE · scad. ? · interno/non interpello · fonte: Ufficio scolastico Caserta (home) · https://www.uat-caserta.it/notizie/
+- **B017** · 2026-12-29 · CE · NOTIZIE · scad. ? · interno/non interpello · fonte: Ufficio scolastico Caserta (home) · https://www.uat-caserta.it/notizie/
 - **B017** · 2026-11-02 · CE · DECRETI DI ESCLUSIONE CLASSE DI CONCORSO A018 E B017 · scad. ? · interno/non interpello · fonte: Ufficio scolastico Caserta (home) · https://www.uat-caserta.it/2026/11/02/decreti-di-escusione-classe-di-concorso-a018-e-b017/
 
 ## Emilia-Romagna
@@ -39,9 +39,6 @@ Avvisi B015/B017 trovati: 65 (veri interpelli: 21, ancora aperti: 21). Importati
 - **B015/B017** · 2026-11-05 ·  · B017- LABORATORI DI SCIENZE E TECNOLOGIE MECCANICHE · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/b017--laboratori-di-scienze-e-tecnologie-meccaniche
 - **B015/B017** · 2026-11-05 ·  · GRADUATORIA DI MERITO – B015 – 499/2020 · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/graduatoria-di-merito--b015--4992020
 - **B015/B017** · 2026-11-05 ·  · DECRETO DI ASSEGNAZIONE SEDE B015 – COMMA 9 BIS · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/decreto-di-assegnazione-sede-b015--comma-9-bis
-- **B015/B017** · 2026-11-05 ·  · B016 6 posti · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/b016--laboratori-di-scienze-e-tecnologie-informatiche---dd-28652026
-- **B015/B017** · 2026-11-05 ·  · B021 2 posti · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/b021--laboratori-di-servizi-enogastronomici-settore-sala-e-vendita---dd-28652026
-- **B015/B017** · 2026-11-05 ·  · B025 1 posto · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/b025--laboratori-di-scienze-e-tecnologie-delle-costruzioni-navali---dd-28652026
 - **B015/B017** · 2026-11-05 ·  · Organico · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/organico
 - **B015/B017** · 2026-11-05 ·  · Studenti e famiglie · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/studenti-e-famiglie
 - **B015/B017** · 2026-11-05 ·  · Dirigenti Scolastici · scad. ? · interno/non interpello · fonte: USR Liguria · https://www.istruzioneliguria.gov.it/pagine/dirigenti-scolastici
@@ -85,11 +82,7 @@ Avvisi B015/B017 trovati: 65 (veri interpelli: 21, ancora aperti: 21). Importati
 
 ## Veneto
 
-- **B017** · 2026-12-18 · VI · Reclutamento · scad. ? · interno/non interpello · fonte: Ufficio scolastico Vicenza (home) · https://vicenza.istruzioneveneto.gov.it/
-- **B017** · 2026-12-16 · VR · Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente, ai sen · scad. ? · interno/non interpello · fonte: Ufficio scolastico Verona · https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/bollettino-del-16.12.2026.pdf
-- **B015/B017** · 2026-12-16 · VR · sezione · scad. ? · interno/non interpello · fonte: Ufficio scolastico Verona · https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/
 - **B015** · 2026-12-10 · VE ·  · scad. ? · aperto · fonte: LEONARDO DA VINCI · https://www.isisleonardodavinci.edu.it/pagine/interpello
-- **B015** · 2026-12-01 · VI · Docenti – posti disponibili per nomine 1 Dic 2026 AVVISO XIV turno supplenze personale docente. Quadro general · scad. ? · interno/non interpello · fonte: Ufficio scolastico Vicenza (home) · https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/12/ReportDettDispScuola_turno_14.pdf
 - **B015** · 2026-11-27 · VE · B015 – Interpello VEIS004007 – IS L.Luzzatti Loc. Gazzera di VENEZIA – B015 – LABORATORI DI SCIENZE E TECNOLOG · scad. ? · aperto · fonte: scuolainterpelli.it · https://www.scuolainterpelli.it/interpelli-scuola-27-novembre-2026/
 - **B017** · 2026-11-18 · VE · B017 – Interpello VEIS004007 – IS L.Luzzatti Loc. Gazzera di VENEZIA – B017 – LABORATORI DI SCIENZE E TECNOLOG · scad. ? · aperto · fonte: scuolainterpelli.it · https://www.scuolainterpelli.it/interpelli-scuola-18-novembre-2026/
 - **B017** · 2026-11-17 · RO · 17 novembre 2026 B017 – Interpello Cdc B017 Laboratori di scienze e tecnologie meccaniche – Istituto Omnicompr · scad. ? · aperto · fonte: scuolainterpelli.it · https://www.scuolainterpelli.it/interpelli-scuola-17-novembre-2026/
@@ -97,11 +90,11 @@ Avvisi B015/B017 trovati: 65 (veri interpelli: 21, ancora aperti: 21). Importati
 
 ## USR regionali
 
-- USR Molise: letto · avvisi 0 · https://www.istruzionemolise.it/
-- USR Campania (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-campania
+- USR Veneto: NON letto (ConnectionError) · avvisi 0 · https://istruzioneveneto.gov.it/
 - USR Sardegna: NON letto (SSLError) · avvisi 0 · https://www.sardegna.istruzione.it/
+- USR Molise: letto · avvisi 0 · https://www.istruzionemolise.it/
 - USR Piemonte (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-piemonte
-- USR Veneto: letto · avvisi 0 · https://istruzioneveneto.gov.it/
+- USR Campania (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-campania
 - USR Lombardia: NON letto (ConnectionError) · avvisi 0 · https://usr.istruzione.lombardia.gov.it/
 - USR Piemonte: NON letto (robots.txt o non raggiungibile) · avvisi 0 · https://www.istruzionepiemonte.it/
 - USR Puglia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-puglia
@@ -113,27 +106,27 @@ Avvisi B015/B017 trovati: 65 (veri interpelli: 21, ancora aperti: 21). Importati
 - USR Friuli Venezia Giulia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-friuli-venezia-giulia
 - USR Sardegna (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/usr-sardegna
 - USR Abruzzo: NON letto (ConnectionError) · avvisi 0 · https://www.usr.abruzzo.it/
-- USR Sicilia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-sicilia
-- USR Marche: NON letto (SSLError) · avvisi 0 · https://www.marche.istruzione.it/
 - USR Lazio (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-lazio
+- USR Marche: NON letto (SSLError) · avvisi 0 · https://www.marche.istruzione.it/
+- USR Sicilia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-sicilia
 - USR Calabria: letto · avvisi 0 · https://www.istruzione.calabria.it/
-- USR Toscana (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-toscana
 - USR Liguria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-liguria
+- USR Toscana (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-toscana
 - USR Sicilia: letto · avvisi 2 · https://www.usr.sicilia.it/
 - USR Umbria: letto · avvisi 0 · https://www.istruzione.umbria.it/
 - USR Marche – interpelli nazionali (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/miur-usr-marche/interpelli-nazionali
 - USR Basilicata: NON letto (ConnectionError) · avvisi 0 · https://www.istruzionebasilicata.it/
-- USR Sicilia – interpelli nazionali: NON letto (HTTP 404) · avvisi 0 · https://www.usr.sicilia.it/index.php/category/interpelli-nazionali/
 - USR Abruzzo (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-abruzzo
+- USR Sicilia – interpelli nazionali: NON letto (HTTP 404) · avvisi 0 · https://www.usr.sicilia.it/index.php/category/interpelli-nazionali/
 - USR Umbria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-umbria
 - USR Lombardia (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/usr-lombardia
-- USR Marche (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-marche
 - USR Basilicata (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-basilicata
 - USR Veneto (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-veneto
+- USR Marche (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-marche
 - USR Emilia-Romagna: letto · avvisi 0 · https://www.istruzioneer.gov.it/
 - USR Friuli Venezia Giulia: NON letto (ConnectTimeout) · avvisi 0 · https://www.usrfvg.gov.it/
 - USR Calabria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-calabria
 - USR Molise (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-molise
 - USR Lazio: letto · avvisi 0 · https://www.usrlazio.it/
 - USR Puglia: letto · avvisi 0 · https://www.pugliausr.gov.it/
-- USR Liguria: letto · avvisi 37 · https://www.istruzioneliguria.gov.it/
+- USR Liguria: letto · avvisi 33 · https://www.istruzioneliguria.gov.it/

@@ -1,45 +1,38 @@
 {
- "aggiornato": "2026-12-28T15:33:41+01:00",
- "dal": "2026-10-29",
+ "aggiornato": "2026-12-29T14:48:23+01:00",
+ "dal": "2026-10-30",
  "tipi": {
   "USR": {
    "siti": 40,
-   "letti": 12,
-   "pagine": 4589,
+   "letti": 11,
+   "pagine": 4494,
    "documenti": 173
   },
   "UST": {
-   "siti": 562,
-   "letti": 173,
-   "pagine": 109123,
-   "documenti": 6237
-  },
-  "scuola": {
-   "siti": 616,
-   "letti": 570,
-   "pagine": 69451,
-   "documenti": 1402
+   "siti": 558,
+   "letti": 155,
+   "pagine": 90873,
+   "documenti": 5315
   },
   "esterno": {
    "siti": 3,
    "letti": 2,
-   "pagine": 1122,
-   "documenti": 70
+   "pagine": 1022,
+   "documenti": 79
+  },
+  "scuola": {
+   "siti": 616,
+   "letti": 558,
+   "pagine": 67778,
+   "documenti": 1364
   }
  },
  "usr": [
   {
-   "nome": "USR Molise",
-   "url": "https://www.istruzionemolise.it/",
-   "ok": true,
-   "errore": null,
-   "avvisi": 0
-  },
-  {
-   "nome": "USR Campania (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-campania",
+   "nome": "USR Veneto",
+   "url": "https://istruzioneveneto.gov.it/",
    "ok": false,
-   "errore": "HTTP 404",
+   "errore": "ConnectionError",
    "avvisi": 0
   },
   {
@@ -50,6 +43,13 @@
    "avvisi": 0
   },
   {
+   "nome": "USR Molise",
+   "url": "https://www.istruzionemolise.it/",
+   "ok": true,
+   "errore": null,
+   "avvisi": 0
+  },
+  {
    "nome": "USR Piemonte (MIM)",
    "url": "https://www.mim.gov.it/web/usr-piemonte",
    "ok": false,
@@ -57,10 +57,10 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Veneto",
-   "url": "https://istruzioneveneto.gov.it/",
-   "ok": true,
-   "errore": null,
+   "nome": "USR Campania (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-campania",
+   "ok": false,
+   "errore": "HTTP 404",
    "avvisi": 0
   },
   {
@@ -141,8 +141,8 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Sicilia (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-sicilia",
+   "nome": "USR Lazio (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-lazio",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -155,8 +155,8 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Lazio (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-lazio",
+   "nome": "USR Sicilia (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-sicilia",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -169,15 +169,15 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Toscana (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-toscana",
+   "nome": "USR Liguria (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-liguria",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
   },
   {
-   "nome": "USR Liguria (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-liguria",
+   "nome": "USR Toscana (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-toscana",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -211,15 +211,15 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Sicilia – interpelli nazionali",
-   "url": "https://www.usr.sicilia.it/index.php/category/interpelli-nazionali/",
+   "nome": "USR Abruzzo (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-abruzzo",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
   },
   {
-   "nome": "USR Abruzzo (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-abruzzo",
+   "nome": "USR Sicilia – interpelli nazionali",
+   "url": "https://www.usr.sicilia.it/index.php/category/interpelli-nazionali/",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -239,13 +239,6 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Marche (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-marche",
-   "ok": false,
-   "errore": "HTTP 404",
-   "avvisi": 0
-  },
-  {
    "nome": "USR Basilicata (MIM)",
    "url": "https://www.mim.gov.it/web/usr-basilicata",
    "ok": false,
@@ -255,6 +248,13 @@
   {
    "nome": "USR Veneto (MIM)",
    "url": "https://www.mim.gov.it/web/usr-veneto",
+   "ok": false,
+   "errore": "HTTP 404",
+   "avvisi": 0
+  },
+  {
+   "nome": "USR Marche (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-marche",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -306,10 +306,30 @@
    "url": "https://www.istruzioneliguria.gov.it/",
    "ok": true,
    "errore": null,
-   "avvisi": 37
+   "avvisi": 33
   }
  ],
  "avvisi": [
+  {
+   "classi": [
+    "B017"
+   ],
+   "scuola": "NOTIZIE",
+   "link": "https://www.uat-caserta.it/notizie/",
+   "pagina": "https://www.uat-caserta.it/personale-docente-ed-educativo/graduatorie-provinciali-per-le-supplenze/",
+   "pubblicato": "2026-12-29",
+   "evidenza": "TIFICA E REVOCA INCARICO 2 Novembre 2026 Docenti RETTIFICA PUNTEGGIO TITOLI DI SERVIZIO 2 Novembre 2026 Docenti DECRETI DI ESCLUSIONE CLASSE DI CONCORSO A018 E B017 2 Novembre 2026 Consulta Prov. Studenti Convocazione della prima Assemblea Plenaria della Consulta Provinciale degli Studenti di Caserta 1 2 3 … 34 Pagina successiva Categorie Seleziona Categoria |News| Comunicazion",
+   "interno": false,
+   "nonInterpello": true,
+   "dataDa": "testo dell'avviso",
+   "fonte": "Ufficio scolastico Caserta (home)",
+   "tipoFonte": "UST",
+   "provincia": "CE",
+   "regione": "Campania",
+   "ancheDa": [
+    "Ufficio scolastico Caserta"
+   ]
+  },
   {
    "classi": [
     "B017"
@@ -355,26 +375,6 @@
   },
   {
    "classi": [
-    "B017"
-   ],
-   "scuola": "NOTIZIE",
-   "link": "https://www.uat-caserta.it/notizie/",
-   "pagina": "https://www.uat-caserta.it/personale-docente-ed-educativo/graduatorie-provinciali-per-le-supplenze/",
-   "pubblicato": "2026-12-28",
-   "evidenza": "TIFICA E REVOCA INCARICO 2 Novembre 2026 Docenti RETTIFICA PUNTEGGIO TITOLI DI SERVIZIO 2 Novembre 2026 Docenti DECRETI DI ESCLUSIONE CLASSE DI CONCORSO A018 E B017 2 Novembre 2026 Consulta Prov. Studenti Convocazione della prima Assemblea Plenaria della Consulta Provinciale degli Studenti di Caserta 30 Ottobre 2026 Docenti Disponibilità residue e non assegnate per contratti a ",
-   "interno": false,
-   "nonInterpello": true,
-   "dataDa": "testo dell'avviso",
-   "fonte": "Ufficio scolastico Caserta (home)",
-   "tipoFonte": "UST",
-   "provincia": "CE",
-   "regione": "Campania",
-   "ancheDa": [
-    "Ufficio scolastico Caserta"
-   ]
-  },
-  {
-   "classi": [
     "B015",
     "B017"
    ],
@@ -404,62 +404,6 @@
    "fonte": "USR Liguria",
    "tipoFonte": "USR",
    "regione": "Liguria"
-  },
-  {
-   "classi": [
-    "B017"
-   ],
-   "scuola": "Reclutamento",
-   "link": "https://vicenza.istruzioneveneto.gov.it/",
-   "pagina": "https://vicenza.istruzioneveneto.gov.it/",
-   "pubblicato": "2026-12-18",
-   "evidenza": "del Veneto strutture carcerarie Studenti UAT nel Territorio Ufficio Pensioni Varie Tutti i tag 012 150 ore 24 mesi A001 A001-A009-A022-A028-A030-A049-A060-AD25-B017 A002 A003 A005 A008 A012 A014 A018 A020 A020 – A026- A027 A020 – DD 499/2020 A022 A026 A026 – DD 499/2020 A027 – DD 499/2020 A028 A028 – DD 499/2020 A029 A030 A032 A033 A037 A040 A041 A041 – DD 499/2020 A042 A044 A0",
-   "interno": false,
-   "nonInterpello": true,
-   "dataDa": "testo dell'avviso",
-   "fonte": "Ufficio scolastico Vicenza (home)",
-   "tipoFonte": "UST",
-   "provincia": "VI",
-   "regione": "Veneto"
-  },
-  {
-   "classi": [
-    "B017"
-   ],
-   "scuola": "Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente, ai sensi dell’art. 2 comma 6 della O.M. nr. 27/2026",
-   "link": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026-2/",
-   "pagina": "https://verona.istruzioneveneto.gov.it/",
-   "pubblicato": "2026-12-16",
-   "allegato": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/bollettino-del-16.12.2026.pdf",
-   "evidenza": "ieno titolo** ** ** VRRI01000RGIOVANNI GIORGI FINO AL TERMINE DELLE ATTIVITA' DIDATTICHEINTERNASOSTEGNO****************VISALLI ANTONIO Automatica 14 16/12/2026 B017 - LABORATORI DI SCIENZE E TECNOLOGIE MECCANICHEGPS F2 20 60.5 N - Inclusione a pieno titolo** ** ** VRRI01000RGIOVANNI GIORGI ANNUALE INTERNANORMALE****************MAVRICI FEDERICO Automatica 2 16/12/2026 UFFICIO TE",
-   "interno": false,
-   "nonInterpello": true,
-   "fonte": "Ufficio scolastico Verona",
-   "tipoFonte": "UST",
-   "provincia": "VR",
-   "regione": "Veneto",
-   "ancheDa": [
-    "Ufficio scolastico Verona",
-    "Ufficio scolastico Verona",
-    "UST Verona"
-   ]
-  },
-  {
-   "classi": [
-    "B015",
-    "B017"
-   ],
-   "scuola": "sezione",
-   "link": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-23/",
-   "pubblicato": "2026-12-16",
-   "evidenza": "l 15.09.2022 di cancellazione dalle GPS e relative GI del personale docente scuola secondaria di II grado classi di concorso A041 – A046 – A047 – B003 – B012 – B015, su richiesta degli interessati Decreto prot. n. 2963 del 25.08.2022 – Personale docente escluso dalle GPS di cui all’O.M. n.112 del 06/05/2022 (art. 7, comma 8) Decreto prot. n. 2962 del 25.08.2022 – Personale doce",
-   "interno": false,
-   "nonInterpello": true,
-   "fonte": "Ufficio scolastico Verona",
-   "tipoFonte": "UST",
-   "provincia": "VR",
-   "regione": "Veneto"
   },
   {
    "classi": [
@@ -509,30 +453,7 @@
    "fonte": "UST Lodi (portale MIM)",
    "tipoFonte": "UST",
    "provincia": "LO",
-   "regione": "Lombardia",
-   "ancheDa": [
-    "Ufficio scolastico Lodi"
-   ]
-  },
-  {
-   "classi": [
-    "B015"
-   ],
-   "scuola": "Docenti – posti disponibili per nomine 1 Dic 2026 AVVISO XIV turno supplenze personale docente. Quadro generale delle disponibilità a.s. 2026/27 Si pubblica l’a",
-   "link": "https://vicenza.istruzioneveneto.gov.it/2026/12/01/avviso-xiv-turno-supplenze-personale-docente-quadro-generale-delle-disponibilita-a-s-2026-27/",
-   "pagina": "https://vicenza.istruzioneveneto.gov.it/category/docenti-posti-disponibili-per-nomine/",
-   "pubblicato": "2026-12-01",
-   "allegato": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/12/ReportDettDispScuola_turno_14.pdf",
-   "evidenza": "F010009 B014 - LABORATORI DI SCIENZE E TECNOLOGIE DELLE COSTRUZIONI - NORMALE0 0 0 0 0 0 10.0 0 0 0 0 01/12/2026 VIIS021008 I.S. \"ANDREA SCOTTON\" SS VIIS021008 B015 - LABORATORI DI SCIENZE E TECNOLOGIE ELETTRICHE ED ELETTRONICHE - NORMALE 1 0 0 0 0 0 0 0 0 0 0 01/12/2026",
-   "interno": false,
-   "nonInterpello": true,
-   "fonte": "Ufficio scolastico Vicenza (home)",
-   "tipoFonte": "UST",
-   "provincia": "VI",
-   "regione": "Veneto",
-   "ancheDa": [
-    "Ufficio scolastico Vicenza"
-   ]
+   "regione": "Lombardia"
   },
   {
    "classi": [
@@ -577,10 +498,7 @@
    "fonte": "UST Lodi (portale MIM)",
    "tipoFonte": "UST",
    "provincia": "LO",
-   "regione": "Lombardia",
-   "ancheDa": [
-    "Ufficio scolastico Lodi"
-   ]
+   "regione": "Lombardia"
   },
   {
    "classi": [
@@ -640,10 +558,7 @@
    "fonte": "UST Lecco",
    "tipoFonte": "UST",
    "provincia": "LC",
-   "regione": "Lombardia",
-   "ancheDa": [
-    "Ufficio scolastico Lecco"
-   ]
+   "regione": "Lombardia"
   },
   {
    "classi": [
@@ -736,10 +651,7 @@
    "fonte": "UST Lodi (portale MIM)",
    "tipoFonte": "UST",
    "provincia": "LO",
-   "regione": "Lombardia",
-   "ancheDa": [
-    "Ufficio scolastico Lodi"
-   ]
+   "regione": "Lombardia"
   },
   {
    "classi": [
@@ -952,57 +864,6 @@
    "pagina": "https://www.istruzioneliguria.gov.it/pagine/docenti",
    "pubblicato": "2026-11-05",
    "evidenza": "DECRETO DI ASSEGNAZIONE SEDE B015 – COMMA 9 BIS Home > Istruzione > Docenti/PED > Reclutamento docenti e PED > Reclutamento a.s. 2022-2023 > DECRETO DI ASSEGNAZIONE SEDE B015 – COMMA 9 BIS Menu di navigazione Istruzione Organico Decreto deroghe sostegno",
-   "interno": true,
-   "nonInterpello": true,
-   "dataDa": "testo dell'avviso",
-   "fonte": "USR Liguria",
-   "tipoFonte": "USR",
-   "regione": "Liguria"
-  },
-  {
-   "classi": [
-    "B015",
-    "B017"
-   ],
-   "scuola": "B016 6 posti",
-   "link": "https://www.istruzioneliguria.gov.it/pagine/b016--laboratori-di-scienze-e-tecnologie-informatiche---dd-28652026",
-   "pagina": "https://www.istruzioneliguria.gov.it/pagine/center-prospetto-classi-di-concorso---dd-28652026center",
-   "pubblicato": "2026-11-05",
-   "evidenza": "endita - DD 2865/2026 B017 – Laboratori di scienze e tecnologie meccaniche - DD 2865/2026 B016 – Laboratori di scienze e tecnologie informatiche - DD 2865/2026 B015 – Laboratori di scienze e tecnologie elettriche ed elettroniche - DD 2865/2026 B014 – Laboratori di scienze e tecnologie delle costruzioni - DD 2865/2026 B007 – Laboratorio di ottica - DD 2865/2026 B006 – Laboratori",
-   "interno": true,
-   "nonInterpello": true,
-   "dataDa": "testo dell'avviso",
-   "fonte": "USR Liguria",
-   "tipoFonte": "USR",
-   "regione": "Liguria"
-  },
-  {
-   "classi": [
-    "B015",
-    "B017"
-   ],
-   "scuola": "B021 2 posti",
-   "link": "https://www.istruzioneliguria.gov.it/pagine/b021--laboratori-di-servizi-enogastronomici-settore-sala-e-vendita---dd-28652026",
-   "pagina": "https://www.istruzioneliguria.gov.it/pagine/center-prospetto-classi-di-concorso---dd-28652026center",
-   "pubblicato": "2026-11-05",
-   "evidenza": "endita - DD 2865/2026 B017 – Laboratori di scienze e tecnologie meccaniche - DD 2865/2026 B016 – Laboratori di scienze e tecnologie informatiche - DD 2865/2026 B015 – Laboratori di scienze e tecnologie elettriche ed elettroniche - DD 2865/2026 B014 – Laboratori di scienze e tecnologie delle costruzioni - DD 2865/2026 B007 – Laboratorio di ottica - DD 2865/2026 B006 – Laboratori",
-   "interno": true,
-   "nonInterpello": true,
-   "dataDa": "testo dell'avviso",
-   "fonte": "USR Liguria",
-   "tipoFonte": "USR",
-   "regione": "Liguria"
-  },
-  {
-   "classi": [
-    "B015",
-    "B017"
-   ],
-   "scuola": "B025 1 posto",
-   "link": "https://www.istruzioneliguria.gov.it/pagine/b025--laboratori-di-scienze-e-tecnologie-delle-costruzioni-navali---dd-28652026",
-   "pagina": "https://www.istruzioneliguria.gov.it/pagine/center-prospetto-classi-di-concorso---dd-28652026center",
-   "pubblicato": "2026-11-05",
-   "evidenza": "endita - DD 2865/2026 B017 – Laboratori di scienze e tecnologie meccaniche - DD 2865/2026 B016 – Laboratori di scienze e tecnologie informatiche - DD 2865/2026 B015 – Laboratori di scienze e tecnologie elettriche ed elettroniche - DD 2865/2026 B014 – Laboratori di scienze e tecnologie delle costruzioni - DD 2865/2026 B007 – Laboratorio di ottica - DD 2865/2026 B006 – Laboratori",
    "interno": true,
    "nonInterpello": true,
    "dataDa": "testo dell'avviso",
@@ -1374,25 +1235,6 @@
    "classi": [
     "B017"
    ],
-   "scuola": "Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Meccaniche, 18 ore sede: 9H ITA Cremona/Crema e 9H IIS Sraffa",
-   "link": "https://www.mim.gov.it/web/cremona/-/interpello-per-selezione-di-personale-docente-classe-di-concorso-b017-lab-di-scienze-e-tecnologie-meccaniche-18-ore-sede-9h-ita-cremona-crema-e-9h-iis",
-   "pagina": "https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti",
-   "pubblicato": "2026-11-02",
-   "evidenza": "Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Meccaniche, 18 ore sede: 9H ITA Cremona/Crema e 9H IIS Sraffa Home Chi siamo Comunicazioni Scuole e reti Aree tematiche Sito storico Cerca Accesso Menu di navigazione sezione Comunicazioni I",
-   "interno": false,
-   "nonInterpello": false,
-   "fonte": "Ufficio scolastico Cremona",
-   "tipoFonte": "UST",
-   "provincia": "CR",
-   "regione": "Lombardia",
-   "ancheDa": [
-    "UST Cremona (portale MIM)"
-   ]
-  },
-  {
-   "classi": [
-    "B017"
-   ],
    "scuola": "DECRETI DI ESCLUSIONE CLASSE DI CONCORSO A018 E B017",
    "link": "https://www.uat-caserta.it/2026/11/02/decreti-di-escusione-classe-di-concorso-a018-e-b017/",
    "pagina": "https://www.uat-caserta.it/personale-docente-ed-educativo/graduatorie-provinciali-per-le-supplenze/",
@@ -1406,6 +1248,25 @@
    "regione": "Campania",
    "ancheDa": [
     "Ufficio scolastico Caserta"
+   ]
+  },
+  {
+   "classi": [
+    "B017"
+   ],
+   "scuola": "Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Meccaniche, 18 ore sede: 9H ITA Cremona/Crema e 9H IIS Sraffa",
+   "link": "https://www.mim.gov.it/web/cremona/-/interpello-per-selezione-di-personale-docente-classe-di-concorso-b017-lab-di-scienze-e-tecnologie-meccaniche-18-ore-sede-9h-ita-cremona-crema-e-9h-iis",
+   "pagina": "https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti",
+   "pubblicato": "2026-11-02",
+   "evidenza": "Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Meccaniche, 18 ore sede: 9H ITA Cremona/Crema e 9H IIS Sraffa Home Chi siamo Comunicazioni Scuole e reti Aree tematiche Sito storico Cerca Accesso Menu di navigazione sezione Comunicazioni I",
+   "interno": false,
+   "nonInterpello": false,
+   "fonte": "Ufficio scolastico Cremona",
+   "tipoFonte": "UST",
+   "provincia": "CR",
+   "regione": "Lombardia",
+   "ancheDa": [
+    "UST Cremona (portale MIM)"
    ]
   },
   {
