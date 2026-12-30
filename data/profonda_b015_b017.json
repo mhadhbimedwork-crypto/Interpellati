@@ -1,45 +1,38 @@
 {
- "aggiornato": "2026-12-29T14:48:23+01:00",
- "dal": "2026-10-30",
+ "aggiornato": "2026-12-30T14:07:06+01:00",
+ "dal": "2026-10-31",
  "tipi": {
   "USR": {
    "siti": 40,
-   "letti": 11,
-   "pagine": 4494,
-   "documenti": 173
+   "letti": 12,
+   "pagine": 4843,
+   "documenti": 179
   },
   "UST": {
-   "siti": 558,
-   "letti": 155,
-   "pagine": 90873,
-   "documenti": 5315
+   "siti": 554,
+   "letti": 164,
+   "pagine": 100800,
+   "documenti": 5894
+  },
+  "scuola": {
+   "siti": 616,
+   "letti": 572,
+   "pagine": 70817,
+   "documenti": 1400
   },
   "esterno": {
    "siti": 3,
    "letti": 2,
-   "pagine": 1022,
-   "documenti": 79
-  },
-  "scuola": {
-   "siti": 616,
-   "letti": 558,
-   "pagine": 67778,
-   "documenti": 1364
+   "pagine": 994,
+   "documenti": 77
   }
  },
  "usr": [
   {
-   "nome": "USR Veneto",
-   "url": "https://istruzioneveneto.gov.it/",
+   "nome": "USR Piemonte (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-piemonte",
    "ok": false,
-   "errore": "ConnectionError",
-   "avvisi": 0
-  },
-  {
-   "nome": "USR Sardegna",
-   "url": "https://www.sardegna.istruzione.it/",
-   "ok": false,
-   "errore": "SSLError",
+   "errore": "HTTP 404",
    "avvisi": 0
   },
   {
@@ -50,10 +43,10 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Piemonte (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-piemonte",
+   "nome": "USR Sardegna",
+   "url": "https://www.sardegna.istruzione.it/",
    "ok": false,
-   "errore": "HTTP 404",
+   "errore": "SSLError",
    "avvisi": 0
   },
   {
@@ -61,6 +54,13 @@
    "url": "https://www.mim.gov.it/web/usr-campania",
    "ok": false,
    "errore": "HTTP 404",
+   "avvisi": 0
+  },
+  {
+   "nome": "USR Veneto",
+   "url": "https://istruzioneveneto.gov.it/",
+   "ok": true,
+   "errore": null,
    "avvisi": 0
   },
   {
@@ -169,15 +169,15 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Liguria (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-liguria",
+   "nome": "USR Toscana (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-toscana",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
   },
   {
-   "nome": "USR Toscana (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-toscana",
+   "nome": "USR Liguria (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-liguria",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -190,15 +190,15 @@
    "avvisi": 2
   },
   {
-   "nome": "USR Umbria",
-   "url": "https://www.istruzione.umbria.it/",
+   "nome": "USR Marche – interpelli nazionali (MIM)",
+   "url": "https://www.mim.gov.it/web/miur-usr-marche/interpelli-nazionali",
    "ok": true,
    "errore": null,
    "avvisi": 0
   },
   {
-   "nome": "USR Marche – interpelli nazionali (MIM)",
-   "url": "https://www.mim.gov.it/web/miur-usr-marche/interpelli-nazionali",
+   "nome": "USR Umbria",
+   "url": "https://www.istruzione.umbria.it/",
    "ok": true,
    "errore": null,
    "avvisi": 0
@@ -211,8 +211,8 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Abruzzo (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-abruzzo",
+   "nome": "USR Umbria (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-umbria",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -225,8 +225,8 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Umbria (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-umbria",
+   "nome": "USR Abruzzo (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-abruzzo",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -239,6 +239,13 @@
    "avvisi": 0
   },
   {
+   "nome": "USR Marche (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-marche",
+   "ok": false,
+   "errore": "HTTP 404",
+   "avvisi": 0
+  },
+  {
    "nome": "USR Basilicata (MIM)",
    "url": "https://www.mim.gov.it/web/usr-basilicata",
    "ok": false,
@@ -248,13 +255,6 @@
   {
    "nome": "USR Veneto (MIM)",
    "url": "https://www.mim.gov.it/web/usr-veneto",
-   "ok": false,
-   "errore": "HTTP 404",
-   "avvisi": 0
-  },
-  {
-   "nome": "USR Marche (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-marche",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -274,15 +274,15 @@
    "avvisi": 0
   },
   {
-   "nome": "USR Calabria (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-calabria",
+   "nome": "USR Molise (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-molise",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
   },
   {
-   "nome": "USR Molise (MIM)",
-   "url": "https://www.mim.gov.it/web/usr-molise",
+   "nome": "USR Calabria (MIM)",
+   "url": "https://www.mim.gov.it/web/usr-calabria",
    "ok": false,
    "errore": "HTTP 404",
    "avvisi": 0
@@ -322,12 +322,12 @@
    "interno": false,
    "nonInterpello": true,
    "dataDa": "testo dell'avviso",
-   "fonte": "Ufficio scolastico Caserta (home)",
+   "fonte": "Ufficio scolastico Caserta",
    "tipoFonte": "UST",
    "provincia": "CE",
    "regione": "Campania",
    "ancheDa": [
-    "Ufficio scolastico Caserta"
+    "Ufficio scolastico Caserta (home)"
    ]
   },
   {
@@ -404,6 +404,45 @@
    "fonte": "USR Liguria",
    "tipoFonte": "USR",
    "regione": "Liguria"
+  },
+  {
+   "classi": [
+    "B017"
+   ],
+   "scuola": "Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente, ai sensi dell’art. 2 comma 6 della O.M. nr. 27/2026",
+   "link": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026-2/",
+   "pagina": "https://verona.istruzioneveneto.gov.it/",
+   "pubblicato": "2026-12-16",
+   "allegato": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/bollettino-del-16.12.2026.pdf",
+   "evidenza": "ieno titolo** ** ** VRRI01000RGIOVANNI GIORGI FINO AL TERMINE DELLE ATTIVITA' DIDATTICHEINTERNASOSTEGNO****************VISALLI ANTONIO Automatica 14 16/12/2026 B017 - LABORATORI DI SCIENZE E TECNOLOGIE MECCANICHEGPS F2 20 60.5 N - Inclusione a pieno titolo** ** ** VRRI01000RGIOVANNI GIORGI ANNUALE INTERNANORMALE****************MAVRICI FEDERICO Automatica 2 16/12/2026 UFFICIO TE",
+   "interno": false,
+   "nonInterpello": true,
+   "fonte": "Ufficio scolastico Verona",
+   "tipoFonte": "UST",
+   "provincia": "VR",
+   "regione": "Veneto",
+   "ancheDa": [
+    "Ufficio scolastico Verona",
+    "Ufficio scolastico Verona",
+    "UST Verona"
+   ]
+  },
+  {
+   "classi": [
+    "B015",
+    "B017"
+   ],
+   "scuola": "sezione",
+   "link": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-23/",
+   "pubblicato": "2026-12-16",
+   "evidenza": "l 15.09.2022 di cancellazione dalle GPS e relative GI del personale docente scuola secondaria di II grado classi di concorso A041 – A046 – A047 – B003 – B012 – B015, su richiesta degli interessati Decreto prot. n. 2963 del 25.08.2022 – Personale docente escluso dalle GPS di cui all’O.M. n.112 del 06/05/2022 (art. 7, comma 8) Decreto prot. n. 2962 del 25.08.2022 – Personale doce",
+   "interno": false,
+   "nonInterpello": true,
+   "fonte": "Ufficio scolastico Verona",
+   "tipoFonte": "UST",
+   "provincia": "VR",
+   "regione": "Veneto"
   },
   {
    "classi": [
@@ -555,10 +594,13 @@
    "evidenza": "Novembre 1899 Dicembre USR LOMBARDIA Lecco Home Comunicazioni Interpelli Ricerca Supplenti IIS \"F. Viganò\" - Merate IIS \"F. Viganò\" - Merate Classe di concorso B015 Venerdì, 20 novembre 2026 Interpello classe di concorso B015 - scadenza 23/11/2026 Categorie: Interpelli ricerca supplenti ,",
    "interno": false,
    "nonInterpello": false,
-   "fonte": "UST Lecco",
+   "fonte": "Ufficio scolastico Lecco",
    "tipoFonte": "UST",
    "provincia": "LC",
-   "regione": "Lombardia"
+   "regione": "Lombardia",
+   "ancheDa": [
+    "UST Lecco"
+   ]
   },
   {
    "classi": [
@@ -629,13 +671,10 @@
    "evidenza": "014 Gennaio USR LOMBARDIA Como Home Comunicazioni Interpelli Ricerca Supplenti Interpello - Magistri Cumacini Interpello - Magistri Cumacini CLASSE DI CONCORSO B017 - LABORATORI DI SCIENZE E TECNOLOGIE MECCANICHE Sabato, 14 novembre 2026 CLASSE DI CONCORSO B017 - LABORATORI DI SCIENZE E TECNOLOGIE MECCANICHE N. DI POSTI TIPO CATTEDRA: N.1 CATTEDRA 18 ORE - CONCORSO B017 - LABOR",
    "interno": false,
    "nonInterpello": false,
-   "fonte": "Ufficio scolastico Como",
+   "fonte": "UST Como (portale MIM)",
    "tipoFonte": "UST",
    "provincia": "CO",
-   "regione": "Lombardia",
-   "ancheDa": [
-    "UST Como (portale MIM)"
-   ]
+   "regione": "Lombardia"
   },
   {
    "classi": [
@@ -1242,12 +1281,12 @@
    "evidenza": "DECRETI DI ESCLUSIONE CLASSE DI CONCORSO A018 E B017 esclusione angelo mastrangelo [242 KB]",
    "interno": false,
    "nonInterpello": true,
-   "fonte": "Ufficio scolastico Caserta (home)",
+   "fonte": "Ufficio scolastico Caserta",
    "tipoFonte": "UST",
    "provincia": "CE",
    "regione": "Campania",
    "ancheDa": [
-    "Ufficio scolastico Caserta"
+    "Ufficio scolastico Caserta (home)"
    ]
   },
   {
@@ -1261,13 +1300,10 @@
    "evidenza": "Interpello per selezione di personale docente classe di concorso B017-Lab. di Scienze e Tecnologie Meccaniche, 18 ore sede: 9H ITA Cremona/Crema e 9H IIS Sraffa Home Chi siamo Comunicazioni Scuole e reti Aree tematiche Sito storico Cerca Accesso Menu di navigazione sezione Comunicazioni I",
    "interno": false,
    "nonInterpello": false,
-   "fonte": "Ufficio scolastico Cremona",
+   "fonte": "UST Cremona (portale MIM)",
    "tipoFonte": "UST",
    "provincia": "CR",
-   "regione": "Lombardia",
-   "ancheDa": [
-    "UST Cremona (portale MIM)"
-   ]
+   "regione": "Lombardia"
   },
   {
    "classi": [
