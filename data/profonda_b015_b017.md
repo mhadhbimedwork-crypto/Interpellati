@@ -1,11 +1,11 @@
-# Scansione profonda B015/B017 — 2026-12-30 14:07
+# Scansione profonda B015/B017 — 2026-12-30 21:31
 
 Periodo: dal 2026-10-31 a oggi.
 
-- USR: 12/40 siti letti, 4843 pagine, 179 documenti aperti
-- UST: 164/554 siti letti, 100800 pagine, 5894 documenti aperti
-- scuola: 572/616 siti letti, 70817 pagine, 1400 documenti aperti
-- esterno: 2/3 siti letti, 994 pagine, 77 documenti aperti
+- USR: 12/40 siti letti, 5088 pagine, 178 documenti aperti
+- UST: 162/554 siti letti, 98434 pagine, 5843 documenti aperti
+- scuola: 564/616 siti letti, 68946 pagine, 1379 documenti aperti
+- esterno: 2/3 siti letti, 1029 pagine, 75 documenti aperti
 
 Avvisi B015/B017 trovati: 60 (veri interpelli: 21, ancora aperti: 21). Importati nell'app: 3.
 
@@ -92,19 +92,19 @@ Avvisi B015/B017 trovati: 60 (veri interpelli: 21, ancora aperti: 21). Importati
 
 ## USR regionali
 
-- USR Piemonte (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-piemonte
 - USR Molise: letto · avvisi 0 · https://www.istruzionemolise.it/
-- USR Sardegna: NON letto (SSLError) · avvisi 0 · https://www.sardegna.istruzione.it/
 - USR Campania (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-campania
+- USR Sardegna: NON letto (SSLError) · avvisi 0 · https://www.sardegna.istruzione.it/
+- USR Piemonte (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-piemonte
 - USR Veneto: letto · avvisi 0 · https://istruzioneveneto.gov.it/
 - USR Lombardia: NON letto (ConnectionError) · avvisi 0 · https://usr.istruzione.lombardia.gov.it/
 - USR Piemonte: NON letto (robots.txt o non raggiungibile) · avvisi 0 · https://www.istruzionepiemonte.it/
-- USR Puglia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-puglia
 - USR Emilia-Romagna (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-emilia-romagna
+- USR Puglia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-puglia
 - Sovrintendenza Valle d'Aosta: NON letto (ConnectTimeout) · avvisi 0 · https://www.scuole.vda.it/
 - USR Piemonte – interpelli: NON letto (robots.txt o non raggiungibile) · avvisi 0 · https://www.istruzionepiemonte.it/interpelli/
-- USR Toscana: NON letto (SSLError) · avvisi 0 · https://www.toscana.istruzione.it/
 - USR Campania: NON letto (SSLError) · avvisi 0 · https://www.campania.istruzione.it/
+- USR Toscana: NON letto (SSLError) · avvisi 0 · https://www.toscana.istruzione.it/
 - USR Friuli Venezia Giulia (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-friuli-venezia-giulia
 - USR Sardegna (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/usr-sardegna
 - USR Abruzzo: NON letto (ConnectionError) · avvisi 0 · https://www.usr.abruzzo.it/
@@ -118,17 +118,17 @@ Avvisi B015/B017 trovati: 60 (veri interpelli: 21, ancora aperti: 21). Importati
 - USR Marche – interpelli nazionali (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/miur-usr-marche/interpelli-nazionali
 - USR Umbria: letto · avvisi 0 · https://www.istruzione.umbria.it/
 - USR Basilicata: NON letto (ConnectionError) · avvisi 0 · https://www.istruzionebasilicata.it/
-- USR Umbria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-umbria
 - USR Sicilia – interpelli nazionali: NON letto (HTTP 404) · avvisi 0 · https://www.usr.sicilia.it/index.php/category/interpelli-nazionali/
 - USR Abruzzo (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-abruzzo
+- USR Umbria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-umbria
 - USR Lombardia (MIM): letto · avvisi 0 · https://www.mim.gov.it/web/usr-lombardia
 - USR Marche (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-marche
-- USR Basilicata (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-basilicata
 - USR Veneto (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-veneto
+- USR Basilicata (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-basilicata
 - USR Emilia-Romagna: letto · avvisi 0 · https://www.istruzioneer.gov.it/
 - USR Friuli Venezia Giulia: NON letto (ConnectTimeout) · avvisi 0 · https://www.usrfvg.gov.it/
-- USR Molise (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-molise
 - USR Calabria (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-calabria
+- USR Molise (MIM): NON letto (HTTP 404) · avvisi 0 · https://www.mim.gov.it/web/usr-molise
 - USR Lazio: letto · avvisi 0 · https://www.usrlazio.it/
 - USR Puglia: letto · avvisi 0 · https://www.pugliausr.gov.it/
 - USR Liguria: letto · avvisi 33 · https://www.istruzioneliguria.gov.it/
