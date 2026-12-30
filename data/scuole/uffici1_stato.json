@@ -1,11 +1,4 @@
 {
-"http://www.ustcremona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": null
-},
 "https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
 "grezzi": 0,
 "scartati": [],
@@ -13,17 +6,17 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
+"http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Cremona",
 "avvisi": 0,
-"errore": "SSLError"
+"errore": null
 },
-"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
+"https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Lecco",
+"provincia": "Cremona",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -38,6 +31,13 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Milano",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://lecco.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lecco",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -66,6 +66,15 @@
 "avvisi": 7,
 "errore": null
 },
+"https://pr.istruzioneer.gov.it/": {
+"grezzi": 2,
+"scartati": [
+"https://nuvola.madisoft.it/interpelli/PRIC82300L/docenti"
+],
+"provincia": "Parma",
+"avvisi": 1,
+"errore": null
+},
 "http://www.provveditoratostudiviterbo.it/": {
 "grezzi": 34,
 "scartati": [
@@ -90,15 +99,6 @@
 "avvisi": 4,
 "errore": null
 },
-"https://pr.istruzioneer.gov.it/": {
-"grezzi": 2,
-"scartati": [
-"https://nuvola.madisoft.it/interpelli/PRIC82300L/docenti"
-],
-"provincia": "Parma",
-"avvisi": 1,
-"errore": null
-},
 "https://fe.istruzioneer.gov.it/": {
 "grezzi": 10,
 "scartati": [
@@ -116,16 +116,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
-"grezzi": 15,
-"scartati": [
-"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
-],
-"provincia": "Caltanissetta",
-"avvisi": 8,
+"https://padova.istruzioneveneto.gov.it/": {
+"grezzi": 21,
+"scartati": [],
+"provincia": "Padova",
+"avvisi": 21,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/biella/": {
@@ -157,13 +152,46 @@
 "errore": "robots.txt vieta il bot"
 },
 "https://tp.usr.sicilia.it/": {
-"grezzi": 7,
+"grezzi": 10,
 "scartati": [
 "https://twitter.com/home?status=Avviso finalizzato al reclutamento di docenti fuori graduatoria per la C.d.C. ",
 "https://tp.usr.sicilia.it/category/personale-scuola/interpelli/"
 ],
 "provincia": "Trapani",
-"avvisi": 5,
+"avvisi": 8,
+"errore": null
+},
+"https://vicenza.istruzioneveneto.gov.it/avvisi-interpelli-docenti-vicenza/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": "HTTP 429"
+},
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
+"grezzi": 26,
+"scartati": [
+"https://twitter.com/home?status=Interpello Nazionale ai sensi dell’art. 14 c. 22 O.M. 27/2026. Avviso finalizz",
+"https://www.facebook.com/sharer/sharer.php?u=https://cl-en.usr.sicilia.ithttps://cl-en.usr.sicilia.it/interpel",
+"https://www.linkedin.com/sharing/share-offsite/?url=https://cl-en.usr.sicilia.ithttps://cl-en.usr.sicilia.it/i",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-nazionali/"
+],
+"provincia": "Caltanissetta",
+"avvisi": 14,
+"errore": null
+},
+"https://www.regione.vda.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Aosta",
+"avvisi": 0,
+"errore": null
+},
+"https://www.ufficioscolasticogrosseto.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Grosseto",
+"avvisi": 0,
 "errore": null
 },
 "https://rovigo.istruzioneveneto.gov.it/": {
@@ -176,34 +204,6 @@
 ],
 "provincia": "Rovigo",
 "avvisi": 16,
-"errore": null
-},
-"https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 18,
-"scartati": [],
-"provincia": "Padova",
-"avvisi": 18,
-"errore": null
-},
-"https://vicenza.istruzioneveneto.gov.it/avvisi-interpelli-docenti-vicenza/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": "HTTP 429"
-},
-"https://www.ufficioscolasticogrosseto.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Grosseto",
-"avvisi": 0,
-"errore": null
-},
-"https://www.regione.vda.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Aosta",
-"avvisi": 0,
 "errore": null
 },
 "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/": {
@@ -244,15 +244,15 @@
 "avvisi": 1,
 "errore": null
 },
-"https://www.istruzionematera.it/category/interpelli/": {
-"grezzi": 7,
+"https://www.istruzione-ancona.it/": {
+"grezzi": 56,
 "scartati": [
-"https://www.istruzionematera.it/interpello-per-individuazione-reclutamento-personale-docente-scuola-infanzia-h",
-"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
-"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
-"https://www.istruzionematera.it/i-c-bramante-torraca-di-matera-interpello-per-supplenze-brevi-e-saltuarie-fino"
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
+"https://www.istruzione-ancona.it/interpello-preventivo-i-c-mario-giacomelli-di-senigallia-scuola-dellinfanzia-",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
 ],
-"provincia": "Matera",
+"provincia": "Ancona",
 "avvisi": 0,
 "errore": null
 },
@@ -268,12 +268,15 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzionesavona.gov.it/pagine/interpelli-sv---as-2024-2025": {
-"grezzi": 1,
+"https://www.istruzionematera.it/category/interpelli/": {
+"grezzi": 7,
 "scartati": [
-"https://web.spaggiari.eu/ber/app/default/gestione_mad.php?mod=MAD_03&target=sdg&sede_codice=SVII0004"
+"https://www.istruzionematera.it/interpello-per-individuazione-reclutamento-personale-docente-scuola-infanzia-h",
+"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
+"https://www.istruzionematera.it/i-c-bramante-torraca-interpello-per-individuazione-reclutamento-personale-doce",
+"https://www.istruzionematera.it/i-c-bramante-torraca-di-matera-interpello-per-supplenze-brevi-e-saltuarie-fino"
 ],
-"provincia": "Savona",
+"provincia": "Matera",
 "avvisi": 0,
 "errore": null
 },
@@ -284,27 +287,17 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.istruzione-ancona.it/": {
-"grezzi": 56,
+"https://www.istruzionesavona.gov.it/pagine/interpelli-sv---as-2024-2025": {
+"grezzi": 1,
 "scartati": [
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
-"https://www.istruzione-ancona.it/interpello-preventivo-i-c-mario-giacomelli-di-senigallia-scuola-dellinfanzia-",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/"
+"https://web.spaggiari.eu/ber/app/default/gestione_mad.php?mod=MAD_03&target=sdg&sede_codice=SVII0004"
 ],
-"provincia": "Ancona",
+"provincia": "Savona",
 "avvisi": 0,
 "errore": null
 },
-"https://www.ustms.it/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Massa-Carrara",
-"avvisi": 1,
-"errore": null
-},
 "https://www.uspsi.it/?cat=264": {
-"grezzi": 96,
+"grezzi": 68,
 "scartati": [
 "https://www.uspsi.it/uspsiena/albo/",
 "https://www.uspsi.it/uspsiena/docenti/",
@@ -312,7 +305,7 @@
 "https://www.uspsi.it/uspsiena/news/"
 ],
 "provincia": "Siena",
-"avvisi": 44,
+"avvisi": 62,
 "errore": null
 },
 "https://www.uspascolipiceno.it/wordpress/": {
@@ -325,6 +318,13 @@
 ],
 "provincia": "Ascoli Piceno",
 "avvisi": 8,
+"errore": null
+},
+"https://www.ustms.it/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Massa-Carrara",
+"avvisi": 1,
 "errore": null
 },
 "https://www.ustfoggia.it/": {
