@@ -6,6 +6,13 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
+"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Monza e Brianza",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
 "scartati": [],
@@ -20,12 +27,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
-"grezzi": 0,
+"https://rn.istruzioneer.gov.it/feed/": {
+"grezzi": 1,
 "scartati": [],
-"provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
+"provincia": "Rimini",
+"avvisi": 1,
+"errore": null
 },
 "https://belluno.istruzioneveneto.gov.it/category/news/area-amministrativa/interpelli/": {
 "grezzi": 2,
@@ -46,19 +53,28 @@
 "avvisi": 0,
 "errore": null
 },
-"https://atavellino.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Avellino",
-"avvisi": 0,
-"errore": null
-},
 "https://uat-salerno.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Salerno",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://pc.istruzioneer.gov.it/": {
+"grezzi": 1,
+"scartati": [
+"https://nuvola.madisoft.it/interpelli/PCIC81600L/docenti/68dd6106-fd7c-474d-9ac7-b6ee75ae703b/candidatura"
+],
+"provincia": "Piacenza",
+"avvisi": 0,
+"errore": null
+},
+"https://atavellino.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Avellino",
+"avvisi": 0,
+"errore": null
 },
 "https://www.atpromaistruzione.it/": {
 "grezzi": 0,
@@ -74,6 +90,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzione.calabria.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vibo Valentia",
+"avvisi": 0,
+"errore": null
+},
 "https://cl-en.usr.sicilia.it/": {
 "grezzi": 19,
 "scartati": [
@@ -84,13 +107,6 @@
 ],
 "provincia": "Caltanissetta",
 "avvisi": 11,
-"errore": null
-},
-"https://me.usr.sicilia.it/": {
-"grezzi": 6,
-"scartati": [],
-"provincia": "Messina",
-"avvisi": 6,
 "errore": null
 },
 "http://www.usppesarourbino.it/category/interpelli/": {
@@ -105,24 +121,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzionelaspezia.it/": {
+"https://www.istruzionepiemonte.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "La Spezia",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzione.calabria.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vibo Valentia",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-annuali-classe-di-concorso-a041-e-a058/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
+"provincia": "Torino",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -140,10 +142,10 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/": {
+"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-annuali-classe-di-concorso-a041-e-a058/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Torino",
+"provincia": "Cuneo",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -156,10 +158,10 @@
 "avvisi": 3,
 "errore": null
 },
-"https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
+"https://www.istruzionelaspezia.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Verona",
+"provincia": "La Spezia",
 "avvisi": 0,
 "errore": null
 },
@@ -170,11 +172,51 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
+"https://me.usr.sicilia.it/": {
+"grezzi": 6,
+"scartati": [],
+"provincia": "Messina",
+"avvisi": 6,
+"errore": null
+},
+"https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": null
+},
+"https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 0,
+"errore": "HTTP 404"
+},
+"https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/": {
+"grezzi": 10,
+"scartati": [
+"https://www.icfaenzasanrocco.edu.it/albo-online",
+"https://www.iccervia2.edu.it/interpello-supplenze-brevi-scuola-primaria-posto-comune-e-sostegno/",
+"https://www.iccervia2.edu.it/procedura-gesione-interpello-prot-n-10374-2/",
+"https://www.iccervia2.edu.it/interpello-supplenze-brevi-scuola-primaria-posto-comune-e-sostegno/"
+],
+"provincia": "Ravenna",
+"avvisi": 1,
+"errore": null
+},
 "https://www.mim.gov.it/web/brescia/": {
 "grezzi": 13,
 "scartati": [],
 "provincia": "Brescia",
 "avvisi": 13,
+"errore": null
+},
+"https://www.usppotenza.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Potenza",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzionebat.it/": {
@@ -189,48 +231,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.usp-rieti.it/it/302-docenti/interpelli-supplenze-altre-province.html": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
-"https://www.mim.gov.it/web/cremona/": {
-"grezzi": 15,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 15,
-"errore": null
-},
-"https://www.usppotenza.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Potenza",
-"avvisi": 0,
-"errore": null
-},
-"https://pc.istruzioneer.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Piacenza",
-"avvisi": 0,
-"errore": "ReadTimeout"
-},
-"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Forlì-Cesena",
-"avvisi": 0,
-"errore": "ReadTimeout"
-},
-"https://rn.istruzioneer.gov.it/feed/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rimini",
-"avvisi": 0,
-"errore": "ReadTimeout"
-},
 "https://www.uspbari.it/usp/pubblicazione-decreti-e-sentenze": {
 "grezzi": 21,
 "scartati": [
@@ -243,27 +243,6 @@
 "avvisi": 4,
 "errore": null
 },
-"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pescara",
-"avvisi": 0,
-"errore": null
-},
-"https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Ravenna",
-"avvisi": 0,
-"errore": "ReadTimeout"
-},
-"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Caserta",
-"avvisi": 0,
-"errore": null
-},
 "https://www.usr.sicilia.it/": {
 "grezzi": 8,
 "scartati": [
@@ -273,6 +252,44 @@
 ],
 "provincia": "Ragusa",
 "avvisi": 5,
+"errore": null
+},
+"https://www.istruzionechietipescara.it/category/dalle-istituzioni-scolatiche/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pescara",
+"avvisi": 0,
+"errore": null
+},
+"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
+"grezzi": 8,
+"scartati": [
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/"
+],
+"provincia": "Forlì-Cesena",
+"avvisi": 0,
+"errore": null
+},
+"https://www.ustlecce.it/index.php/personale-docente": {
+"grezzi": 30,
+"scartati": [
+"https://www.ustlecce.it/index.php/interpelli/file/4005-interpello-per-supplenza-su-classe-di-concorso-a043-sci",
+"https://www.ustlecce.it/index.php/interpelli/file/4001-interpello-per-supplenza-su-classe-di-concorso-a040-sci",
+"https://www.ustlecce.it/index.php/interpelli/file/3994-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
+"https://www.ustlecce.it/index.php/interpelli/file/3993-interpello-nazionale-per-supplenza-su-classe-di-concors"
+],
+"provincia": "Lecce",
+"avvisi": 2,
+"errore": null
+},
+"https://www.mim.gov.it/web/cremona/": {
+"grezzi": 15,
+"scartati": [],
+"provincia": "Cremona",
+"avvisi": 15,
 "errore": null
 },
 "https://www.ufficioscolasticoprovinciale.pistoia.it/comunicazioni/comunicazioni-docenti/interpelli-docenti/": {
@@ -287,16 +304,11 @@
 "avvisi": 23,
 "errore": null
 },
-"https://www.ustlecce.it/index.php/personale-docente": {
-"grezzi": 30,
-"scartati": [
-"https://www.ustlecce.it/index.php/interpelli/file/4005-interpello-per-supplenza-su-classe-di-concorso-a043-sci",
-"https://www.ustlecce.it/index.php/interpelli/file/4001-interpello-per-supplenza-su-classe-di-concorso-a040-sci",
-"https://www.ustlecce.it/index.php/interpelli/file/3994-interpello-per-supplenza-su-classe-di-concorso-adee-sos",
-"https://www.ustlecce.it/index.php/interpelli/file/3993-interpello-nazionale-per-supplenza-su-classe-di-concors"
-],
-"provincia": "Lecce",
-"avvisi": 2,
+"https://www.uat-caserta.it/category/segnalazioni-dalle-scuole/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Caserta",
+"avvisi": 0,
 "errore": null
 },
 "https://www.ust.fi.it/mese/interpelli/": {
