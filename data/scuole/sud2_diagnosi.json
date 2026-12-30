@@ -88,31 +88,6 @@
    ]
   ]
  },
- "BAIC82600X": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 404",
-  "motivo": "risponde ma con errore: HTTP 404",
-  "sito": "https://www.ictauroviterbo.edu.it/",
-  "tentativi": [
-   [
-    "https://www.ictauroviterbo.edu.it/",
-    "HTTP 404"
-   ],
-   [
-    "http://www.ictauroviterbo.edu.it/",
-    "HTTP 404"
-   ],
-   [
-    "https://ictauroviterbo.edu.it/",
-    "HTTP 404"
-   ],
-   [
-    "http://ictauroviterbo.edu.it/",
-    "HTTP 404"
-   ]
-  ]
- },
  "BAIC82800G": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -501,13 +476,19 @@
    ]
   ]
  },
- "BATE02000T": {
-  "dns_pubblico": "no",
-  "dns_runner": false,
-  "err": "ConnectionError",
-  "motivo": "dominio inesistente (sito dismesso o cambiato)",
-  "sito": "https://www.itcbitonto.it/",
-  "tentativi": []
+ "BATD21000D": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.devitidemarco.edu.it/",
+  "sito": "https://www.devitidemarco.edu.it/",
+  "tentativi": [
+   [
+    "https://www.devitidemarco.edu.it/",
+    "OK"
+   ]
+  ]
  },
  "BRIC80000T": {
   "dns_pubblico": "si",
@@ -1828,6 +1809,48 @@
    ]
   ]
  },
+ "FGIS06100Q": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.toniolo.edu.it/",
+  "sito": "https://www.toniolo.edu.it/",
+  "tentativi": [
+   [
+    "https://www.toniolo.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "FGIS064007": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.toniolo.edu.it/",
+  "sito": "https://www.toniolo.edu.it/",
+  "tentativi": [
+   [
+    "https://www.toniolo.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "FGIS06700P": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ReadTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.toniolo.edu.it/",
+  "sito": "https://www.toniolo.edu.it/",
+  "tentativi": [
+   [
+    "https://www.toniolo.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "FGMM15400A": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -1857,8 +1880,7 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "senza sito MIM",
-  "motivo": "recuperato",
-  "nuovo": "https://convittobonghi.edu.it/",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
   "sito": "https://www.convittobonghi.edu.it/",
   "tentativi": [
    [
@@ -1871,7 +1893,11 @@
    ],
    [
     "https://convittobonghi.edu.it/",
-    "OK"
+    "ReadTimeout"
+   ],
+   [
+    "http://convittobonghi.edu.it/",
+    "ReadTimeout"
    ]
   ]
  },
@@ -2812,13 +2838,16 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.liceostampacchia.it/",
+  "motivo": "il server non risponde (spento o blocca l'estero)",
   "sito": "https://www.liceostampacchia.it/",
   "tentativi": [
    [
     "https://www.liceostampacchia.it/",
-    "OK"
+    "ConnectionError"
+   ],
+   [
+    "http://www.liceostampacchia.it/",
+    "ConnectionError"
    ]
   ]
  },
