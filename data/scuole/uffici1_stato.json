@@ -13,10 +13,10 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
+"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Cremona",
+"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -27,17 +27,17 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cremona",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://milano.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Milano",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -54,6 +54,30 @@
 "provincia": "Varese",
 "avvisi": 0,
 "errore": "SSLError"
+},
+"https://re.istruzioneer.gov.it/": {
+"grezzi": 9,
+"scartati": [
+"https://re.istruzioneer.gov.it/",
+"https://re.istruzioneer.gov.it/category/docenti/interpello/"
+],
+"provincia": "Reggio Emilia",
+"avvisi": 7,
+"errore": null
+},
+"https://pr.istruzioneer.gov.it/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Parma",
+"avvisi": 1,
+"errore": null
+},
+"https://www.hotels-ferrara.com/it/b19703/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Ferrara",
+"avvisi": 0,
+"errore": null
 },
 "http://www.provveditoratostudiviterbo.it/": {
 "grezzi": 34,
@@ -79,33 +103,14 @@
 "avvisi": 4,
 "errore": null
 },
-"https://www.hotels-ferrara.com/it/b19703/": {
-"grezzi": 0,
-"scartati": [],
+"https://fe.istruzioneer.gov.it/": {
+"grezzi": 10,
+"scartati": [
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/"
+],
 "provincia": "Ferrara",
-"avvisi": 0,
-"errore": null
-},
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
-"grezzi": 15,
-"scartati": [
-"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
-"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
-"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
-],
-"provincia": "Caltanissetta",
 "avvisi": 8,
-"errore": null
-},
-"https://tp.usr.sicilia.it/": {
-"grezzi": 7,
-"scartati": [
-"https://twitter.com/home?status=Avviso finalizzato al reclutamento di docenti fuori graduatoria per la C.d.C. ",
-"https://tp.usr.sicilia.it/category/personale-scuola/interpelli/"
-],
-"provincia": "Trapani",
-"avvisi": 5,
 "errore": null
 },
 "https://padova.istruzioneveneto.gov.it/": {
@@ -113,18 +118,6 @@
 "scartati": [],
 "provincia": "Padova",
 "avvisi": 18,
-"errore": null
-},
-"https://rovigo.istruzioneveneto.gov.it/": {
-"grezzi": 21,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it",
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
-],
-"provincia": "Rovigo",
-"avvisi": 16,
 "errore": null
 },
 "https://www.istruzionepiemonte.it/arezzo-pannelli-fonoassorbenti-per-una-classe-inclusiva/": {
@@ -155,6 +148,40 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
+"https://tp.usr.sicilia.it/": {
+"grezzi": 7,
+"scartati": [
+"https://twitter.com/home?status=Avviso finalizzato al reclutamento di docenti fuori graduatoria per la C.d.C. ",
+"https://tp.usr.sicilia.it/category/personale-scuola/interpelli/"
+],
+"provincia": "Trapani",
+"avvisi": 5,
+"errore": null
+},
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
+"grezzi": 15,
+"scartati": [
+"https://twitter.com/home?status=Interpello per il conferimento di una supplenza – Classe di concorso AM56 (Str",
+"https://cl-en.usr.sicilia.it/category/interpelli/interpelli-provinciali/",
+"https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/",
+"https://docs.google.com/viewer?url=https%3A%2F%2Fcl-en.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadm"
+],
+"provincia": "Caltanissetta",
+"avvisi": 8,
+"errore": null
+},
+"https://rovigo.istruzioneveneto.gov.it/": {
+"grezzi": 21,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it",
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/"
+],
+"provincia": "Rovigo",
+"avvisi": 16,
+"errore": null
+},
 "https://vicenza.istruzioneveneto.gov.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -169,57 +196,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.atpromaistruzione.it/atp/tag/interpelli/": {
-"grezzi": 25,
-"scartati": [
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
-"https://www.atpromaistruzione.it/atp/2026/12/interpelli-per-la-selezione-del-personale-docente-adee-56/",
-"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/"
-],
-"provincia": "Roma",
-"avvisi": 7,
-"errore": null
-},
 "https://www.provincia.bz.it/formazione-lingue/scuola-italiana/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bolzano",
 "avvisi": 0,
 "errore": null
-},
-"https://www.istruzione.calabria.it/cosenza/category/interdoc/": {
-"grezzi": 9,
-"scartati": [
-"https://www.istruzione.calabria.it/cosenza/ic-terranova-da-sibari-avviso-finalizzato-al-reclutamento-di-docent",
-"https://www.istruzione.calabria.it/cosenza/ic-francavilla-interpello-posto-di-sostegno-scuola-primaria-24-ore-",
-"https://www.istruzione.calabria.it/cosenza/ic-castrolibero-interpello-posto-di-sostegno-scuola-primaria-24-ore",
-"https://www.istruzione.calabria.it/cosenza/ic-terranova-da-sibari-avviso-finalizzato-al-reclutamento-di-docent"
-],
-"provincia": "Cosenza",
-"avvisi": 3,
-"errore": null
-},
-"https://fe.istruzioneer.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Ferrara",
-"avvisi": 0,
-"errore": "ReadTimeout"
-},
-"https://re.istruzioneer.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Reggio Emilia",
-"avvisi": 0,
-"errore": "ReadTimeout"
-},
-"https://pr.istruzioneer.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Parma",
-"avvisi": 0,
-"errore": "ReadTimeout"
 },
 "https://www.ufficioscolasticoprovinciale.prato.it/": {
 "grezzi": 2,
@@ -236,6 +218,30 @@
 "provincia": "Benevento",
 "avvisi": 0,
 "errore": "HTTP 403"
+},
+"https://www.atpromaistruzione.it/atp/tag/interpelli/": {
+"grezzi": 25,
+"scartati": [
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/",
+"https://www.atpromaistruzione.it/atp/2026/12/interpelli-per-la-selezione-del-personale-docente-adee-56/",
+"https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/"
+],
+"provincia": "Roma",
+"avvisi": 7,
+"errore": null
+},
+"https://www.istruzione.calabria.it/cosenza/category/interdoc/": {
+"grezzi": 9,
+"scartati": [
+"https://www.istruzione.calabria.it/cosenza/ic-terranova-da-sibari-avviso-finalizzato-al-reclutamento-di-docent",
+"https://www.istruzione.calabria.it/cosenza/ic-francavilla-interpello-posto-di-sostegno-scuola-primaria-24-ore-",
+"https://www.istruzione.calabria.it/cosenza/ic-castrolibero-interpello-posto-di-sostegno-scuola-primaria-24-ore",
+"https://www.istruzione.calabria.it/cosenza/ic-terranova-da-sibari-avviso-finalizzato-al-reclutamento-di-docent"
+],
+"provincia": "Cosenza",
+"avvisi": 3,
+"errore": null
 },
 "https://www.istruzionebrindisi.it/": {
 "grezzi": 23,
@@ -270,6 +276,30 @@
 "avvisi": 2,
 "errore": null
 },
+"https://www.uspascolipiceno.it/": {
+"grezzi": 20,
+"scartati": [
+"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/",
+"https://www.uspascolipiceno.it/wordpress/category/graduatorie/graduatorie-docenti/",
+"https://www.uspascolipiceno.it/wordpress/category/reclutamento/reclutamento-docenti/",
+"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/"
+],
+"provincia": "Fermo",
+"avvisi": 7,
+"errore": null
+},
+"https://www.uspsi.it/": {
+"grezzi": 108,
+"scartati": [
+"https://www.uspsi.it/uspsiena/albo/",
+"https://www.uspsi.it/uspsiena/docenti/",
+"https://www.uspsi.it/uspsiena/graduatorie-provinciali/",
+"https://www.uspsi.it/uspsiena/news/"
+],
+"provincia": "Siena",
+"avvisi": 55,
+"errore": null
+},
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
 "grezzi": 24,
 "scartati": [
@@ -289,30 +319,6 @@
 ],
 "provincia": "Foggia",
 "avvisi": 12,
-"errore": null
-},
-"https://www.uspascolipiceno.it/": {
-"grezzi": 21,
-"scartati": [
-"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/",
-"https://www.uspascolipiceno.it/wordpress/category/graduatorie/graduatorie-docenti/",
-"https://www.uspascolipiceno.it/wordpress/category/reclutamento/reclutamento-docenti/",
-"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/"
-],
-"provincia": "Fermo",
-"avvisi": 8,
-"errore": null
-},
-"https://www.uspsi.it/": {
-"grezzi": 108,
-"scartati": [
-"https://www.uspsi.it/uspsiena/albo/",
-"https://www.uspsi.it/uspsiena/docenti/",
-"https://www.uspsi.it/uspsiena/graduatorie-provinciali/",
-"https://www.uspsi.it/uspsiena/news/"
-],
-"provincia": "Siena",
-"avvisi": 55,
 "errore": null
 },
 "https://www.ustli.it/usp_livorno/index.php/docenti/interpelli": {
