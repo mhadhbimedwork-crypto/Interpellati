@@ -289,6 +289,20 @@
   "sito": "https://wwwconvittonifo.edu.it/",
   "tentativi": []
  },
+ "CEIC84500L": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "recuperato",
+  "nuovo": "https://www.cimarosaaversa.edu.it/",
+  "sito": "https://www.cimarosaaversa.edu.it/",
+  "tentativi": [
+   [
+    "https://www.cimarosaaversa.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "CEIC84900X": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -350,6 +364,20 @@
   "sito": "https://www.istitutoistruzionesuperioreaversa.edu.it/",
   "tentativi": []
  },
+ "CEMM10800G": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "recuperato",
+  "nuovo": "https://www.sgboscotrentoladucenta.edu.it/",
+  "sito": "https://www.sgboscotrentoladucenta.edu.it/",
+  "tentativi": [
+   [
+    "https://www.sgboscotrentoladucenta.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "CEMM13000R": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -357,6 +385,20 @@
   "motivo": "dominio inesistente (sito dismesso o cambiato)",
   "sito": "https://www.convittonazionalenifo.edu.it/",
   "tentativi": []
+ },
+ "CEPS060008": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectionError",
+  "motivo": "recuperato",
+  "nuovo": "https://www.liceodivairano.edu.it/",
+  "sito": "https://www.liceodivairano.edu.it/",
+  "tentativi": [
+   [
+    "https://www.liceodivairano.edu.it/",
+    "OK"
+   ]
+  ]
  },
  "CEPS110004": {
   "dns_pubblico": "si",
@@ -398,21 +440,20 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "ReadTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://itegallo.it/",
-  "sito": "https://www.itegallo.it/",
+  "motivo": "risponde ma con errore: ReadTimeout",
+  "sito": "https://itegallo.it/",
   "tentativi": [
    [
     "https://www.itcgallo.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "http://www.itcgallo.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "https://itcgallo.it/",
-    "pagina non scolastica"
+    "ReadTimeout"
    ],
    [
     "http://itcgallo.it/",
@@ -420,7 +461,19 @@
    ],
    [
     "https://www.itegallo.it/",
-    "OK"
+    "ReadTimeout"
+   ],
+   [
+    "http://www.itegallo.it/",
+    "ReadTimeout"
+   ],
+   [
+    "https://itegallo.it/",
+    "ReadTimeout"
+   ],
+   [
+    "http://itegallo.it/",
+    "ReadTimeout"
    ]
   ]
  },
@@ -647,13 +700,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.scuolacimarosa.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 404",
   "sito": "https://www.scuolacimarosa.edu.it/",
   "tentativi": [
    [
     "https://www.scuolacimarosa.edu.it/",
-    "OK"
+    "HTTP 404"
+   ],
+   [
+    "http://www.scuolacimarosa.edu.it/",
+    "HTTP 404"
+   ],
+   [
+    "https://scuolacimarosa.edu.it/",
+    "HTTP 404"
+   ],
+   [
+    "http://scuolacimarosa.edu.it/",
+    "HTTP 404"
    ]
   ]
  },
@@ -1718,7 +1782,7 @@
    ],
    [
     "https://www.marinigioia.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "http://www.marinigioia.it/",
@@ -1726,7 +1790,7 @@
    ],
    [
     "https://marinigioia.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "http://marinigioia.it/",
@@ -1816,7 +1880,7 @@
    ],
    [
     "http://www.iccampli.it/",
-    "HTTP 520"
+    "HTTP 403"
    ],
    [
     "https://iccampli.it/",
@@ -1824,7 +1888,7 @@
    ],
    [
     "http://iccampli.it/",
-    "HTTP 520"
+    "HTTP 403"
    ]
   ]
  },
