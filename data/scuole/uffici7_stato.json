@@ -6,19 +6,12 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://atavellino.it/": {
+"https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Avellino",
+"provincia": "Terni",
 "avvisi": 0,
-"errore": null
-},
-"https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Como",
-"avvisi": 0,
-"errore": "SSLError"
+"errore": "HTTP 404"
 },
 "https://monza.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti": {
 "grezzi": 0,
@@ -27,12 +20,12 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://istruzione.umbria.it/interpello-personale-scolastico/": {
+"https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Terni",
+"provincia": "Como",
 "avvisi": 0,
-"errore": "HTTP 404"
+"errore": "SSLError"
 },
 "https://rn.istruzioneer.gov.it/feed/": {
 "grezzi": 1,
@@ -40,13 +33,6 @@
 "provincia": "Rimini",
 "avvisi": 1,
 "errore": null
-},
-"https://uat-salerno.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Salerno",
-"avvisi": 0,
-"errore": "SSLError"
 },
 "https://belluno.istruzioneveneto.gov.it/category/news/area-amministrativa/interpelli/": {
 "grezzi": 2,
@@ -67,12 +53,26 @@
 "avvisi": 1,
 "errore": null
 },
+"https://uat-salerno.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Salerno",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://pc.istruzioneer.gov.it/": {
 "grezzi": 1,
 "scartati": [
 "https://nuvola.madisoft.it/interpelli/PCIC81600L/docenti/68dd6106-fd7c-474d-9ac7-b6ee75ae703b/candidatura"
 ],
 "provincia": "Piacenza",
+"avvisi": 0,
+"errore": null
+},
+"https://atavellino.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Avellino",
 "avvisi": 0,
 "errore": null
 },
@@ -88,6 +88,15 @@
 "avvisi": 11,
 "errore": null
 },
+"https://me.usr.sicilia.it/": {
+"grezzi": 7,
+"scartati": [
+"https://me.usr.sicilia.it/personale-docente-decreto-di-parziale-rettifica-dei-posti-di-sostegno-in-organico-di"
+],
+"provincia": "Messina",
+"avvisi": 6,
+"errore": null
+},
 "http://www.usppesarourbino.it/category/interpelli/": {
 "grezzi": 9,
 "scartati": [
@@ -100,13 +109,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://me.usr.sicilia.it/": {
-"grezzi": 7,
-"scartati": [
-"https://me.usr.sicilia.it/personale-docente-decreto-di-parziale-rettifica-dei-posti-di-sostegno-in-organico-di"
-],
-"provincia": "Messina",
-"avvisi": 6,
+"https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
 "errore": null
 },
 "https://www.istruzione.calabria.it/catanzaro/category/nca/": {
@@ -128,13 +135,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
 "https://www.istruzionepiemonte.it/mc-events/napoli_seminario-regionale_lo-sviluppo-del-servizio-di-scuola-in-ospedale-e-di-istruzione-domiciliare/": {
 "grezzi": 0,
 "scartati": [],
@@ -149,35 +149,12 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://ustlucca.it/": {
-"grezzi": 4,
-"scartati": [
-"https://ustlucca.it/interpello-n-1-incarico-scuola-dellinfanzia-posto-di-sostegno/"
-],
-"provincia": "Lucca",
-"avvisi": 3,
-"errore": null
-},
-"https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
+"https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-personale-docente/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Verona",
+"provincia": "Cuneo",
 "avvisi": 0,
-"errore": null
-},
-"https://www.istruzionerovigo.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rovigo",
-"avvisi": 0,
-"errore": null
-},
-"https://www.provincia.bz.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bolzano",
-"avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://www.csateramo.it/wpusp/archive/category/news": {
 "grezzi": 1,
@@ -188,15 +165,19 @@
 "avvisi": 0,
 "errore": null
 },
-"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
-"grezzi": 7,
+"https://ustlucca.it/": {
+"grezzi": 4,
 "scartati": [
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/"
+"https://ustlucca.it/interpello-n-1-incarico-scuola-dellinfanzia-posto-di-sostegno/"
 ],
-"provincia": "Forlì-Cesena",
+"provincia": "Lucca",
+"avvisi": 3,
+"errore": null
+},
+"https://www.istruzionerovigo.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rovigo",
 "avvisi": 0,
 "errore": null
 },
@@ -212,6 +193,25 @@
 "avvisi": 1,
 "errore": null
 },
+"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
+"grezzi": 6,
+"scartati": [
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/"
+],
+"provincia": "Forlì-Cesena",
+"avvisi": 0,
+"errore": null
+},
+"https://www.ufficioscolasticogrosseto.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Grosseto",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzionematera.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -219,12 +219,26 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.uspbenevento.it/": {
+"https://www.uspcagliari.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Benevento",
+"provincia": "Cagliari",
 "avvisi": 0,
 "errore": "HTTP 403"
+},
+"https://www.regione.vda.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Aosta",
+"avvisi": 0,
+"errore": null
+},
+"https://www.usr.sicilia.it/feed/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": null,
+"avvisi": 1,
+"errore": null
 },
 "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
 "grezzi": 26,
@@ -237,27 +251,6 @@
 "provincia": "Roma",
 "avvisi": 12,
 "errore": null
-},
-"https://www.ustcremona.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 0,
-"errore": null
-},
-"https://www.ufficioscolasticoprovinciale.prato.it/": {
-"grezzi": 2,
-"scartati": [],
-"provincia": "Prato",
-"avvisi": 2,
-"errore": null
-},
-"https://www.ustli.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Livorno",
-"avvisi": 0,
-"errore": "HTTP 403"
 },
 "https://www.istruzionegenova.gov.it/": {
 "grezzi": 0,
@@ -278,25 +271,27 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.mim.gov.it/web/campobasso/interpelli/": {
-"grezzi": 0,
+"https://www.ustms.it/": {
+"grezzi": 1,
 "scartati": [],
-"provincia": "Campobasso",
+"provincia": "Massa-Carrara",
+"avvisi": 1,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.prato.it/Mese/nomine-a-tempo-determinato/": {
+"grezzi": 10,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-eeee-posto-co",
+"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-adee-sostegno",
+"https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classi-di-concorso-adee-sostegno",
+"https://www.ufficioscolasticoprovinciale.prato.it/interpelli-per-supplenze-scuola-primaria-posto-sostegno-e-sc"
+],
+"provincia": "Prato",
 "avvisi": 0,
 "errore": null
 },
-"https://www.uat-napoli.it/": {
-"grezzi": 5,
-"scartati": [
-"https://www.uat-napoli.it/interpello-finalizzato-al-reclutamento-di-n-01-docente-specializzato-sostegno-scuola",
-"https://www.uat-napoli.it/interpello-per-la-selezione-personale-per-n-1-docente-di-sostegno-scuola-infanzia-cl"
-],
-"provincia": "Napoli",
-"avvisi": 3,
-"errore": null
-},
-"https://www.uspsi.it/": {
-"grezzi": 72,
+"https://www.uspsi.it/?cat=264": {
+"grezzi": 68,
 "scartati": [
 "https://www.uspsi.it/uspsiena/albo/",
 "https://www.uspsi.it/uspsiena/docenti/",
@@ -304,29 +299,19 @@
 "https://www.uspsi.it/uspsiena/news/"
 ],
 "provincia": "Siena",
-"avvisi": 67,
+"avvisi": 62,
 "errore": null
 },
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
-"grezzi": 24,
+"https://www.ustfoggia.it/": {
+"grezzi": 11,
 "scartati": [
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin",
-"https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin"
+"https://www.ustfoggia.it/ultime-novita-ust-foggia/"
 ],
-"provincia": "Palermo",
-"avvisi": 7,
+"provincia": "Foggia",
+"avvisi": 10,
 "errore": null
 },
-"https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lecco",
-"avvisi": 0,
-"errore": null
-},
-"https://www.uspascolipiceno.it/": {
+"https://www.uspascolipiceno.it/wordpress/": {
 "grezzi": 21,
 "scartati": [
 "https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/",
@@ -336,6 +321,32 @@
 ],
 "provincia": "Ascoli Piceno",
 "avvisi": 8,
+"errore": null
+},
+"https://www.mim.gov.it/web/brescia/interpelli-ricerca-supplenti": {
+"grezzi": 38,
+"scartati": [],
+"provincia": "Brescia",
+"avvisi": 38,
+"errore": null
+},
+"https://www.mim.gov.it/web/pavia/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Pavia",
+"avvisi": 0,
+"errore": null
+},
+"https://www.mim.gov.it/web/mantova/interpelli-ricerca-supplenti": {
+"grezzi": 43,
+"scartati": [
+"https://www.mim.gov.it/web/mantova/-/ic-castiglione-1-15",
+"https://www.mim.gov.it/web/mantova/-/ic-suzzara-2-il-milione--15",
+"https://www.mim.gov.it/web/mantova/-/is-fermi-di-mantova-1",
+"https://www.mim.gov.it/web/mantova/-/ic-goito-27"
+],
+"provincia": "Mantova",
+"avvisi": 2,
 "errore": null
 }
 }
