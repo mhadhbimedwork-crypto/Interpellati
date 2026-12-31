@@ -266,7 +266,7 @@
    ],
    [
     "http://www.follador.edu.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "https://follador.edu.it/",
@@ -274,7 +274,7 @@
    ],
    [
     "http://follador.edu.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "https://www.follador.bl.it/",
@@ -2096,19 +2096,19 @@
    ],
    [
     "https://www.cpiamontagna.it/",
-    "ConnectionError"
+    "HTTP 403"
    ],
    [
     "http://www.cpiamontagna.it/",
-    "ConnectionError"
+    "HTTP 403"
    ],
    [
     "https://cpiamontagna.it/",
-    "ConnectionError"
+    "HTTP 403"
    ],
    [
     "http://cpiamontagna.it/",
-    "ConnectionError"
+    "HTTP 403"
    ]
   ]
  },
@@ -2213,25 +2213,14 @@
  "BOSL02000A": {
   "dns_pubblico": "si",
   "dns_runner": true,
-  "err": "HTTP 509",
-  "motivo": "risponde ma con errore: HTTP 404",
+  "err": "SSLError",
+  "motivo": "recuperato",
+  "nuovo": "https://www.liceoarcangeli.edu.it/",
   "sito": "https://www.liceoarcangeli.edu.it/",
   "tentativi": [
    [
     "https://www.liceoarcangeli.edu.it/",
-    "HTTP 404"
-   ],
-   [
-    "http://www.liceoarcangeli.edu.it/",
-    "HTTP 404"
-   ],
-   [
-    "https://liceoarcangeli.edu.it/",
-    "HTTP 404"
-   ],
-   [
-    "http://liceoarcangeli.edu.it/",
-    "HTTP 404"
+    "OK"
    ]
   ]
  },
@@ -3792,7 +3781,7 @@
   ]
  },
  "MOMM173008": {
-  "dns_pubblico": "vuoto",
+  "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
   "motivo": "recuperato",
@@ -6568,7 +6557,7 @@
   ]
  },
  "RAIC810006": {
-  "dns_pubblico": "vuoto",
+  "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
   "motivo": "recuperato",
@@ -8985,20 +8974,6 @@
    ]
   ]
  },
- "TVIC825004": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.iccordignano.edu.it/",
-  "sito": "https://www.iccordignano.edu.it/",
-  "tentativi": [
-   [
-    "https://www.iccordignano.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "TVIC832007": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -9685,6 +9660,14 @@
    ]
   ]
  },
+ "TVMM140004": {
+  "dns_pubblico": "vuoto",
+  "dns_runner": false,
+  "err": "ConnectionError",
+  "motivo": "nessuna variante risolve",
+  "sito": "https://cpiatv1.edu.it/",
+  "tentativi": []
+ },
  "TVRH03000V": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -10254,11 +10237,11 @@
    ],
    [
     "https://www.icaquileia.it/",
-    "ConnectionError"
+    "pagina non scolastica"
    ],
    [
     "http://www.icaquileia.it/",
-    "ConnectionError"
+    "pagina non scolastica"
    ]
   ]
  },
