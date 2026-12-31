@@ -1157,7 +1157,7 @@
    ],
    [
     "http://istitutodonadoni.it/",
-    "sito non ancora pubblicato"
+    "ConnectTimeout"
    ]
   ]
  },
@@ -3315,6 +3315,20 @@
    ]
   ]
  },
+ "BSIS001009": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.iistassara.edu.it/",
+  "sito": "https://www.iistassara.edu.it/",
+  "tentativi": [
+   [
+    "https://www.iistassara.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "BSIS00400R": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -3325,6 +3339,20 @@
   "tentativi": [
    [
     "https://www.istitutoperlasca.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "BSIS007008": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.istitutomeneghini.edu.it/",
+  "sito": "https://www.istitutomeneghini.edu.it/",
+  "tentativi": [
+   [
+    "https://www.istitutomeneghini.edu.it/",
     "OK"
    ]
   ]
@@ -3415,6 +3443,20 @@
    ]
   ]
  },
+ "BSIS02700D": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.olivelliputelli.edu.it/",
+  "sito": "https://www.olivelliputelli.edu.it/",
+  "tentativi": [
+   [
+    "https://www.olivelliputelli.edu.it/",
+    "OK"
+   ]
+  ]
+ },
  "BSIS03400L": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -3500,6 +3542,20 @@
   "tentativi": [
    [
     "https://www.liceocalini.edu.it/",
+    "OK"
+   ]
+  ]
+ },
+ "BSPS03000P": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "ConnectTimeout",
+  "motivo": "recuperato",
+  "nuovo": "https://www.liceogolgi.edu.it/",
+  "sito": "https://www.liceogolgi.edu.it/",
+  "tentativi": [
+   [
+    "https://www.liceogolgi.edu.it/",
     "OK"
    ]
   ]
@@ -5836,13 +5892,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 509",
-  "motivo": "recuperato",
-  "nuovo": "https://www.iccertosa.edu.it/",
+  "motivo": "risponde ma con errore: HTTP 404",
   "sito": "https://www.iccertosa.edu.it/",
   "tentativi": [
    [
     "https://www.iccertosa.edu.it/",
-    "OK"
+    "HTTP 404"
+   ],
+   [
+    "http://www.iccertosa.edu.it/",
+    "HTTP 404"
+   ],
+   [
+    "https://iccertosa.edu.it/",
+    "HTTP 404"
+   ],
+   [
+    "http://iccertosa.edu.it/",
+    "HTTP 404"
    ]
   ]
  },
@@ -9282,20 +9349,6 @@
    ]
   ]
  },
- "MIIS07200D": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "SSLError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.severi-correnti.edu.it/",
-  "sito": "https://www.severi-correnti.edu.it/",
-  "tentativi": [
-   [
-    "https://www.severi-correnti.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "MIIS07700L": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -9307,31 +9360,6 @@
    [
     "https://www.galilux.edu.it/",
     "OK"
-   ]
-  ]
- },
- "MIIS082004": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 202",
-  "motivo": "il server non risponde (spento o blocca l'estero)",
-  "sito": "https://giorgimi.edu.it/",
-  "tentativi": [
-   [
-    "https://www.giorgimi.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://www.giorgimi.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "https://giorgimi.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://giorgimi.edu.it/",
-    "ConnectionError"
    ]
   ]
  },
@@ -9416,20 +9444,6 @@
    ]
   ]
  },
- "MIPC140005": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "SSLError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.liceoquasimodo.edu.it/",
-  "sito": "https://www.liceoquasimodo.edu.it/",
-  "tentativi": [
-   [
-    "https://www.liceoquasimodo.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "MIPC20000G": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -9511,47 +9525,6 @@
    [
     "https://www.liceobottoni.edu.it/",
     "OK"
-   ]
-  ]
- },
- "MIPS25000Q": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "HTTP 202",
-  "motivo": "risponde ma con errore: ConnectionError",
-  "sito": "https://www.liceobramante.edu.it/",
-  "tentativi": [
-   [
-    "https://www.liceobramante.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://www.liceobramante.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "https://liceobramante.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://liceobramante.edu.it/",
-    "ConnectionError"
-   ],
-   [
-    "https://www.liceobramante.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://www.liceobramante.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "https://liceobramante.it/",
-    "pagina non scolastica"
-   ],
-   [
-    "http://liceobramante.it/",
-    "pagina non scolastica"
    ]
   ]
  },
@@ -9921,20 +9894,6 @@
    ]
   ]
  },
- "MNIC813002": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icportomantovano.edu.it/",
-  "sito": "https://www.icportomantovano.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icportomantovano.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "MNIC81400T": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -10170,20 +10129,6 @@
    ]
   ]
  },
- "MNIC82700X": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.iccastellucchio.edu.it/",
-  "sito": "https://www.iccastellucchio.edu.it/",
-  "tentativi": [
-   [
-    "https://www.iccastellucchio.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "MNIC82800Q": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -10234,20 +10179,6 @@
    ]
   ]
  },
- "MNIC83100G": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "SSLError",
-  "motivo": "recuperato",
-  "nuovo": "https://icparazziviadana.edu.it/",
-  "sito": "https://icparazziviadana.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icparazziviadana.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "MNIC834003": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -10270,20 +10201,6 @@
    [
     "http://icsanbenedettopo.edu.it/",
     "HTTP 403"
-   ]
-  ]
- },
- "MNIC83500V": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://icgonzaga.edu.it/",
-  "sito": "https://icgonzaga.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icgonzaga.edu.it/",
-    "OK"
    ]
   ]
  },
@@ -10410,16 +10327,16 @@
    ]
   ]
  },
- "NOEE00700R": {
+ "NOIC80900A": {
   "dns_pubblico": "si",
   "dns_runner": true,
-  "err": "ConnectionError",
+  "err": "HTTP 401",
   "motivo": "recuperato",
-  "nuovo": "https://convittonovara.edu.it/",
-  "sito": "https://convittonovara.edu.it/",
+  "nuovo": "https://www.ramati.edu.it/",
+  "sito": "https://www.ramati.edu.it/",
   "tentativi": [
    [
-    "https://www.convittonovara.edu.it/",
+    "https://www.ramati.edu.it/",
     "OK"
    ]
   ]
@@ -10502,20 +10419,6 @@
    ]
   ]
  },
- "NOIC83100G": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://www.icbottacchinovara.edu.it/",
-  "sito": "https://www.icbottacchinovara.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icbottacchinovara.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "NOIS00300G": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -10530,20 +10433,6 @@
    ]
   ]
  },
- "NOMM00800G": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://convittonovara.edu.it/",
-  "sito": "https://convittonovara.edu.it/",
-  "tentativi": [
-   [
-    "https://www.convittonovara.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "NOPC07000L": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -10554,20 +10443,6 @@
   "tentativi": [
    [
     "https://www.liceoclassiconovara.it/",
-    "OK"
-   ]
-  ]
- },
- "NOPS07000Q": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://convittonovara.edu.it/",
-  "sito": "https://convittonovara.edu.it/",
-  "tentativi": [
-   [
-    "https://www.convittonovara.edu.it/",
     "OK"
    ]
   ]
@@ -10610,20 +10485,6 @@
   "tentativi": [
    [
     "https://www.itdavinci.it/",
-    "OK"
-   ]
-  ]
- },
- "NOVC010008": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://convittonovara.edu.it/",
-  "sito": "https://convittonovara.edu.it/",
-  "tentativi": [
-   [
-    "https://www.convittonovara.edu.it/",
     "OK"
    ]
   ]
@@ -11782,20 +11643,6 @@
    ]
   ]
  },
- "TOIC86200P": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.ic66martirigrugliasco.edu.it/",
-  "sito": "https://www.ic66martirigrugliasco.edu.it/",
-  "tentativi": [
-   [
-    "https://www.ic66martirigrugliasco.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "TOIC86300E": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -12358,20 +12205,6 @@
    ]
   ]
  },
- "TORI04000L": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://ipsiabirago.edu.it/",
-  "sito": "https://ipsiabirago.edu.it/",
-  "tentativi": [
-   [
-    "https://www.ipsiabirago.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "TOSL01000C": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -12667,20 +12500,6 @@
    ]
   ]
  },
- "VAIC84000Q": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://icgalvaligi.edu.it/",
-  "sito": "https://icgalvaligi.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icgalvaligi.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "VAIC84100G": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -12937,20 +12756,6 @@
    ]
   ]
  },
- "VAIC872007": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectTimeout",
-  "motivo": "recuperato",
-  "nuovo": "https://icvarese3.edu.it/",
-  "sito": "https://icvarese3.edu.it/",
-  "tentativi": [
-   [
-    "https://www.icvarese3.edu.it/",
-    "OK"
-   ]
-  ]
- },
  "VAIC880006": {
   "dns_pubblico": "no",
   "dns_runner": false,
@@ -12986,20 +12791,6 @@
   "tentativi": [
    [
     "https://www.isisluino.edu.it/",
-    "OK"
-   ]
-  ]
- },
- "VAIS00400R": {
-  "dns_pubblico": "si",
-  "dns_runner": true,
-  "err": "ConnectionError",
-  "motivo": "recuperato",
-  "nuovo": "https://www.isisbisuschio.edu.it/",
-  "sito": "https://www.isisbisuschio.edu.it/",
-  "tentativi": [
-   [
-    "https://www.isisbisuschio.edu.it/",
     "OK"
    ]
   ]
