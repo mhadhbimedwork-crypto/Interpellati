@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31T09:49:54+01:00",
- "stato": "attenzione",
+ "aggiornato": "2026-12-31T10:30:57+01:00",
+ "stato": "allarme",
  "canarini": [
   {
    "nome": "scuolainterpelli.it (aggregatore nazionale)",
@@ -42,8 +42,9 @@
    "nome": "UST Foggia (feed RSS)",
    "min": 1,
    "url": "https://www.ustfoggia.it/feed/",
-   "trovati": 4,
-   "esito": "ok"
+   "trovati": 0,
+   "esito": "formato cambiato?",
+   "motivo": "pagina letta (18351 byte) ma solo 0 avvisi (minimo 1)"
   },
   {
    "nome": "InterpelloWeb (piattaforma scuole)",
@@ -60,6 +61,13 @@
    "fonte": "UST Venezia (tabella con link Spaggiari)",
    "motivo": "ultimo aggiornamento dichiarato 2026-10-06: l'ufficio pubblica altrove",
    "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/"
+  },
+  {
+   "gravita": "allarme",
+   "tipo": "canarino: formato cambiato?",
+   "fonte": "UST Foggia (feed RSS)",
+   "motivo": "pagina letta (18351 byte) ma solo 0 avvisi (minimo 1)",
+   "url": "https://www.ustfoggia.it/feed/"
   },
   {
    "gravita": "attenzione",
