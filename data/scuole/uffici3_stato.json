@@ -7,10 +7,10 @@
 "errore": "HTTP 404"
 },
 "https://interpelloweb.it/interpelli-supplenze/": {
-"grezzi": 1,
+"grezzi": 0,
 "scartati": [],
 "provincia": null,
-"avvisi": 1,
+"avvisi": 0,
 "errore": null
 },
 "https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
@@ -20,19 +20,19 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lucca",
-"avvisi": 0,
-"errore": "HTTP 404"
-},
 "https://pr.istruzioneer.gov.it/feed/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Parma",
 "avvisi": 0,
 "errore": null
+},
+"http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lucca",
+"avvisi": 0,
+"errore": "HTTP 404"
 },
 "https://sondrio.istruzionelombardia.gov.it/": {
 "grezzi": 0,
@@ -59,13 +59,6 @@
 "avvisi": 3,
 "errore": null
 },
-"https://uspistruzione.fr.it/wp2/feed/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": "Frosinone",
-"avvisi": 1,
-"errore": null
-},
 "https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
 "grezzi": 0,
 "scartati": [],
@@ -73,19 +66,19 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
+"https://uspistruzione.fr.it/wp2/feed/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": "Frosinone",
+"avvisi": 1,
+"errore": null
+},
 "https://www.csanuoro.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Nuoro",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
-},
-"https://www.istruzione.umbria.it/feed/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": null,
-"avvisi": 0,
-"errore": null
 },
 "https://ct.usr.sicilia.it/": {
 "grezzi": 6,
@@ -99,6 +92,23 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.istruzione.umbria.it/feed/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": null,
+"avvisi": 0,
+"errore": null
+},
+"https://venezia.istruzioneveneto.gov.it/": {
+"grezzi": 2,
+"scartati": [
+"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
+"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
+],
+"provincia": "Venezia",
+"avvisi": 0,
+"errore": null
+},
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -107,13 +117,6 @@
 "errore": null
 },
 "https://www.istruzionepiemonte.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
@@ -141,14 +144,22 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://venezia.istruzioneveneto.gov.it/": {
-"grezzi": 2,
-"scartati": [
-"https://venezia.istruzioneveneto.gov.it/20261110_34619/",
-"https://twitter.com/home?status=Disponibilità per il X turno di supplenze – personale docente della scuola del"
-],
-"provincia": "Venezia",
+"https://www.istruzionepiemonte.it/biella/interpelli-supplenze/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Biella",
 "avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
+"https://mo.istruzioneer.gov.it/": {
+"grezzi": 19,
+"scartati": [
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/"
+],
+"provincia": "Modena",
+"avvisi": 16,
 "errore": null
 },
 "https://www.istruzioneimperia.gov.it/pagine/interpelli---imperia": {
@@ -157,17 +168,6 @@
 "provincia": "Imperia",
 "avvisi": 0,
 "errore": "HTTP 404"
-},
-"https://mo.istruzioneer.gov.it/": {
-"grezzi": 20,
-"scartati": [
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/"
-],
-"provincia": "Modena",
-"avvisi": 17,
-"errore": null
 },
 "https://www.toscana-istruzione.it/": {
 "grezzi": 0,
@@ -219,18 +219,6 @@
 "avvisi": 52,
 "errore": null
 },
-"https://www.istruzionechietipescara.it/": {
-"grezzi": 8,
-"scartati": [
-"https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F30",
-"https://www.addtoany.com/add_to/whatsapp?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F30",
-"https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F30%2F",
-"https://www.addtoany.com/add_to/copy_link?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F3"
-],
-"provincia": "Chieti",
-"avvisi": 4,
-"errore": null
-},
 "https://www.usplatina.it/wp/": {
 "grezzi": 0,
 "scartati": [],
@@ -245,6 +233,25 @@
 "avvisi": 12,
 "errore": null
 },
+"http://www.uspmc.sinp.net/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Macerata",
+"avvisi": 0,
+"errore": "ConnectTimeout"
+},
+"https://www.istruzionechietipescara.it/": {
+"grezzi": 8,
+"scartati": [
+"https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F30",
+"https://www.addtoany.com/add_to/whatsapp?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F30",
+"https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F30%2F",
+"https://www.addtoany.com/add_to/copy_link?linkurl=https%3A%2F%2Fwww.istruzionechietipescara.it%2F2026%2F12%2F3"
+],
+"provincia": "Chieti",
+"avvisi": 4,
+"errore": null
+},
 "https://www.ufficioscolasticoprovinciale.pistoia.it/": {
 "grezzi": 947,
 "scartati": [
@@ -257,13 +264,6 @@
 "avvisi": 29,
 "errore": null
 },
-"http://www.uspmc.sinp.net/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Macerata",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.uspascolipiceno.it/wordpress/interpelli/": {
 "grezzi": 16,
 "scartati": [
@@ -274,6 +274,13 @@
 ],
 "provincia": "Fermo",
 "avvisi": 1,
+"errore": null
+},
+"https://www.usptaranto.it/": {
+"grezzi": 10,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 10,
 "errore": null
 },
 "https://www.ustlecce.it/": {
@@ -288,13 +295,6 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 10,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 10,
-"errore": null
-},
 "https://www.usrfvg.gov.it/feed/": {
 "grezzi": 0,
 "scartati": [],
@@ -302,18 +302,18 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
-"errore": null
-},
 "https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti/": {
 "grezzi": 40,
 "scartati": [],
 "provincia": "Cremona",
 "avvisi": 40,
+"errore": null
+},
+"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
 "errore": null
 },
 "https://www.mim.gov.it/web/milano/interpelli-ricerca-supplenti": {
