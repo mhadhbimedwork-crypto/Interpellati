@@ -13,24 +13,17 @@
 "avvisi": 0,
 "errore": null
 },
-"http://www.ustlucca.it/": {
+"https://lodi.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Lucca",
+"provincia": "Lodi",
 "avvisi": 0,
-"errore": null
+"errore": "SSLError"
 },
 "https://milano.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Milano",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://lodi.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lodi",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -62,19 +55,21 @@
 "avvisi": 1,
 "errore": null
 },
+"http://www.ustlucca.it/": {
+"grezzi": 4,
+"scartati": [
+"https://ustlucca.it/interpello-n-1-incarico-scuola-dellinfanzia-posto-di-sostegno/"
+],
+"provincia": "Lucca",
+"avvisi": 3,
+"errore": null
+},
 "https://win.istruzioneverona.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Verona",
 "avvisi": 0,
 "errore": "ConnectionError"
-},
-"https://www.csaimperia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Imperia",
-"avvisi": 0,
-"errore": null
 },
 "https://venezia.istruzioneveneto.gov.it/": {
 "grezzi": 2,
@@ -86,15 +81,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://tp.usr.sicilia.it/": {
-"grezzi": 12,
-"scartati": [
-"https://tp.usr.sicilia.it/pubblicazione-bollettino-n-10-del-31-12-2026-nomine-a-tempo-determinato-docenti-a-s-",
-"https://twitter.com/home?status=Avviso finalizzato al reclutamento di docenti fuori graduatoria per la C.d.C. ",
-"https://tp.usr.sicilia.it/category/personale-scuola/interpelli/"
-],
-"provincia": "Trapani",
-"avvisi": 9,
+"https://www.csaimperia.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Imperia",
+"avvisi": 0,
 "errore": null
 },
 "https://cl-en.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/": {
@@ -116,6 +107,29 @@
 "avvisi": 15,
 "errore": null
 },
+"https://fe.istruzioneer.gov.it/category/assunzioni-e-concorsi/interpelli_docenti/": {
+"grezzi": 8,
+"scartati": [
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/",
+"https://fe.istruzioneer.gov.it/"
+],
+"provincia": "Ferrara",
+"avvisi": 0,
+"errore": null
+},
+"https://tp.usr.sicilia.it/": {
+"grezzi": 12,
+"scartati": [
+"https://tp.usr.sicilia.it/pubblicazione-bollettino-n-10-del-31-12-2026-nomine-a-tempo-determinato-docenti-a-s-",
+"https://twitter.com/home?status=Avviso finalizzato al reclutamento di docenti fuori graduatoria per la C.d.C. ",
+"https://tp.usr.sicilia.it/category/personale-scuola/interpelli/"
+],
+"provincia": "Trapani",
+"avvisi": 9,
+"errore": null
+},
 "https://www.istruzionepiacenza.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -127,13 +141,6 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Latina",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -151,24 +158,12 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://fe.istruzioneer.gov.it/category/assunzioni-e-concorsi/interpelli_docenti/": {
-"grezzi": 10,
-"scartati": [
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/",
-"https://fe.istruzioneer.gov.it/"
-],
-"provincia": "Ferrara",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionesavona.it/": {
+"https://www.istruzionepiemonte.it/latina-didaxis-xxxvi-2023-composizione-nominale-e-giochi-di-parole-nella-cultura-latina/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Savona",
+"provincia": "Latina",
 "avvisi": 0,
-"errore": null
+"errore": "robots.txt vieta il bot"
 },
 "https://re.istruzioneer.gov.it/category/docenti/": {
 "grezzi": 39,
@@ -182,33 +177,18 @@
 "avvisi": 23,
 "errore": null
 },
+"https://www.istruzionesavona.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Savona",
+"avvisi": 0,
+"errore": null
+},
 "https://www.provincia.bz.it/formazione-lingue/scuola-italiana/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Bolzano",
 "avvisi": 0,
-"errore": null
-},
-"https://www.istruzione.calabria.it/vibovalentia/": {
-"grezzi": 8,
-"scartati": [
-"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
-"https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-int",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato",
-"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato"
-],
-"provincia": "Vibo Valentia",
-"avvisi": 0,
-"errore": null
-},
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/": {
-"grezzi": 11,
-"scartati": [
-"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
-"https://rovigo.istruzioneveneto.gov.it"
-],
-"provincia": "Rovigo",
-"avvisi": 9,
 "errore": null
 },
 "http://www.provveditoratostudiviterbo.it/DOCENTI/interpelli/INTERPELLIDOC.htm": {
@@ -223,12 +203,34 @@
 "avvisi": 0,
 "errore": null
 },
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/": {
+"grezzi": 11,
+"scartati": [
+"https://rovigo.istruzioneveneto.gov.it/category/5-interpelli/docenti-rovigo/",
+"https://rovigo.istruzioneveneto.gov.it"
+],
+"provincia": "Rovigo",
+"avvisi": 9,
+"errore": null
+},
 "https://www.uspbenevento.it/uat/category/interpelli-e-varie/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Benevento",
 "avvisi": 0,
 "errore": "HTTP 403"
+},
+"https://www.istruzione.calabria.it/vibovalentia/": {
+"grezzi": 8,
+"scartati": [
+"https://www.istruzione.calabria.it/vibovalentia/category/us/doc/",
+"https://www.istruzione.calabria.it/vibovalentia/category/ccn/https-www-istruzione-calabria-it-vibovalentia-int",
+"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato",
+"https://www.istruzione.calabria.it/vibovalentia/personale-docente-interpello-per-supplenza-a-tempo-determinato"
+],
+"provincia": "Vibo Valentia",
+"avvisi": 0,
+"errore": null
 },
 "https://www.istruzioneimperia.gov.it/": {
 "grezzi": 0,
@@ -270,30 +272,11 @@
 "avvisi": 15,
 "errore": null
 },
-"https://www.istruzione-ancona.it/category/docenti/": {
-"grezzi": 68,
-"scartati": [
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
-"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
-"https://www.istruzione-ancona.it/interpello-preventivo-i-c-mario-giacomelli-di-senigallia-scuola-dellinfanzia-",
-"https://www.istruzione-ancona.it/author/veroli/"
-],
-"provincia": "Ancona",
-"avvisi": 0,
-"errore": null
-},
 "https://www.mim.gov.it/web/lecco/interpelli-ricerca-supplenti": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecco",
 "avvisi": 0,
-"errore": null
-},
-"https://www.uspsi.it/": {
-"grezzi": 66,
-"scartati": [],
-"provincia": "Siena",
-"avvisi": 66,
 "errore": null
 },
 "https://www.uat-napoli.it/tag/interpelli-personale-docente/": {
@@ -308,14 +291,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.uspascolipiceno.it/": {
-"grezzi": 5,
-"scartati": [
-"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
-"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/"
-],
-"provincia": "Fermo",
-"avvisi": 3,
+"https://www.uspsi.it/": {
+"grezzi": 66,
+"scartati": [],
+"provincia": "Siena",
+"avvisi": 66,
 "errore": null
 },
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
@@ -328,6 +308,28 @@
 ],
 "provincia": "Ragusa",
 "avvisi": 7,
+"errore": null
+},
+"https://www.istruzione-ancona.it/category/docenti/": {
+"grezzi": 68,
+"scartati": [
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-infanzia/",
+"https://www.istruzione-ancona.it/category/docenti/interpelli/interpelli-primaria/",
+"https://www.istruzione-ancona.it/interpello-preventivo-i-c-mario-giacomelli-di-senigallia-scuola-dellinfanzia-",
+"https://www.istruzione-ancona.it/author/veroli/"
+],
+"provincia": "Ancona",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uspascolipiceno.it/": {
+"grezzi": 5,
+"scartati": [
+"https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
+"https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/"
+],
+"provincia": "Fermo",
+"avvisi": 3,
 "errore": null
 },
 "https://www.ustfoggia.it/": {
