@@ -119,7 +119,7 @@
    ],
    [
     "http://www.zoldoscuola.eu/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "https://zoldoscuola.eu/",
@@ -127,7 +127,7 @@
    ],
    [
     "http://zoldoscuola.eu/",
-    "ConnectTimeout"
+    "ConnectionError"
    ]
   ]
  },
@@ -873,24 +873,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "non raggiungibile",
-  "motivo": "risponde ma con errore: pagina non scolastica",
+  "motivo": "risponde ma con errore: ConnectTimeout",
   "sito": "https://www.icminerbio.it/",
   "tentativi": [
    [
     "https://www.icminerbio.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "http://www.icminerbio.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "https://icminerbio.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "http://icminerbio.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "https://www.icminerbio.edu.it/",
@@ -1828,24 +1828,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "SSLError",
-  "motivo": "risponde ma con errore: SSLError",
+  "motivo": "risponde ma con errore: ConnectTimeout",
   "sito": "https://www.paolinicassiano.it/",
   "tentativi": [
    [
     "https://www.paolinicassiano.it/",
-    "SSLError"
+    "ConnectTimeout"
    ],
    [
     "http://www.paolinicassiano.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "https://paolinicassiano.it/",
-    "SSLError"
+    "ConnectTimeout"
    ],
    [
     "http://paolinicassiano.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "https://www.paolinicassiano.edu.it/",
@@ -3012,6 +3012,47 @@
    ]
   ]
  },
+ "MOEE06000A": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 500",
+  "motivo": "risponde ma con errore: HTTP 500",
+  "sito": "https://www.direzionedidattica-vignola.edu.it/",
+  "tentativi": [
+   [
+    "https://www.direzionedidattica-vignola.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "http://www.direzionedidattica-vignola.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://direzionedidattica-vignola.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "http://direzionedidattica-vignola.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://www.direzionedidattica-vignola.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.direzionedidattica-vignola.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://direzionedidattica-vignola.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://direzionedidattica-vignola.it/",
+    "HTTP 500"
+   ]
+  ]
+ },
  "MOIC803004": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -3629,6 +3670,47 @@
    ]
   ]
  },
+ "MOIS00200C": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 500",
+  "motivo": "risponde ma con errore: HTTP 500",
+  "sito": "https://www.istitutolevi.edu.it/",
+  "tentativi": [
+   [
+    "https://www.istitutolevi.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "http://www.istitutolevi.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://istitutolevi.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "http://istitutolevi.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://www.istitutolevi.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://www.istitutolevi.it/",
+    "ConnectionError"
+   ],
+   [
+    "https://istitutolevi.it/",
+    "ConnectTimeout"
+   ],
+   [
+    "http://istitutolevi.it/",
+    "ConnectionError"
+   ]
+  ]
+ },
  "MOIS003008": {
   "dns_pubblico": "si",
   "dns_runner": true,
@@ -3861,6 +3943,47 @@
    [
     "https://www.liceoformiggini.edu.it/",
     "OK"
+   ]
+  ]
+ },
+ "MORC08000G": {
+  "dns_pubblico": "si",
+  "dns_runner": true,
+  "err": "HTTP 500",
+  "motivo": "risponde ma con errore: HTTP 500",
+  "sito": "https://www.cattaneodeledda.edu.it/",
+  "tentativi": [
+   [
+    "https://www.cattaneodeledda.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "http://www.cattaneodeledda.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://cattaneodeledda.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "http://cattaneodeledda.edu.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://www.cattaneodeledda.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://www.cattaneodeledda.it/",
+    "HTTP 500"
+   ],
+   [
+    "https://cattaneodeledda.it/",
+    "ConnectionError"
+   ],
+   [
+    "http://cattaneodeledda.it/",
+    "HTTP 500"
    ]
   ]
  },
@@ -5598,13 +5721,24 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "senza sito MIM",
-  "motivo": "recuperato",
-  "nuovo": "https://convittomagarottopd.edu.it/",
+  "motivo": "risponde ma con errore: pagina non scolastica",
   "sito": "https://www.convittomagarottopd.edu.it/",
   "tentativi": [
    [
     "https://www.convittomagarottopd.edu.it/",
-    "OK"
+    "pagina non scolastica"
+   ],
+   [
+    "http://www.convittomagarottopd.edu.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "https://convittomagarottopd.edu.it/",
+    "pagina non scolastica"
+   ],
+   [
+    "http://convittomagarottopd.edu.it/",
+    "pagina non scolastica"
    ]
   ]
  },
@@ -8427,7 +8561,7 @@
    ],
    [
     "http://www.liceorosmini.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "https://liceorosmini.it/",
@@ -8435,7 +8569,7 @@
    ],
    [
     "http://liceorosmini.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ]
   ]
  },
@@ -8471,7 +8605,8 @@
   "dns_pubblico": "si",
   "dns_runner": true,
   "err": "HTTP 404",
-  "motivo": "risponde ma con errore: ConnectionError",
+  "motivo": "recuperato",
+  "nuovo": "http://www.istitutodellearti.tn.it/",
   "sito": "http://www.istitutodellearti.tn.it/",
   "tentativi": [
    [
@@ -8480,15 +8615,7 @@
    ],
    [
     "http://www.istitutodellearti.tn.it/",
-    "HTTP 404"
-   ],
-   [
-    "https://istitutodellearti.tn.it/",
-    "ConnectionError"
-   ],
-   [
-    "http://istitutodellearti.tn.it/",
-    "HTTP 404"
+    "OK"
    ]
   ]
  },
@@ -9350,7 +9477,7 @@
    ],
    [
     "https://www.icpievedelgrappa.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "http://www.icpievedelgrappa.it/",
@@ -9358,7 +9485,7 @@
    ],
    [
     "https://icpievedelgrappa.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "http://icpievedelgrappa.it/",
@@ -11143,19 +11270,19 @@
    ],
    [
     "https://www.icchioggia2.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "http://www.icchioggia2.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "https://icchioggia2.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ],
    [
     "http://icchioggia2.it/",
-    "pagina non scolastica"
+    "ConnectTimeout"
    ]
   ]
  },
@@ -11852,11 +11979,11 @@
    ],
    [
     "https://www.icfogazzarotrissino.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "http://www.icfogazzarotrissino.it/",
-    "ConnectTimeout"
+    "ConnectionError"
    ],
    [
     "https://icfogazzarotrissino.it/",
@@ -12395,19 +12522,19 @@
    ],
    [
     "https://www.icmonticello.it/",
-    "HTTP 500"
+    "pagina non scolastica"
    ],
    [
     "http://www.icmonticello.it/",
-    "HTTP 500"
+    "pagina non scolastica"
    ],
    [
     "https://icmonticello.it/",
-    "HTTP 500"
+    "pagina non scolastica"
    ],
    [
     "http://icmonticello.it/",
-    "HTTP 500"
+    "pagina non scolastica"
    ]
   ]
  },
