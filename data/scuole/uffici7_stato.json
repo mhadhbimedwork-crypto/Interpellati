@@ -6,12 +6,12 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
-"https://atavellino.it/": {
+"https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Avellino",
+"provincia": "Como",
 "avvisi": 0,
-"errore": null
+"errore": "SSLError"
 },
 "https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
@@ -27,13 +27,6 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://como.istruzionelombardia.gov.it/argomento/altre-comunicazioni/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Como",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://rn.istruzioneer.gov.it/feed/": {
 "grezzi": 0,
 "scartati": [],
@@ -41,17 +34,10 @@
 "avvisi": 0,
 "errore": null
 },
-"https://uat-salerno.it/": {
+"https://atavellino.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Salerno",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://ustlucca.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lucca",
+"provincia": "Avellino",
 "avvisi": 0,
 "errore": null
 },
@@ -74,6 +60,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://uat-salerno.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Salerno",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://sr.usr.sicilia.it/tag/interpelli/": {
 "grezzi": 2,
 "scartati": [
@@ -93,18 +86,6 @@
 ],
 "provincia": "Caltanissetta",
 "avvisi": 9,
-"errore": null
-},
-"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
-"grezzi": 4,
-"scartati": [
-"https://www.istruzione.calabria.it/catanzaro/category/reclutamento/gps/",
-"https://www.istruzione.calabria.it/catanzaro/aoouspcz0013606-30-12-2026/",
-"https://www.istruzione.calabria.it/catanzaro/aoouspcz0013606-30-12-2026/",
-"https://www.istruzione.calabria.it/catanzaro/aoouspcz0013606-30-12-2026/"
-],
-"provincia": "Catanzaro",
-"avvisi": 0,
 "errore": null
 },
 "http://www.usppesarourbino.it/category/interpelli/": {
@@ -128,19 +109,15 @@
 "avvisi": 6,
 "errore": null
 },
-"https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": null
-},
-"https://www.csateramo.it/wpusp/archive/category/news": {
-"grezzi": 1,
+"https://www.istruzione.calabria.it/catanzaro/category/nca/": {
+"grezzi": 4,
 "scartati": [
-"https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-da-gps-a-s-20262027-turno-n-17-del-301"
+"https://www.istruzione.calabria.it/catanzaro/category/reclutamento/gps/",
+"https://www.istruzione.calabria.it/catanzaro/aoouspcz0013606-30-12-2026/",
+"https://www.istruzione.calabria.it/catanzaro/aoouspcz0013606-30-12-2026/",
+"https://www.istruzione.calabria.it/catanzaro/aoouspcz0013606-30-12-2026/"
 ],
-"provincia": "Teramo",
+"provincia": "Catanzaro",
 "avvisi": 0,
 "errore": null
 },
@@ -172,10 +149,47 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
+"https://www.csateramo.it/wpusp/archive/category/news": {
+"grezzi": 1,
+"scartati": [
+"https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-da-gps-a-s-20262027-turno-n-17-del-301"
+],
+"provincia": "Teramo",
+"avvisi": 0,
+"errore": null
+},
+"https://ustlucca.it/": {
+"grezzi": 4,
+"scartati": [
+"https://ustlucca.it/interpello-n-1-incarico-scuola-dellinfanzia-posto-di-sostegno/"
+],
+"provincia": "Lucca",
+"avvisi": 3,
+"errore": null
+},
 "https://www.istruzionerovigo.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Rovigo",
+"avvisi": 0,
+"errore": null
+},
+"https://verona.istruzioneveneto.gov.it/index.php/interpelli-2026-2027/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": null
+},
+"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
+"grezzi": 6,
+"scartati": [
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/",
+"https://fc.istruzioneer.gov.it/"
+],
+"provincia": "Forlì-Cesena",
 "avvisi": 0,
 "errore": null
 },
@@ -198,6 +212,13 @@
 "avvisi": 1,
 "errore": null
 },
+"https://www.istruzionegenova.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Genova",
+"avvisi": 0,
+"errore": null
+},
 "https://www.atpromaistruzione.it/atp/category/reclutamento/interpelli-personale-docente/": {
 "grezzi": 26,
 "scartati": [
@@ -210,22 +231,10 @@
 "avvisi": 12,
 "errore": null
 },
-"https://fc.istruzioneer.gov.it/category/interpelli-a-s-2024-25/": {
-"grezzi": 8,
-"scartati": [
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/",
-"https://fc.istruzioneer.gov.it/"
-],
-"provincia": "Forlì-Cesena",
-"avvisi": 0,
-"errore": null
-},
-"https://www.istruzionegenova.gov.it/": {
+"https://www.usppesarourbino.it/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Genova",
+"provincia": "Pesaro e Urbino",
 "avvisi": 0,
 "errore": null
 },
@@ -259,13 +268,6 @@
 "avvisi": 5,
 "errore": null
 },
-"https://www.usppesarourbino.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Pesaro e Urbino",
-"avvisi": 0,
-"errore": null
-},
 "https://www.uat-caserta.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -285,6 +287,13 @@
 "avvisi": 4,
 "errore": null
 },
+"https://www.usp-rieti.it/interpelli/": {
+"grezzi": 11,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 11,
+"errore": null
+},
 "https://www.uspbari.it/": {
 "grezzi": 36,
 "scartati": [
@@ -295,13 +304,6 @@
 ],
 "provincia": "Bari",
 "avvisi": 9,
-"errore": null
-},
-"https://www.usp-rieti.it/interpelli/": {
-"grezzi": 11,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 11,
 "errore": null
 },
 "https://www.ustlecce.it/index.php/interpelli": {
