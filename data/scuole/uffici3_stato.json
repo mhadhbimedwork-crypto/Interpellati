@@ -6,13 +6,6 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lodi",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://interpelloweb.it/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
@@ -20,12 +13,12 @@
 "avvisi": 0,
 "errore": null
 },
-"https://pr.istruzioneer.gov.it/feed/": {
+"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Parma",
+"provincia": "Lodi",
 "avvisi": 0,
-"errore": null
+"errore": "SSLError"
 },
 "http://www.ustlucca.it/2024/11/21/interpello-per-supplenze-docenti/": {
 "grezzi": 0,
@@ -34,23 +27,19 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://pr.istruzioneer.gov.it/feed/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Parma",
+"avvisi": 0,
+"errore": null
+},
 "https://sondrio.istruzionelombardia.gov.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Sondrio",
 "avvisi": 0,
 "errore": "SSLError"
-},
-"https://rg.usr.sicilia.it/": {
-"grezzi": 6,
-"scartati": [
-"https://twitter.com/home?status=TERZO AVVISO DI INTERPELLO  Conferimento supplenza fuori graduatoria – Classe ",
-"https://rg.usr.sicilia.it/category/personale-scuola/interpelli-nazionali-a-t-d-docenti/",
-"https://docs.google.com/viewer?url=https%3A%2F%2Frg.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin%"
-],
-"provincia": "Ragusa",
-"avvisi": 3,
-"errore": null
 },
 "https://uspistruzione.fr.it/wp2/feed/": {
 "grezzi": 1,
@@ -59,26 +48,15 @@
 "avvisi": 1,
 "errore": null
 },
-"https://bo.istruzioneer.gov.it/": {
+"https://rg.usr.sicilia.it/": {
 "grezzi": 2,
-"scartati": [],
-"provincia": "Bologna",
-"avvisi": 2,
+"scartati": [
+"https://rg.usr.sicilia.it/terzo-avviso-di-interpello-conferimento-supplenza-fuori-graduatoria-classe-di-concor",
+"https://twitter.com/home?status=TERZO AVVISO DI INTERPELLO  Conferimento supplenza fuori graduatoria – Classe "
+],
+"provincia": "Ragusa",
+"avvisi": 0,
 "errore": null
-},
-"https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Verona",
-"avvisi": 0,
-"errore": "ConnectionError"
-},
-"https://www.csanuoro.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Nuoro",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
 },
 "https://ct.usr.sicilia.it/": {
 "grezzi": 6,
@@ -91,6 +69,27 @@
 "provincia": "Catania",
 "avvisi": 0,
 "errore": null
+},
+"https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Verona",
+"avvisi": 0,
+"errore": "ConnectionError"
+},
+"https://bo.istruzioneer.gov.it/": {
+"grezzi": 2,
+"scartati": [],
+"provincia": "Bologna",
+"avvisi": 2,
+"errore": null
+},
+"https://www.csanuoro.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Nuoro",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzione.umbria.it/feed/": {
 "grezzi": 0,
@@ -141,22 +140,23 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://mo.istruzioneer.gov.it/": {
-"grezzi": 17,
-"scartati": [
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/"
-],
-"provincia": "Modena",
-"avvisi": 15,
-"errore": null
-},
 "https://www.istruzioneimperia.gov.it/pagine/interpelli---imperia": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Imperia",
 "avvisi": 0,
 "errore": "HTTP 404"
+},
+"https://mo.istruzioneer.gov.it/": {
+"grezzi": 14,
+"scartati": [
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/"
+],
+"provincia": "Modena",
+"avvisi": 11,
+"errore": null
 },
 "https://venezia.istruzioneveneto.gov.it/": {
 "grezzi": 2,
@@ -166,13 +166,6 @@
 ],
 "provincia": "Venezia",
 "avvisi": 0,
-"errore": null
-},
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 4,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 4,
 "errore": null
 },
 "https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
@@ -185,6 +178,13 @@
 ],
 "provincia": null,
 "avvisi": 5,
+"errore": null
+},
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 3,
 "errore": null
 },
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
@@ -200,7 +200,7 @@
 "errore": null
 },
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
-"grezzi": 61,
+"grezzi": 44,
 "scartati": [
 "https://padova.istruzioneveneto.gov.it",
 "https://padova.istruzioneveneto.gov.it",
@@ -208,7 +208,7 @@
 "https://padova.istruzioneveneto.gov.it"
 ],
 "provincia": "Padova",
-"avvisi": 52,
+"avvisi": 37,
 "errore": null
 },
 "https://www.istruzionechietipescara.it/": {
@@ -251,18 +251,6 @@
 "avvisi": 6,
 "errore": null
 },
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
-"grezzi": 34,
-"scartati": [
-"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-f-berni-f-ferrucci-per-supplenza-scuola-inf",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-f-berni-f-ferrucci-per-supplenza-scuola-inf",
-"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-ics-rita-levi-montalcini-per-supplenza-n-1-post"
-],
-"provincia": "Pistoia",
-"avvisi": 24,
-"errore": null
-},
 "https://www.usr.sicilia.it/": {
 "grezzi": 8,
 "scartati": [
@@ -272,6 +260,18 @@
 ],
 "provincia": "Palermo",
 "avvisi": 5,
+"errore": null
+},
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/": {
+"grezzi": 27,
+"scartati": [
+"https://www.ufficioscolasticoprovinciale.pistoia.it/category/docenti/interpelli-docenti/",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-bonaccorso-da-montemagno-per-sup",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-bonaccorso-da-montemagno-per-sup",
+"https://www.ufficioscolasticoprovinciale.pistoia.it/interpello-preventivo-ics-bonaccorso-da-montemagno-per-sup"
+],
+"provincia": "Pistoia",
+"avvisi": 4,
 "errore": null
 },
 "https://www.mim.gov.it/web/nuoro/": {
@@ -332,13 +332,13 @@
 "errore": null
 },
 "https://www.mim.gov.it/web/varese/interpelli-ricerca-supplenti": {
-"grezzi": 28,
+"grezzi": 18,
 "scartati": [
 "https://www.mim.gov.it/web/varese/-/interpello-di-n-2-supplenze-aventi-le-seguenti-caratteristiche-n-1-posto-c",
 "https://www.mim.gov.it/web/varese/-/interpello-di-n-2-supplenze-aventi-le-seguenti-caratteristiche-n-1-posto-c"
 ],
 "provincia": "Varese",
-"avvisi": 26,
+"avvisi": 16,
 "errore": null
 }
 }
