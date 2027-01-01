@@ -6,6 +6,20 @@
 "avvisi": 0,
 "errore": "ConnectionError"
 },
+"https://como.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Como",
+"avvisi": 0,
+"errore": "SSLError"
+},
+"https://monza.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Monza e Brianza",
+"avvisi": 0,
+"errore": "SSLError"
+},
 "https://istruzione.umbria.it/interpello-personale-scolastico/": {
 "grezzi": 0,
 "scartati": [],
@@ -17,20 +31,6 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Brescia",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://monza.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Monza e Brianza",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://como.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Como",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -48,6 +48,18 @@
 "avvisi": 0,
 "errore": null
 },
+"https://sr.usr.sicilia.it/": {
+"grezzi": 11,
+"scartati": [
+"https://twitter.com/home?status=Interpello Nazionale finalizzato al reclutamento di docenti forniti della spec",
+"https://www.facebook.com/sharer/sharer.php?u=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpello-naz",
+"https://www.linkedin.com/sharing/share-offsite/?url=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpe",
+"https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/gps/"
+],
+"provincia": "Siracusa",
+"avvisi": 4,
+"errore": null
+},
 "http://www.usppesarourbino.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -62,18 +74,6 @@
 ],
 "provincia": "Piacenza",
 "avvisi": 0,
-"errore": null
-},
-"https://sr.usr.sicilia.it/": {
-"grezzi": 11,
-"scartati": [
-"https://twitter.com/home?status=Interpello Nazionale finalizzato al reclutamento di docenti forniti della spec",
-"https://www.facebook.com/sharer/sharer.php?u=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpello-naz",
-"https://www.linkedin.com/sharing/share-offsite/?url=https://sr.usr.sicilia.ithttps://sr.usr.sicilia.it/interpe",
-"https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/gps/"
-],
-"provincia": "Siracusa",
-"avvisi": 4,
 "errore": null
 },
 "https://www.atpromaistruzione.it/": {
@@ -99,19 +99,19 @@
 "avvisi": 2,
 "errore": null
 },
-"https://www.istruzionelaspezia.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "La Spezia",
-"avvisi": 0,
-"errore": null
-},
 "https://www.istruzione.calabria.it/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Vibo Valentia",
 "avvisi": 0,
 "errore": null
+},
+"https://www.istruzionepiemonte.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Torino",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionepiemonte.it/cuneo/interpelli-supplenze-annuali-classe-di-concorso-a041-e-a058/": {
 "grezzi": 0,
@@ -134,13 +134,6 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Torino",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
 "https://ra.istruzioneer.gov.it/": {
 "grezzi": 2,
 "scartati": [
@@ -150,13 +143,11 @@
 "avvisi": 1,
 "errore": null
 },
-"https://me.usr.sicilia.it/": {
-"grezzi": 7,
-"scartati": [
-"https://me.usr.sicilia.it/personale-docente-decreto-di-parziale-rettifica-dei-posti-di-sostegno-in-organico-di"
-],
-"provincia": "Messina",
-"avvisi": 6,
+"https://www.istruzionelaspezia.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "La Spezia",
+"avvisi": 0,
 "errore": null
 },
 "https://fc.istruzioneer.gov.it/": {
@@ -173,11 +164,13 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://www.usp-rieti.it/feed/": {
-"grezzi": 5,
-"scartati": [],
-"provincia": "Rieti",
-"avvisi": 5,
+"https://me.usr.sicilia.it/": {
+"grezzi": 7,
+"scartati": [
+"https://me.usr.sicilia.it/personale-docente-decreto-di-parziale-rettifica-dei-posti-di-sostegno-in-organico-di"
+],
+"provincia": "Messina",
+"avvisi": 6,
 "errore": null
 },
 "https://verona.istruzioneveneto.gov.it/": {
@@ -185,6 +178,13 @@
 "scartati": [],
 "provincia": "Verona",
 "avvisi": 0,
+"errore": null
+},
+"https://www.usp-rieti.it/feed/": {
+"grezzi": 5,
+"scartati": [],
+"provincia": "Rieti",
+"avvisi": 5,
 "errore": null
 },
 "https://www.usplecce.it/": {
@@ -244,18 +244,6 @@
 "avvisi": 6,
 "errore": null
 },
-"https://www.uspbari.it/": {
-"grezzi": 36,
-"scartati": [
-"https://www.uspbari.it/usp/author/mi20142",
-"https://www.uspbari.it/usp/interpello-regionale-finalizzato-al-conferimento-di-una-supplenza-temporanea-su-spe",
-"https://www.uspbari.it/usp/interpello-per-supplenza-su-classe-di-concorso-adee-sostegno-scuola-primaria-con-ti",
-"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
-],
-"provincia": "Bari",
-"avvisi": 9,
-"errore": null
-},
 "https://www.mim.gov.it/web/sondrio/interpelli-ricerca-supplenti": {
 "grezzi": 16,
 "scartati": [
@@ -275,6 +263,18 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
+"https://www.uspbari.it/": {
+"grezzi": 36,
+"scartati": [
+"https://www.uspbari.it/usp/author/mi20142",
+"https://www.uspbari.it/usp/interpello-regionale-finalizzato-al-conferimento-di-una-supplenza-temporanea-su-spe",
+"https://www.uspbari.it/usp/interpello-per-supplenza-su-classe-di-concorso-adee-sostegno-scuola-primaria-con-ti",
+"https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-"
+],
+"provincia": "Bari",
+"avvisi": 9,
+"errore": null
+},
 "https://www.ustlecce.it/": {
 "grezzi": 33,
 "scartati": [
@@ -287,13 +287,6 @@
 "avvisi": 1,
 "errore": null
 },
-"https://www.usptaranto.it/": {
-"grezzi": 8,
-"scartati": [],
-"provincia": "Taranto",
-"avvisi": 8,
-"errore": null
-},
 "https://www.istruzionepotenza.it/": {
 "grezzi": 23,
 "scartati": [
@@ -304,6 +297,13 @@
 ],
 "provincia": "Potenza",
 "avvisi": 7,
+"errore": null
+},
+"https://www.usptaranto.it/": {
+"grezzi": 8,
+"scartati": [],
+"provincia": "Taranto",
+"avvisi": 8,
 "errore": null
 },
 "https://www.usrfvg.gov.it/it/home/menu/uffici/ufficio-territoriale-di-pordenone/": {
