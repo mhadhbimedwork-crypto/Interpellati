@@ -20,19 +20,19 @@
 "avvisi": 0,
 "errore": null
 },
-"https://atptorino.com/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Torino",
-"avvisi": 0,
-"errore": null
-},
 "https://pr.istruzioneer.gov.it/interpelli-2/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Parma",
 "avvisi": 0,
 "errore": "HTTP 404"
+},
+"https://atptorino.com/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Torino",
+"avvisi": 0,
+"errore": null
 },
 "https://sondrio.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
@@ -41,19 +41,19 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
-"https://rn.istruzioneer.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Rimini",
-"avvisi": 0,
-"errore": null
-},
 "https://istruzione.umbria.it/": {
 "grezzi": 1,
 "scartati": [
 "https://serviziweb.axioscloud.it/Pages/Interpelli/gestioneinterpelli.aspx?cid=w4zCtsOqw4DLnBfDlQHCpAhX"
 ],
 "provincia": "Perugia",
+"avvisi": 0,
+"errore": null
+},
+"https://rn.istruzioneer.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Rimini",
 "avvisi": 0,
 "errore": null
 },
@@ -92,17 +92,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://mo.istruzioneer.gov.it/": {
-"grezzi": 14,
-"scartati": [
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/",
-"https://mo.istruzioneer.gov.it/"
-],
-"provincia": "Modena",
-"avvisi": 11,
-"errore": null
-},
 "https://ag.usr.sicilia.it/": {
 "grezzi": 6,
 "scartati": [
@@ -113,6 +102,13 @@
 "provincia": "Agrigento",
 "avvisi": 3,
 "errore": null
+},
+"https://www.istruzionepiemonte.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzionepiemonte.it/biella/tag/interpelli-supplenze/": {
 "grezzi": 0,
@@ -142,12 +138,16 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
-"https://www.istruzionepiemonte.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
+"https://mo.istruzioneer.gov.it/": {
+"grezzi": 14,
+"scartati": [
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/",
+"https://mo.istruzioneer.gov.it/"
+],
+"provincia": "Modena",
+"avvisi": 11,
+"errore": null
 },
 "https://cl-en.usr.sicilia.it/interpelli-provinciali/": {
 "grezzi": 27,
@@ -168,11 +168,16 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.istruzioneatprc.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Reggio Calabria",
-"avvisi": 0,
+"https://bo.istruzioneer.gov.it/tag/interpello/": {
+"grezzi": 11,
+"scartati": [
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/",
+"https://bo.istruzioneer.gov.it/"
+],
+"provincia": "Bologna",
+"avvisi": 2,
 "errore": null
 },
 "https://www.regione.vda.it/istruzione/": {
@@ -182,16 +187,11 @@
 "avvisi": 0,
 "errore": null
 },
-"https://bo.istruzioneer.gov.it/tag/interpello/": {
-"grezzi": 12,
-"scartati": [
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/",
-"https://bo.istruzioneer.gov.it/"
-],
-"provincia": "Bologna",
-"avvisi": 2,
+"https://www.istruzioneatprc.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Reggio Calabria",
+"avvisi": 0,
 "errore": null
 },
 "https://www.ufficioscolasticogrosseto.it/uff7/index.php/pubblicazioni": {
@@ -217,6 +217,13 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
+"https://www.uspcampobasso.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Campobasso",
+"avvisi": 0,
+"errore": null
+},
 "https://www.ustfoggia.it/feed/": {
 "grezzi": 0,
 "scartati": [],
@@ -234,13 +241,6 @@
 ],
 "provincia": "Pescara",
 "avvisi": 8,
-"errore": null
-},
-"https://www.uspcampobasso.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Campobasso",
-"avvisi": 0,
 "errore": null
 },
 "http://www.uspmc.sinp.net/documenti-uspmc-cms/?cat-documenti-uspmc=reclutamento-pd": {
@@ -264,13 +264,6 @@
 "avvisi": 0,
 "errore": "ConnectTimeout"
 },
-"https://www.uspss.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Sassari",
-"avvisi": 0,
-"errore": null
-},
 "https://www.uspascolipiceno.it/wordpress/interpelli/": {
 "grezzi": 15,
 "scartati": [
@@ -280,6 +273,13 @@
 "https://www.uspascolipiceno.it/wordpress/avviso-di-interpello-per-n-1-incarico-a-t-d-docente-scuola-primaria-p"
 ],
 "provincia": "Ascoli Piceno",
+"avvisi": 0,
+"errore": null
+},
+"https://www.uspss.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Sassari",
 "avvisi": 0,
 "errore": null
 },
@@ -295,6 +295,13 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Bergamo",
+"avvisi": 0,
+"errore": null
+},
 "https://www.mim.gov.it/web/mantova/interpelli-ricerca-supplenti": {
 "grezzi": 41,
 "scartati": [
@@ -305,13 +312,6 @@
 ],
 "provincia": "Mantova",
 "avvisi": 2,
-"errore": null
-},
-"https://www.mim.gov.it/web/bergamo/interpelli-ricerca-supplenti": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
-"avvisi": 0,
 "errore": null
 }
 }
