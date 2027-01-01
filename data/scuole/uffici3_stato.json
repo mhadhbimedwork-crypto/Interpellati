@@ -6,19 +6,19 @@
 "avvisi": 0,
 "errore": "HTTP 404"
 },
-"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Lodi",
-"avvisi": 0,
-"errore": "SSLError"
-},
 "https://interpelloweb.it/interpelli-supplenze/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": null,
 "avvisi": 0,
 "errore": null
+},
+"https://lodi.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Lodi",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://pr.istruzioneer.gov.it/feed/": {
 "grezzi": 0,
@@ -55,12 +55,29 @@
 "avvisi": 1,
 "errore": null
 },
+"https://rg.usr.sicilia.it/": {
+"grezzi": 2,
+"scartati": [
+"https://rg.usr.sicilia.it/terzo-avviso-di-interpello-conferimento-supplenza-fuori-graduatoria-classe-di-concor",
+"https://twitter.com/home?status=TERZO AVVISO DI INTERPELLO  Conferimento supplenza fuori graduatoria – Classe "
+],
+"provincia": "Ragusa",
+"avvisi": 0,
+"errore": null
+},
 "https://win.istruzioneverona.it/uspvr/index.php/interpelli-docenti/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Verona",
 "avvisi": 0,
 "errore": "ConnectionError"
+},
+"https://www.csanuoro.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Nuoro",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
 },
 "https://ct.usr.sicilia.it/": {
 "grezzi": 6,
@@ -73,23 +90,6 @@
 "provincia": "Catania",
 "avvisi": 0,
 "errore": null
-},
-"https://rg.usr.sicilia.it/": {
-"grezzi": 2,
-"scartati": [
-"https://rg.usr.sicilia.it/terzo-avviso-di-interpello-conferimento-supplenza-fuori-graduatoria-classe-di-concor",
-"https://twitter.com/home?status=TERZO AVVISO DI INTERPELLO  Conferimento supplenza fuori graduatoria – Classe "
-],
-"provincia": "Ragusa",
-"avvisi": 0,
-"errore": null
-},
-"https://www.csanuoro.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Nuoro",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
 },
 "https://www.istruzione.umbria.it/feed/": {
 "grezzi": 0,
@@ -158,13 +158,14 @@
 "errore": "HTTP 404"
 },
 "https://mo.istruzioneer.gov.it/": {
-"grezzi": 11,
+"grezzi": 14,
 "scartati": [
+"https://mo.istruzioneer.gov.it/",
 "https://mo.istruzioneer.gov.it/",
 "https://mo.istruzioneer.gov.it/"
 ],
 "provincia": "Modena",
-"avvisi": 9,
+"avvisi": 11,
 "errore": null
 },
 "https://www.ufficioscolasticogrosseto.it/": {
@@ -181,6 +182,20 @@
 "avvisi": 0,
 "errore": null
 },
+"https://lnx.csalaquila.it/wp/category/interpelli/": {
+"grezzi": 3,
+"scartati": [],
+"provincia": "L'Aquila",
+"avvisi": 3,
+"errore": null
+},
+"https://www.uspcagliari.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cagliari",
+"avvisi": 0,
+"errore": "HTTP 403"
+},
 "https://cl-en.usr.sicilia.it/interpelli-nazionali/": {
 "grezzi": 23,
 "scartati": [
@@ -193,27 +208,6 @@
 "avvisi": 5,
 "errore": null
 },
-"https://www.uspcagliari.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cagliari",
-"avvisi": 0,
-"errore": "HTTP 403"
-},
-"https://lnx.csalaquila.it/wp/category/interpelli/": {
-"grezzi": 3,
-"scartati": [],
-"provincia": "L'Aquila",
-"avvisi": 3,
-"errore": null
-},
-"https://www.usr.sicilia.it/feed/": {
-"grezzi": 1,
-"scartati": [],
-"provincia": null,
-"avvisi": 1,
-"errore": null
-},
 "https://tp.usr.sicilia.it/personale-scuola/interpelli/": {
 "grezzi": 31,
 "scartati": [
@@ -224,6 +218,13 @@
 ],
 "provincia": "Trapani",
 "avvisi": 8,
+"errore": null
+},
+"https://www.usr.sicilia.it/feed/": {
+"grezzi": 1,
+"scartati": [],
+"provincia": null,
+"avvisi": 1,
 "errore": null
 },
 "https://padova.istruzioneveneto.gov.it/category/interpelli-personale-docente/": {
@@ -250,13 +251,6 @@
 "avvisi": 8,
 "errore": null
 },
-"https://www.ustms.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Massa-Carrara",
-"avvisi": 0,
-"errore": null
-},
 "https://www.ufficioscolasticoprovinciale.prato.it/Mese/nomine-a-tempo-determinato/": {
 "grezzi": 10,
 "scartati": [
@@ -269,12 +263,28 @@
 "avvisi": 0,
 "errore": null
 },
+"https://www.ustms.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Massa-Carrara",
+"avvisi": 0,
+"errore": null
+},
 "http://www.uspmc.sinp.net/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Macerata",
 "avvisi": 0,
 "errore": "ConnectTimeout"
+},
+"https://www.uspsi.it/?cat=264": {
+"grezzi": 62,
+"scartati": [
+"https://www.uspsi.it/2026/12/"
+],
+"provincia": "Siena",
+"avvisi": 61,
+"errore": null
 },
 "https://www.uspascolipiceno.it/wordpress/": {
 "grezzi": 5,
@@ -284,15 +294,6 @@
 ],
 "provincia": "Ascoli Piceno",
 "avvisi": 3,
-"errore": null
-},
-"https://www.uspsi.it/?cat=264": {
-"grezzi": 62,
-"scartati": [
-"https://www.uspsi.it/2026/12/"
-],
-"provincia": "Siena",
-"avvisi": 61,
 "errore": null
 },
 "https://www.ustfoggia.it/": {
