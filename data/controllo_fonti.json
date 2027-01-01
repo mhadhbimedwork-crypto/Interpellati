@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T13:12:06+01:00",
+ "aggiornato": "2027-01-01T13:52:58+01:00",
  "stato": "allarme",
  "canarini": [
   {
@@ -22,7 +22,7 @@
    "url": "https://fe.istruzioneer.gov.it/",
    "trovati": 1,
    "esito": "formato cambiato?",
-   "motivo": "pagina letta (70830 byte) ma solo 1 avvisi (minimo 2)"
+   "motivo": "pagina letta (70845 byte) ma solo 1 avvisi (minimo 2)"
   },
   {
    "nome": "UST Venezia (tabella con link Spaggiari)",
@@ -60,7 +60,7 @@
    "gravita": "allarme",
    "tipo": "canarino: formato cambiato?",
    "fonte": "UST Ferrara (WordPress)",
-   "motivo": "pagina letta (70830 byte) ma solo 1 avvisi (minimo 2)",
+   "motivo": "pagina letta (70845 byte) ma solo 1 avvisi (minimo 2)",
    "url": "https://fe.istruzioneer.gov.it/"
   },
   {
@@ -312,20 +312,6 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
-   "url": "https://www.usplatina.it/wp/",
-   "provincia": "Latina",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "formato cambiato?",
-   "url": "https://www.uat-caserta.it/",
-   "provincia": "Caserta",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
-   "tipo": "formato cambiato?",
    "url": "https://lnx.csalatina.it/",
    "provincia": "Latina",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
@@ -353,14 +339,6 @@
   },
   {
    "gravita": "attenzione",
-   "tipo": "nuovo blocco",
-   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/interpelli",
-   "provincia": "Arezzo",
-   "motivo": "vietato 403",
-   "da": "2026-12-31"
-  },
-  {
-   "gravita": "attenzione",
    "tipo": "formato cambiato?",
    "url": "https://treviso.istruzioneveneto.gov.it/",
    "provincia": "Treviso",
@@ -376,18 +354,33 @@
   {
    "gravita": "attenzione",
    "tipo": "formato cambiato?",
+   "url": "https://www.usplatina.it/wp/",
+   "provincia": "Latina",
+   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "formato cambiato?",
    "url": "https://verona.istruzioneveneto.gov.it/",
    "provincia": "Verona",
+   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "formato cambiato?",
+   "url": "https://www.uat-caserta.it/",
+   "provincia": "Caserta",
    "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   }
  ],
  "blocchi_uffici_oggi": {
-  "non risponde": 15,
+  "non risponde": 14,
   "certificato": 26,
   "robots": 38,
-  "troppe richieste": 2,
+  "vietato 403": 6,
   "pagina sparita 404": 11,
-  "vietato 403": 8
+  "troppe richieste": 2,
+  "altro": 2
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
