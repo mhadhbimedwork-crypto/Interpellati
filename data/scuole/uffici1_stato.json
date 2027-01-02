@@ -1,4 +1,11 @@
 {
+"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Frosinone",
+"avvisi": 0,
+"errore": "ConnectionError"
+},
 "http://www.ustcremona.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -6,12 +13,19 @@
 "avvisi": 0,
 "errore": null
 },
-"https://lnx.uspistruzione.fr.it/wp2/category/interpello-nazionale": {
+"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
 "grezzi": 0,
 "scartati": [],
-"provincia": "Frosinone",
+"provincia": "Bergamo",
 "avvisi": 0,
-"errore": "ConnectionError"
+"errore": "SSLError"
+},
+"https://milano.istruzionelombardia.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Milano",
+"avvisi": 0,
+"errore": "SSLError"
 },
 "https://cremona.istruzionelombardia.gov.it/argomento/reclutamento-3/": {
 "grezzi": 0,
@@ -24,20 +38,6 @@
 "grezzi": 0,
 "scartati": [],
 "provincia": "Lecco",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://milano.istruzionelombardia.gov.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Milano",
-"avvisi": 0,
-"errore": "SSLError"
-},
-"https://bergamo.istruzionelombardia.gov.it/argomento/interpelli-ricerca-supplenti/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Bergamo",
 "avvisi": 0,
 "errore": "SSLError"
 },
@@ -55,6 +55,25 @@
 "avvisi": 0,
 "errore": "SSLError"
 },
+"https://pr.istruzioneer.gov.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Parma",
+"avvisi": 0,
+"errore": null
+},
+"https://uspistruzione.fr.it/wp2/": {
+"grezzi": 8,
+"scartati": [
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale",
+"https://www.uspistruzione.fr.it/wp2/interpello-posto-sostegno-scuola-dellinfanzia-s-apollinare-13-ore.html",
+"https://www.uspistruzione.fr.it/wp2/interpello-posto-sostegno-scuola-dellinfanzia-s-apollinare-13-ore.html",
+"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale"
+],
+"provincia": "Frosinone",
+"avvisi": 4,
+"errore": null
+},
 "https://re.istruzioneer.gov.it/": {
 "grezzi": 14,
 "scartati": [
@@ -64,15 +83,6 @@
 ],
 "provincia": "Reggio Emilia",
 "avvisi": 11,
-"errore": null
-},
-"https://pr.istruzioneer.gov.it/": {
-"grezzi": 2,
-"scartati": [
-"https://nuvola.madisoft.it/interpelli/PRIC82300L/docenti"
-],
-"provincia": "Parma",
-"avvisi": 1,
 "errore": null
 },
 "http://www.provveditoratostudiviterbo.it/": {
@@ -96,18 +106,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://uspistruzione.fr.it/wp2/": {
-"grezzi": 8,
-"scartati": [
-"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale",
-"https://www.uspistruzione.fr.it/wp2/interpello-posto-sostegno-scuola-dellinfanzia-s-apollinare-13-ore.html",
-"https://www.uspistruzione.fr.it/wp2/interpello-posto-sostegno-scuola-dellinfanzia-s-apollinare-13-ore.html",
-"https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale"
-],
-"provincia": "Frosinone",
-"avvisi": 4,
-"errore": null
-},
 "https://www.istruzionegenova.it/": {
 "grezzi": 0,
 "scartati": [],
@@ -127,17 +125,17 @@
 "avvisi": 12,
 "errore": null
 },
+"https://padova.istruzioneveneto.gov.it/": {
+"grezzi": 11,
+"scartati": [],
+"provincia": "Padova",
+"avvisi": 11,
+"errore": null
+},
 "https://www.istruzionepiemonte.it/biella/": {
 "grezzi": 0,
 "scartati": [],
 "provincia": "Biella",
-"avvisi": 0,
-"errore": "robots.txt vieta il bot"
-},
-"https://www.istruzionepiemonte.it/cuneo/tag/interpelli-supplenze/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Cuneo",
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
@@ -155,22 +153,22 @@
 "avvisi": 0,
 "errore": "robots.txt vieta il bot"
 },
+"https://www.istruzionepiemonte.it/cuneo/tag/interpelli-supplenze/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Cuneo",
+"avvisi": 0,
+"errore": "robots.txt vieta il bot"
+},
 "https://tp.usr.sicilia.it/": {
-"grezzi": 12,
+"grezzi": 11,
 "scartati": [
 "https://tp.usr.sicilia.it/pubblicazione-bollettino-n-10-del-31-12-2026-nomine-a-tempo-determinato-docenti-a-s-",
 "https://twitter.com/home?status=Avviso finalizzato al reclutamento di docenti fuori graduatoria per la C.d.C. ",
 "https://tp.usr.sicilia.it/category/personale-scuola/interpelli/"
 ],
 "provincia": "Trapani",
-"avvisi": 9,
-"errore": null
-},
-"https://padova.istruzioneveneto.gov.it/": {
-"grezzi": 15,
-"scartati": [],
-"provincia": "Padova",
-"avvisi": 15,
+"avvisi": 8,
 "errore": null
 },
 "https://www.provincia.bz.it/": {
@@ -179,13 +177,6 @@
 "provincia": "Bolzano",
 "avvisi": 0,
 "errore": null
-},
-"https://vicenza.istruzioneveneto.gov.it/avvisi-interpelli-docenti-vicenza/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Vicenza",
-"avvisi": 0,
-"errore": "HTTP 429"
 },
 "https://rovigo.istruzioneveneto.gov.it/": {
 "grezzi": 14,
@@ -198,6 +189,13 @@
 "avvisi": 11,
 "errore": null
 },
+"https://vicenza.istruzioneveneto.gov.it/avvisi-interpelli-docenti-vicenza/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Vicenza",
+"avvisi": 0,
+"errore": "HTTP 429"
+},
 "https://www.ufficioscolasticoprovinciale.prato.it/": {
 "grezzi": 2,
 "scartati": [
@@ -206,6 +204,13 @@
 "provincia": "Prato",
 "avvisi": 1,
 "errore": null
+},
+"https://www.uspbenevento.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Benevento",
+"avvisi": 0,
+"errore": "HTTP 403"
 },
 "https://www.istruzionebrindisi.it/": {
 "grezzi": 35,
@@ -218,13 +223,6 @@
 "provincia": "Brindisi",
 "avvisi": 6,
 "errore": null
-},
-"https://www.uspbenevento.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Benevento",
-"avvisi": 0,
-"errore": "HTTP 403"
 },
 "https://www.istruzione.calabria.it/crotone/category/notizie/interpelli-per-supplenza/": {
 "grezzi": 12,
@@ -252,6 +250,13 @@
 "avvisi": 0,
 "errore": "HTTP 403"
 },
+"https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti": {
+"grezzi": 36,
+"scartati": [],
+"provincia": "Cremona",
+"avvisi": 36,
+"errore": null
+},
 "https://www.istruzionematera.it/category/interpelli/": {
 "grezzi": 7,
 "scartati": [
@@ -262,13 +267,6 @@
 ],
 "provincia": "Matera",
 "avvisi": 0,
-"errore": null
-},
-"https://www.mim.gov.it/web/cremona/interpelli-ricerca-supplenti": {
-"grezzi": 40,
-"scartati": [],
-"provincia": "Cremona",
-"avvisi": 40,
 "errore": null
 },
 "https://www.istruzione-ancona.it/": {
@@ -283,13 +281,6 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.csa.fi.it/": {
-"grezzi": 0,
-"scartati": [],
-"provincia": "Firenze",
-"avvisi": 0,
-"errore": "ConnectTimeout"
-},
 "https://www.uat-napoli.it/": {
 "grezzi": 2,
 "scartati": [
@@ -301,14 +292,28 @@
 "errore": null
 },
 "https://www.uspascolipiceno.it/": {
-"grezzi": 5,
+"grezzi": 4,
 "scartati": [
 "https://www.uspascolipiceno.it/wordpress/g-p-s-graduatorie-provinciali-per-le-supplenza/",
 "https://www.uspascolipiceno.it/wordpress/category/disponibilita/disponibilita-supplenze/"
 ],
 "provincia": "Ascoli Piceno",
-"avvisi": 3,
+"avvisi": 2,
 "errore": null
+},
+"https://www.uspsi.it/": {
+"grezzi": 66,
+"scartati": [],
+"provincia": "Siena",
+"avvisi": 66,
+"errore": null
+},
+"https://www.csa.fi.it/": {
+"grezzi": 0,
+"scartati": [],
+"provincia": "Firenze",
+"avvisi": 0,
+"errore": "ConnectTimeout"
 },
 "https://www.istruzionesavona.gov.it/pagine/interpelli-sv---as-2024-2025": {
 "grezzi": 1,
@@ -319,15 +324,8 @@
 "avvisi": 0,
 "errore": null
 },
-"https://www.uspsi.it/": {
-"grezzi": 66,
-"scartati": [],
-"provincia": "Siena",
-"avvisi": 66,
-"errore": null
-},
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinato-docenti/": {
-"grezzi": 24,
+"grezzi": 22,
 "scartati": [
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
 "https://www.usr.sicilia.it/category/personale-scuola/docenti/interpelli-nazionali-contratti-a-tempo-determinat",
@@ -335,7 +333,7 @@
 "https://docs.google.com/viewer?url=https%3A%2F%2Fwww.usr.sicilia.it%2Fwp-admin%2Fadmin-ajax.php%3Fjuwpfisadmin"
 ],
 "provincia": "Palermo",
-"avvisi": 7,
+"avvisi": 5,
 "errore": null
 }
 }
