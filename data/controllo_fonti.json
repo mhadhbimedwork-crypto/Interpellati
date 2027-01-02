@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-02T17:57:05+01:00",
+ "aggiornato": "2027-01-02T18:38:07+01:00",
  "stato": "allarme",
  "canarini": [
   {
@@ -22,7 +22,7 @@
    "url": "https://fe.istruzioneer.gov.it/",
    "trovati": 1,
    "esito": "formato cambiato?",
-   "motivo": "pagina letta (70825 byte) ma solo 1 avvisi (minimo 2)"
+   "motivo": "pagina letta (70835 byte) ma solo 1 avvisi (minimo 2)"
   },
   {
    "nome": "UST Venezia (tabella con link Spaggiari)",
@@ -61,7 +61,7 @@
    "gravita": "allarme",
    "tipo": "canarino: formato cambiato?",
    "fonte": "UST Ferrara (WordPress)",
-   "motivo": "pagina letta (70825 byte) ma solo 1 avvisi (minimo 2)",
+   "motivo": "pagina letta (70835 byte) ma solo 1 avvisi (minimo 2)",
    "url": "https://fe.istruzioneer.gov.it/"
   },
   {
@@ -395,18 +395,18 @@
   },
   {
    "gravita": "attenzione",
-   "tipo": "formato cambiato?",
-   "url": "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/",
-   "provincia": "Venezia",
-   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
-  },
-  {
-   "gravita": "attenzione",
    "tipo": "nuovo blocco",
    "url": "https://www.arezzoistruzione.it/",
    "provincia": "Arezzo",
    "motivo": "altro",
    "da": "2027-01-01"
+  },
+  {
+   "gravita": "attenzione",
+   "tipo": "formato cambiato?",
+   "url": "https://venezia.istruzioneveneto.gov.it/argomenti/personale/docenti/interpelli/",
+   "provincia": "Venezia",
+   "motivo": "pagina letta ma nessun link di interpello da 3 giorni; prima ne aveva"
   },
   {
    "gravita": "attenzione",
@@ -460,13 +460,13 @@
   }
  ],
  "blocchi_uffici_oggi": {
-  "non risponde": 25,
-  "certificato": 27,
-  "robots": 37,
+  "non risponde": 14,
+  "certificato": 26,
+  "robots": 38,
   "vietato 403": 6,
   "troppe richieste": 2,
-  "pagina sparita 404": 9,
-  "altro": 2
+  "pagina sparita 404": 11,
+  "altro": 3
  },
  "come_riparare": "Formato cambiato: leggere data/diagnosi_fonti/<fonte>.json (struttura della pagina) e correggere il lettore in scraper/ (scrape.py, uffici.py, profonda_b.py), poi provare con il workflow 'Diagnosi scansione profonda' passando l'indirizzo. Blocchi: robots/403 si rispettano e la fonte si sostituisce (ufficio provinciale, aggregatore); 429/509 si rallenta; certificato/dominio si cerca l'indirizzo nuovo (Indice PA, Scuola in Chiaro)."
 }
